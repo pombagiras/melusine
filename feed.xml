@@ -10,13 +10,23 @@
     <description>Portal de Desmistificação, Antropologia, Arte &amp; Filosofia Ancestral das Guardiãs de Umbanda e Quimbanda.</description>
     <language>pt-BR</language>
     <copyright>© 2026 Pombagiras.com. Todos os direitos reservados.</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:00:00 GMT</lastBuildDate>
     <atom:link href="https://pombagiras.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://cdn.pombagiras.com/assets/favicon-round-512.png</url>
       <title>Pombagiras.com</title>
       <link>https://pombagiras.com/</link>
     </image>
+    <item>
+      <title>O cotidiano de um médium: entre a fé, o trabalho e a vida comum</title>
+      <link>https://pombagiras.com/o-cotidiano-de-um-medium/</link>
+      <guid isPermaLink="true">https://pombagiras.com/o-cotidiano-de-um-medium/</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 GMT</pubDate>
+      <dc:creator>Alexia Melusine</dc:creator>
+      <category>Estudos, mediunidade e vida cotidiana</category>
+      <description>Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.</description>
+      <media:content url="https://pombagiras.com/o-cotidiano-de-um-medium/capa.jpg" medium="image" />
+    </item>
     <item>
       <title>Logun Edé e Oxumarê: dualidade, transformação e a diversidade das expressões do sagrado</title>
       <link>https://pombagiras.com/logun-ede-oxumare-dualidade-genero-transformacao/</link>
