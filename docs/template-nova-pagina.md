@@ -32,7 +32,7 @@ Layout do rodapé:
   - Linha de baixo: Metodologia | Apoio
   - Nenhum link cortado, nenhum link sozinho numa 3ª linha, nenhuma rolagem horizontal.
 - O link Apoio tem destaque: dourado do site, em negrito. Os outros 3 mantêm a cor atual.
-- Não mude o resto do rodapé: © 2026 POMBAGIRAS.COM, contato@pombagiras.com e o resto ficam como estão.
+- Não mude o resto do rodapé: © 2026–2027 POMBAGIRAS.COM, contato@pombagiras.com e o resto ficam como estão.
 
 ## 3. Teste da página nova
 

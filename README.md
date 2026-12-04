@@ -51,6 +51,6 @@ Para colaborações artísticas, projetos de IA vídeo ou diálogos sobre o sagr
 ---
 
 <div align="center">
-  <p><i>© 2026 - Todos os direitos ao Sagrado Feminino.</i></p>
+  <p><i>© 2026–2027 - Todos os direitos ao Sagrado Feminino.</i></p>
   <p><b>Laroyê. ✦ ☾ ✦</b></p>
 </div>

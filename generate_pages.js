@@ -987,7 +987,7 @@ Object.keys(pombagirasData).forEach(key => {
             <span class="footer-subtitle">ROSA DE FOGO • LUZ DE FERRO</span>
         </div>
         <p class="footer-copyright">
-            ALL RIGHTS RESERVED © 2026 | @ALMASDEPOMBAGIRA
+            ALL RIGHTS RESERVED © 2026–2027 | @ALMASDEPOMBAGIRA
         </p>
         <div style="margin-top: 10px; margin-bottom: 10px; text-align: center; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
             <a href="../privacy.html" style="color: var(--text-light); text-decoration: none; font-size: 0.82rem; opacity: 0.75; transition: opacity 0.2s;" onmouseenter="this.style.opacity='1'" onmouseleave="this.style.opacity='0.75'">Política de Privacidade</a>
