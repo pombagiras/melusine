@@ -1045,14 +1045,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================
-       9. AUTOMATIC COPYRIGHT YEAR
-       ========================================== */
-    const copyrightYear = document.getElementById('copyrightYear');
-    if (copyrightYear) {
-        copyrightYear.textContent = new Date().getFullYear();
-    }
-
-    /* ==========================================
        10. LUXURY SLIDESHOW CONTROLLER (HERO)
        ========================================== */
     const heroWrapper = document.querySelector('.hero-banner-wrapper');
