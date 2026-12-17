@@ -938,6 +938,7 @@ h1 em {
 
         @media (max-width: 640px) {
             .newsletter-carta-box {
+                width: 100% !important;
                 padding: 1.4rem 1.1rem !important;
                 margin: 2.5rem 0 1.8rem !important;
             }
@@ -946,6 +947,10 @@ h1 em {
                 align-items: center !important;
                 text-align: center !important;
                 gap: 1rem !important;
+            }
+            .newsletter-carta-input,
+            .newsletter-carta-btn {
+                width: 100% !important;
             }
         }
 
@@ -1228,11 +1233,6 @@ h1 em {
   #screen-intro .skip-hint {
     margin-top: 10px;
     text-align: center;
-  }
-
-  /* Item 4: Newsletter escondida só na capa do quiz no celular (visível após o resultado) */
-  #screen-intro .newsletter-carta-box {
-    display: none;
   }
 }
 
@@ -1615,5 +1615,169 @@ h1 em {
   .quiz-faq-item,
   .quiz-closing {
     padding: 14px 16px;
+  }
+}
+
+/* ================= RODAPÉ PADRÃO DO SITE ================= */
+
+footer[role="contentinfo"] {
+  max-width: 900px;
+  margin: 2.5rem auto 0;
+  padding: 2rem 1.4rem 2.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--muted-text);
+  position: relative;
+  z-index: 2;
+}
+
+footer[role="contentinfo"] p {
+  text-align: center;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin: 0 0 0.6rem;
+  color: var(--muted-text);
+}
+
+footer[role="contentinfo"] strong {
+  color: var(--creme);
+}
+
+footer[role="contentinfo"] a {
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+footer[role="contentinfo"] a:hover {
+  color: var(--creme);
+  text-decoration: underline;
+}
+
+.footer-email-row {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.email-copy-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  color: var(--text-color);
+  opacity: 0.9;
+  transition: opacity 0.2s, border-color 0.2s, background 0.2s;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-top: 8px;
+}
+
+.email-copy-trigger:hover {
+  opacity: 1;
+  border-color: var(--gold);
+  background: rgba(197, 160, 89, 0.1);
+}
+
+.email-copy-trigger i {
+  color: var(--vermelho);
+}
+
+.email-copy-trigger .email-addr {
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.email-copy-trigger .copy-status {
+  font-size: 0.72rem;
+  opacity: 0.75;
+  transition: color 0.2s;
+}
+
+.footer-legal-links {
+  margin-top: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: nowrap;
+}
+
+.footer-legal-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.footer-legal-links a {
+  color: var(--muted-text);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 2px 4px;
+}
+
+.footer-legal-links a:hover {
+  color: var(--gold-light);
+}
+
+.footer-legal-links .footer-link-apoio {
+  color: var(--gold) !important;
+  font-weight: 700 !important;
+}
+
+.footer-legal-links .footer-link-apoio:hover {
+  color: var(--gold-light) !important;
+  text-decoration: underline;
+}
+
+.footer-legal-sep {
+  color: rgba(255, 255, 255, 0.18);
+}
+
+@media (max-width: 768px) {
+  footer[role="contentinfo"] {
+    margin-top: 2rem;
+    padding: 1.6rem 1rem 2rem;
+  }
+
+  .footer-legal-links {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .footer-legal-sep-mid {
+    display: none;
+  }
+
+  .footer-legal-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .footer-legal-links a {
+    font-size: 0.79rem;
+  }
+
+  .footer-legal-group {
+    gap: 8px;
   }
 }
