@@ -62,7 +62,12 @@ body {
     font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     line-height: 1.6;
     overflow-x: hidden;
+    overflow-x: clip;
     min-height: 100vh;
+}
+
+html, body {
+    overflow-x: clip;
 }
 
 /* Custom Cursor (Fine Pointers Only) */
@@ -1082,4 +1087,44 @@ h1, h2, h3, h4, .serif {
 
 .footer-bottom a:hover {
     color: var(--latao-brilho);
+}
+
+/* ==========================================================================
+   TRAVA DE TRANSBORDO HORIZONTAL NO CELULAR & BLINDAGEM DE GRIDS/MÍDIA
+   ========================================================================== */
+.container,
+.donation-grid,
+.featured-content,
+.story-grid,
+.gallery-grid,
+.pillars-grid,
+.footer-grid {
+    min-width: 0;
+}
+
+.donation-grid > *,
+.featured-content > *,
+.story-grid > *,
+.gallery-grid > *,
+.pillars-grid > *,
+.footer-grid > * {
+    min-width: 0;
+}
+
+img, svg, video {
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    .ambient-lantern,
+    .custom-cursor,
+    .custom-cursor-dot {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
 }
