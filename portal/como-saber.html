@@ -67,174 +67,218 @@
 
     <!-- Schema.org e SEO de Autoridade Avançado (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Mediunidade",
+        "Psicologia dos Arquétipos",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia Afro-Brasileira"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/como-saber.html#webpage",
+      "url": "https://pombagiras.com/portal/como-saber.html",
+      "name": "Como Saber se Tenho uma Pombagira me Acompanhando? | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/como-saber.html#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/como-saber.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Mediunidade",
-            "Psicologia dos Arquétipos",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia Afro-Brasileira"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Como Saber se Tenho uma Pombagira me Acompanhando?",
+          "item": "https://pombagiras.com/portal/como-saber.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/como-saber.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/como-saber.html#webpage"
+      },
+      "headline": "Como Saber se Tenho uma Pombagira me Acompanhando?",
+      "description": "Como saber se você tem uma Pombagira acompanhando seu caminho espiritual? Esclarecimentos teológicos e desmistificação sobre sensibilidade, sonhos e sinais reais por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/fotos/TOP.png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/como-saber.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/como-saber.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/como-saber.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Existe algum sinal ou sintoma físico definitivo de que alguém tem Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Preferências estéticas (gostar de vermelho, rosas ou perfume), sensações físicas isoladas e arrepios pertencem à individualidade humana ou ao folclore popular; a confirmação de uma ligação espiritual depende de desenvolvimento mediúnico sério e acompanhamento ritual no terreiro."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/como-saber.html#webpage",
-          "url": "https://pombagiras.com/portal/como-saber.html",
-          "name": "Como Saber se Tenho uma Pombagira me Acompanhando? | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/como-saber.html#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Sonhar com mulher de vermelho ou cemitério confirma a presença de uma Guardiã?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sonhos isolados não constituem atestados mediúnicos. Apenas sonhos recorrentes, consistentes ao longo dos anos e contextualizados em vivências espirituais práticas merecem avaliação criteriosa por dirigentes espirituais experientes."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/como-saber.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Como Saber se Tenho uma Pombagira me Acompanhando?",
-              "item": "https://pombagiras.com/portal/como-saber.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "O que significa, na prática, \"ter uma Pombagira\" segundo a tradição?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nas tradições afro-brasileiras como a Umbanda, pode significar uma entidade de trabalho mediúnico direto, uma guardiã na coroa espiritual, uma ancestralidade protetora ou simplesmente afinidade energética com os arquétipos sagrados da esquerda."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/como-saber.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/como-saber.html#webpage"
-          },
-          "headline": "Como Saber se Tenho uma Pombagira me Acompanhando?",
-          "description": "Como saber se você tem uma Pombagira acompanhando seu caminho espiritual? Esclarecimentos teológicos e desmistificação sobre sensibilidade, sonhos e sinais reais por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/fotos/TOP.png",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/como-saber.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00"
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/como-saber.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/como-saber.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Existe algum sinal ou sintoma físico definitivo de que alguém tem Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Preferências estéticas (gostar de vermelho, rosas ou perfume), sensações físicas isoladas e arrepios pertencem à individualidade humana ou ao folclore popular; a confirmação de uma ligação espiritual depende de desenvolvimento mediúnico sério e acompanhamento ritual no terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Sonhar com mulher de vermelho ou cemitério confirma a presença de uma Guardiã?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sonhos isolados não constituem atestados mediúnicos. Apenas sonhos recorrentes, consistentes ao longo dos anos e contextualizados em vivências espirituais práticas merecem avaliação criteriosa por dirigentes espirituais experientes."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa, na prática, \"ter uma Pombagira\" segundo a tradição?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nas tradições afro-brasileiras como a Umbanda, pode significar uma entidade de trabalho mediúnico direto, uma guardiã na coroa espiritual, uma ancestralidade protetora ou simplesmente afinidade energética com os arquétipos sagrados da esquerda."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o verdadeiro sinal de atuação das Pombagiras na vida de uma pessoa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O amadurecimento da soberania e autonomia pessoal, a capacidade de reconstrução da própria identidade após rupturas profundas, o enfrentamento lúcido de injustiças e a firmeza interior diante das adversidades."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é o verdadeiro sinal de atuação das Pombagiras na vida de uma pessoa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O amadurecimento da soberania e autonomia pessoal, a capacidade de reconstrução da própria identidade após rupturas profundas, o enfrentamento lúcido de injustiças e a firmeza interior diante das adversidades."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

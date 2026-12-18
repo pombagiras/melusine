@@ -69,219 +69,255 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Knowledge Graph Integrado) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Nomes de Pombagiras e Falanges",
+        "Maria Padilha e Tradições Ibéricas",
+        "Oralidade e Epistemologia de Terreiro",
+        "Metodologia de Pesquisa Afro-Brasileira",
+        "Arquitetura de Conhecimento Ancestral"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia das religiões afro-brasileiras e ensaísta."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com/",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/nomes#webpage",
+      "url": "https://pombagiras.com/nomes",
+      "name": "Quando Duas Pombagiras Têm o Mesmo Nome | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/nomes#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/nomes#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia das religiões afro-brasileiras e ensaísta.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Nomes de Pombagiras e Falanges",
-            "Maria Padilha e Tradições Ibéricas",
-            "Oralidade e Epistemologia de Terreiro",
-            "Metodologia de Pesquisa Afro-Brasileira",
-            "Arquitetura de Conhecimento Ancestral"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Nomes de Pombagiras",
+          "item": "https://pombagiras.com/nomes"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/nomes#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/nomes#webpage"
+      },
+      "headline": "Quando Duas Pombagiras Têm o Mesmo Nome: Identidade, Tradição e Oralidade",
+      "description": "Um mesmo nome precisa significar uma única tradição? Uma investigação antropológica profunda sobre linhagens, memória oral e a multiplicidade das Guardiãs nos terreiros.",
+      "image": [
+        "https://cdn.pombagiras.com/RACISMO/Nomes.png"
+      ],
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "datePublished": "2026-09-18T00:00:00-03:00",
+      "dateModified": "2026-09-18T00:00:00-03:00",
+      "mainEntityOfPage": "https://pombagiras.com/nomes",
+      "inLanguage": "pt-BR",
+      "articleSection": "Antropologia e Filosofia Afro-Brasileira",
+      "keywords": [
+        "Quando duas Pombagiras têm o mesmo nome",
+        "Nomes de Pombagira",
+        "Maria Padilha",
+        "Falanges de Pombagira",
+        "Tradição Oral",
+        "Linhagens Religiosas",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/nomes#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quando duas Pombagiras têm o mesmo nome, trata-se necessariamente da mesma entidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Nas religiões afro-brasileiras, o nome de uma entidade não funciona como certidão de nascimento civil ou identificador biográfico único. Um nome como Maria Padilha pode identificar arquétipos, falanges espirituais, qualidades ou manifestações rituais com narrativas, pontos e fundamentos distintos dependendo da casa, da linhagem e da história comunitária de transmissão."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Nome de Pombagira é o mesmo que biografia individual ou histórica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. É um equívoco metodológico supor que cada nome sagrado corresponda a uma única biografia biológica. O nome pode funcionar como identificação de uma falange, denominação transmitida em uma linhagem iniciática, título de autoridade ou aproximação simbólica. Nome não é biografia fechada."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/nomes#webpage",
-          "url": "https://pombagiras.com/nomes",
-          "name": "Quando Duas Pombagiras Têm o Mesmo Nome | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/nomes#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Por que Maria Padilha possui tantas histórias e características diferentes entre os terreiros?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque a tradição é viva, oral e contextual. Maria Padilha herdou ecos da figura histórica de Maria de Padilla na Espanha medieval, passou pela magia popular ibérica e foi acolhida e reelaborada ao longo dos séculos pelas comunidades de Umbanda e Quimbanda no Brasil. Cada casa preserva a memória da linhagem pela qual aquela entidade se manifestou e foi ensinada."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/nomes#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Nomes de Pombagiras",
-              "item": "https://pombagiras.com/nomes"
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é a diferença entre nome de entidade e nome de falange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O nome de falange designa uma linha de força ou corrente vibratória coletiva agrupada sob uma mesma regência arquetípica (por exemplo, a Falange de Maria Mulambo ou de Rosa Caveira). Já o nome da entidade na manifestação concreta refere-se à presença específica que atua naquele médium, território e momento ritual, possuindo particularidades de comportamento e ponto riscado."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/nomes#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/nomes#webpage"
-          },
-          "headline": "Quando Duas Pombagiras Têm o Mesmo Nome: Identidade, Tradição e Oralidade",
-          "description": "Um mesmo nome precisa significar uma única tradição? Uma investigação antropológica profunda sobre linhagens, memória oral e a multiplicidade das Guardiãs nos terreiros.",
-          "image": [
-            "https://cdn.pombagiras.com/RACISMO/Nomes.png"
-          ],
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "datePublished": "2026-09-18T00:00:00-03:00",
-          "dateModified": "2026-09-18T00:00:00-03:00",
-          "mainEntityOfPage": "https://pombagiras.com/nomes",
-          "inLanguage": "pt-BR",
-          "articleSection": "Antropologia e Filosofia Afro-Brasileira",
-          "keywords": [
-            "Quando duas Pombagiras têm o mesmo nome",
-            "Nomes de Pombagira",
-            "Maria Padilha",
-            "Falanges de Pombagira",
-            "Tradição Oral",
-            "Linhagens Religiosas",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Alexia Melusine"
-          ]
+          "@type": "Question",
+          "name": "Como a internet distorce a tradição oral ao tentar criar uma 'Pombagira definitiva'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A internet tende a catalogar dados em fichas técnicas padronizadas (cor, dia, bebida, perfume, oferenda), fundindo fragmentos de cinquenta terreiros diferentes como se fossem uma doutrina única universal. Isso apaga o contexto de quem ensinou, gerando uma falsa sensação de consenso que não reflete a realidade da tradição oral."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/nomes#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Quando duas Pombagiras têm o mesmo nome, trata-se necessariamente da mesma entidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. Nas religiões afro-brasileiras, o nome de uma entidade não funciona como certidão de nascimento civil ou identificador biográfico único. Um nome como Maria Padilha pode identificar arquétipos, falanges espirituais, qualidades ou manifestações rituais com narrativas, pontos e fundamentos distintos dependendo da casa, da linhagem e da história comunitária de transmissão."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Nome de Pombagira é o mesmo que biografia individual ou histórica?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. É um equívoco metodológico supor que cada nome sagrado corresponda a uma única biografia biológica. O nome pode funcionar como identificação de uma falange, denominação transmitida em uma linhagem iniciática, título de autoridade ou aproximação simbólica. Nome não é biografia fechada."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que Maria Padilha possui tantas histórias e características diferentes entre os terreiros?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque a tradição é viva, oral e contextual. Maria Padilha herdou ecos da figura histórica de Maria de Padilla na Espanha medieval, passou pela magia popular ibérica e foi acolhida e reelaborada ao longo dos séculos pelas comunidades de Umbanda e Quimbanda no Brasil. Cada casa preserva a memória da linhagem pela qual aquela entidade se manifestou e foi ensinada."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre nome de entidade e nome de falange?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O nome de falange designa uma linha de força ou corrente vibratória coletiva agrupada sob uma mesma regência arquetípica (por exemplo, a Falange de Maria Mulambo ou de Rosa Caveira). Já o nome da entidade na manifestação concreta refere-se à presença específica que atua naquele médium, território e momento ritual, possuindo particularidades de comportamento e ponto riscado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como a internet distorce a tradição oral ao tentar criar uma 'Pombagira definitiva'?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A internet tende a catalogar dados em fichas técnicas padronizadas (cor, dia, bebida, perfume, oferenda), fundindo fragmentos de cinquenta terreiros diferentes como se fossem uma doutrina única universal. Isso apaga o contexto de quem ensinou, gerando uma falsa sensação de consenso que não reflete a realidade da tradição oral."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Se duas casas cultuam Maria Padilha com detalhes diferentes, uma delas está errada?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Diferença não é sinônimo de erro. Ambas podem pertencer a cadeias legítimas e distintas de transmissão oral. O erro está em presumir que existe uma única forma universal de culto e julgar uma tradição centenária com base em manuais genéricos criados recentemente na internet."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como os pontos cantados ajudam a reconhecer as linhagens de uma Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Os pontos cantados preservam vocabulários arcaicos, saudações, territórios simbólicos e formas de relação com a comunidade que as descrições escritas frequentemente perdem. Comparar pontos cantados entre casas revela muito mais sobre as raízes históricas e a linhagem da entidade do que listas de atributos genéricos."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a postura metodológica do Pombagiras.com sobre a diversidade de nomes?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O Pombagiras.com adota a premissa de 'documentar sem universalizar'. Não declaramos arbitrariamente uma única versão como a 'oficial', mas registramos a linhagem, o contexto e a legitimidade de cada comunidade, preservando a pluralidade e a profundidade da religiosidade afro-brasileira sem alimentar disputas artificiais."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Se duas casas cultuam Maria Padilha com detalhes diferentes, uma delas está errada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Diferença não é sinônimo de erro. Ambas podem pertencer a cadeias legítimas e distintas de transmissão oral. O erro está em presumir que existe uma única forma universal de culto e julgar uma tradição centenária com base em manuais genéricos criados recentemente na internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como os pontos cantados ajudam a reconhecer as linhagens de uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os pontos cantados preservam vocabulários arcaicos, saudações, territórios simbólicos e formas de relação com a comunidade que as descrições escritas frequentemente perdem. Comparar pontos cantados entre casas revela muito mais sobre as raízes históricas e a linhagem da entidade do que listas de atributos genéricos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a postura metodológica do Pombagiras.com sobre a diversidade de nomes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Pombagiras.com adota a premissa de 'documentar sem universalizar'. Não declaramos arbitrariamente uma única versão como a 'oficial', mas registramos a linhagem, o contexto e a legitimidade de cada comunidade, preservando a pluralidade e a profundidade da religiosidade afro-brasileira sem alimentar disputas artificiais."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- ESTILOS VISUAIS DE ALTA PRECISÃO (FIDELIDADE RIGOROSA AO DESIGN SYSTEM) -->

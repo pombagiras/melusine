@@ -67,174 +67,218 @@
 
     <!-- Schema.org e SEO de Autoridade Avançado (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Mediunidade",
+        "Psicologia dos Arquétipos",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia Afro-Brasileira"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage",
+      "url": "https://pombagiras.com/portal/caracteristicas.html",
+      "name": "Características de Quem Tem Pombagira | pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/caracteristicas.html#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/caracteristicas.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Mediunidade",
-            "Psicologia dos Arquétipos",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia Afro-Brasileira"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Características de Quem Tem Pombagira",
+          "item": "https://pombagiras.com/portal/caracteristicas.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/caracteristicas.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage"
+      },
+      "headline": "Características de Quem Tem Pombagira",
+      "description": "Uma análise histórica e espiritual sobre as características de pessoas ligadas às Pombagiras, desmistificando mitos e estereótipos com rigor teológico por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/fotos/MPom.png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/caracteristicas.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quem tem Pombagira tem necessariamente uma personalidade sedutora ou chamativa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A personalidade do médium não é um reflexo idêntico da entidade. Muitos médiuns ligados a Pombagiras são pessoas discretas, reservadas e tímidas no dia a dia."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage",
-          "url": "https://pombagiras.com/portal/caracteristicas.html",
-          "name": "Características de Quem Tem Pombagira | pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/caracteristicas.html#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Gostar de vermelho, rosas ou perfume é sinal de Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Preferências estéticas e gostos pessoais pertencem à individualidade humana ou ao folclore popular; não constituem sinais ou provas de mediunidade de terreiro."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/caracteristicas.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Características de Quem Tem Pombagira",
-              "item": "https://pombagiras.com/portal/caracteristicas.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Quais são os traços mais comuns em pessoas ligadas às Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A busca inegociável por autonomia e soberania pessoal, capacidade de renascer e se reerguer após grandes perdas, sensibilidade intuitiva apurada e magnetismo pessoal marcante."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/caracteristicas.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage"
-          },
-          "headline": "Características de Quem Tem Pombagira",
-          "description": "Uma análise histórica e espiritual sobre as características de pessoas ligadas às Pombagiras, desmistificando mitos e estereótipos com rigor teológico por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/fotos/MPom.png",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00"
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/caracteristicas.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/caracteristicas.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Quem tem Pombagira tem necessariamente uma personalidade sedutora ou chamativa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A personalidade do médium não é um reflexo idêntico da entidade. Muitos médiuns ligados a Pombagiras são pessoas discretas, reservadas e tímidas no dia a dia."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Gostar de vermelho, rosas ou perfume é sinal de Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Preferências estéticas e gostos pessoais pertencem à individualidade humana ou ao folclore popular; não constituem sinais ou provas de mediunidade de terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quais são os traços mais comuns em pessoas ligadas às Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A busca inegociável por autonomia e soberania pessoal, capacidade de renascer e se reerguer após grandes perdas, sensibilidade intuitiva apurada e magnetismo pessoal marcante."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como os antigos sacerdotes identificavam a presença de uma Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Através de acompanhamento do desenvolvimento mediúnico, análise de manifestações espirituais e confirmações rituais ao longo do tempo, e não por estereótipos comportamentais."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Como os antigos sacerdotes identificavam a presença de uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Através de acompanhamento do desenvolvimento mediúnico, análise de manifestações espirituais e confirmações rituais ao longo do tempo, e não por estereótipos comportamentais."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

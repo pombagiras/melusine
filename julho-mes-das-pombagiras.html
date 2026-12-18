@@ -66,183 +66,221 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Julho Mês das Pombagiras",
+        "Dia da Pombagira",
+        "Sincretismo com Maria Madalena",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Quimbanda Tradicional",
+        "Umbanda",
+        "Cosmologia Sagrada"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#webpage",
+      "url": "https://pombagiras.com/julho-mes-das-pombagiras.html",
+      "name": "Julho, o Mês das Pombagiras?",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Entre a memória, o sincretismo e o mito de uma data oficial: análise histórica e antropológica por Alexia Melusine.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": [
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Julho Mês das Pombagiras",
-            "Dia da Pombagira",
-            "Sincretismo com Maria Madalena",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Quimbanda Tradicional",
-            "Umbanda",
-            "Cosmologia Sagrada"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal Educativo",
+          "item": "https://pombagiras.com/#educativo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Julho, o Mês das Pombagiras?",
+          "item": "https://pombagiras.com/julho-mes-das-pombagiras.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#webpage"
+      },
+      "headline": "Julho, o Mês das Pombagiras? Entre a memória, o sincretismo e o mito de uma data oficial",
+      "description": "Investigação sobre as origens históricas, sincretismo com Maria Madalena e construção cultural do dia 22 de julho como Mês das Pombagiras.",
+      "image": "https://cdn.pombagiras.com/mesP%20(3).png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "datePublished": "2026-07-24",
+      "dateModified": "2026-07-24",
+      "mainEntityOfPage": "https://pombagiras.com/julho-mes-das-pombagiras.html",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que 22 de julho é associado ao Dia da Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A data é relacionada por muitos terreiros ao dia consagrado a Santa Maria Madalena pela tradição católica, num contexto de sincretismo histórico como estratégia de proteção e resistência cultural durante períodos de perseguição às práticas afro-brasileiras."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Existe uma data universal ou oficial para o Dia da Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe um calendário universal, concílio ou decreto centralizado na Umbanda e Quimbanda. Cada terreiro, linhagem e comunidade possui sua própria tradição, com homenagens que ocorrem em julho, agosto, setembro, novembro ou de acordo com obrigações espirituais próprias da casa."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#webpage",
-          "url": "https://pombagiras.com/julho-mes-das-pombagiras.html",
-          "name": "Julho, o Mês das Pombagiras?",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "Entre a memória, o sincretismo e o mito de uma data oficial: análise histórica e antropológica por Alexia Melusine.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Pombagira é Maria Madalena no sincretismo religioso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Maria Madalena não é uma Pombagira, nem a Pombagira é Maria Madalena. O sincretismo no Brasil funcionou como espelhamento simbólico e estratégia de sobrevivência entre duas figuras femininas historicamente marginalizadas pelo olhar hegemônico, e não como uma fusão literal de identidades espirituais."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal Educativo",
-              "item": "https://pombagiras.com/#educativo"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Julho, o Mês das Pombagiras?",
-              "item": "https://pombagiras.com/julho-mes-das-pombagiras.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Como julho se transformou no Mês das Pombagiras na cultura popular?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Através da memória coletiva, da tradição oral e, mais recentemente, da rápida expansão das redes sociais e do comércio espiritualista. O que antes era uma prática de terreiros específicos ganhou repercussão nacional pela necessidade cultural de celebrar e visibilizar a soberania das Guardiãs."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#webpage"
-          },
-          "headline": "Julho, o Mês das Pombagiras? Entre a memória, o sincretismo e o mito de uma data oficial",
-          "description": "Investigação sobre as origens históricas, sincretismo com Maria Madalena e construção cultural do dia 22 de julho como Mês das Pombagiras.",
-          "image": "https://cdn.pombagiras.com/mesP%20(3).png",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "datePublished": "2026-07-24",
-          "dateModified": "2026-07-24",
-          "mainEntityOfPage": "https://pombagiras.com/julho-mes-das-pombagiras.html",
-          "inLanguage": "pt-BR"
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/julho-mes-das-pombagiras.html#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Por que 22 de julho é associado ao Dia da Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A data é relacionada por muitos terreiros ao dia consagrado a Santa Maria Madalena pela tradição católica, num contexto de sincretismo histórico como estratégia de proteção e resistência cultural durante períodos de perseguição às práticas afro-brasileiras."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Existe uma data universal ou oficial para o Dia da Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe um calendário universal, concílio ou decreto centralizado na Umbanda e Quimbanda. Cada terreiro, linhagem e comunidade possui sua própria tradição, com homenagens que ocorrem em julho, agosto, setembro, novembro ou de acordo com obrigações espirituais próprias da casa."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira é Maria Madalena no sincretismo religioso?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Maria Madalena não é uma Pombagira, nem a Pombagira é Maria Madalena. O sincretismo no Brasil funcionou como espelhamento simbólico e estratégia de sobrevivência entre duas figuras femininas historicamente marginalizadas pelo olhar hegemônico, e não como uma fusão literal de identidades espirituais."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como julho se transformou no Mês das Pombagiras na cultura popular?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Através da memória coletiva, da tradição oral e, mais recentemente, da rápida expansão das redes sociais e do comércio espiritualista. O que antes era uma prática de terreiros específicos ganhou repercussão nacional pela necessidade cultural de celebrar e visibilizar a soberania das Guardiãs."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o significado de celebrar as Guardiãs além das datas fixas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As Pombagiras pertencem aos limiares, às encruzilhadas, à memória e à constante travessia da vida. Celebrar sua força envolve reconhecer sua atuação diária na proteção, justiça, quebra de estigmas e autonomia, transcendendo qualquer imposição de data única do calendário convencional."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é o significado de celebrar as Guardiãs além das datas fixas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As Pombagiras pertencem aos limiares, às encruzilhadas, à memória e à constante travessia da vida. Celebrar sua força envolve reconhecer sua atuação diária na proteção, justiça, quebra de estigmas e autonomia, transcendendo qualquer imposição de data única do calendário convencional."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

@@ -68,234 +68,270 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Antropologia da Infância de Terreiro",
+        "Oralidade e Memória Ancestral",
+        "Pedagogia Social e Ritual",
+        "Desmistificação Religiosa",
+        "Arquitetura de Conhecimento Ancestral"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/infancia#webpage",
+      "url": "https://pombagiras.com/infancia",
+      "name": "A Infância Dentro do Terreiro: Oralidade, Aprendizado e Mistério | POMBAGIRAS.COM",
+      "description": "O que uma criança aprende no terreiro sem que ninguém formalmente lhe ensine? Um ensaio antropológico e espiritual profundo sobre convivência, oralidade, silêncio, corpo, Pombagiras e memória viva por Alexia Melusine.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/infancia#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-title",
+          ".speakable-description"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/infancia#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Antropologia da Infância de Terreiro",
-            "Oralidade e Memória Ancestral",
-            "Pedagogia Social e Ritual",
-            "Desmistificação Religiosa",
-            "Arquitetura de Conhecimento Ancestral"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
-        },
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Infância Dentro do Terreiro",
+          "item": "https://pombagiras.com/infancia"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/infancia#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/infancia#webpage"
+      },
+      "headline": "A Infância Dentro do Terreiro: O que uma criança aprende sem que ninguém formalmente lhe ensine?",
+      "description": "Uma análise antropológica e espiritual sobre a aprendizagem infantil nos terreiros de Umbanda e Candomblé: oralidade, corporalidade, brincadeira, respeito aos limites e a percepção precoce das Pombagiras.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/RISO/Infancia%20(1).png",
+        "width": 1200,
+        "height": 675
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/infancia#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-17T09:00:00-03:00",
+      "dateModified": "2026-09-17T09:00:00-03:00",
+      "keywords": "A infância dentro do terreiro, Crianças de terreiro, Candomblé, Umbanda, Pombagiras, Oralidade, Aprendizado comunitário, Brincadeira ritual, Racismo religioso, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/infancia#faq",
+      "mainEntity": [
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "Question",
+          "name": "O que uma criança aprende no terreiro sem que ninguém formalmente lhe ensine?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A criança aprende convivendo, observando, ouvindo, imitando, esperando e participando. Em vez de uma transmissão escolar formal com cartilhas, a formação religiosa nos terreiros ocorre por corporalidade, rituais, brincadeiras, silêncios e convivência comunitária contínua, assimilando linguagens e normas antes mesmo de conseguir explicá-las verbalmente."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/infancia#webpage",
-          "url": "https://pombagiras.com/infancia",
-          "name": "A Infância Dentro do Terreiro: Oralidade, Aprendizado e Mistério | POMBAGIRAS.COM",
-          "description": "O que uma criança aprende no terreiro sem que ninguém formalmente lhe ensine? Um ensaio antropológico e espiritual profundo sobre convivência, oralidade, silêncio, corpo, Pombagiras e memória viva por Alexia Melusine.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/infancia#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".speakable-title",
-              ".speakable-description"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Como a criança percebe e reconhece a Pombagira antes de saber seu nome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antes de aprender a palavra 'Pombagira' ou sua genealogia, a criança nota sinais sensoriais e espaciais: a transformação na postura e no caminhar de quem incorpora, a alteração no tom de voz, o canto que inicia, a resposta coletiva dos adultos e a atmosfera solene da gira. Nomear reorganiza a percepção daquilo que o corpo já havia registrado."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/infancia#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Infância Dentro do Terreiro",
-              "item": "https://pombagiras.com/infancia"
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é o papel da brincadeira e da ludicidade na formação da criança de terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pesquisas etnográficas demonstram que brincar não é mera distração, mas um dispositivo pedagógico central. Ao 'brincar de terreiro', cantar cantigas e simular rituais, as crianças experimentam papéis sociais, elaboram vivências complexas e transformam observação passiva em experiência ativa de pertencimento."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/infancia#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/infancia#webpage"
-          },
-          "headline": "A Infância Dentro do Terreiro: O que uma criança aprende sem que ninguém formalmente lhe ensine?",
-          "description": "Uma análise antropológica e espiritual sobre a aprendizagem infantil nos terreiros de Umbanda e Candomblé: oralidade, corporalidade, brincadeira, respeito aos limites e a percepção precoce das Pombagiras.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/RISO/Infancia%20(1).png",
-            "width": 1200,
-            "height": 675
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/infancia#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-17T09:00:00-03:00",
-          "dateModified": "2026-09-17T09:00:00-03:00",
-          "keywords": "A infância dentro do terreiro, Crianças de terreiro, Candomblé, Umbanda, Pombagiras, Oralidade, Aprendizado comunitário, Brincadeira ritual, Racismo religioso, Alexia Melusine"
+          "@type": "Question",
+          "name": "Como o silêncio atua como tecnologia de aprendizagem nas religiões de matriz africana?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O silêncio educa ao estabelecer limites espaciais e rituais ('ali não se entra', 'agora não'). Além disso, ensina que a tradição oral não é ausência de segredo: saber também significa discernir o momento adequado de falar e tratar experiências sagradas com reverência, evitando a banalização do sagrado."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/infancia#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que uma criança aprende no terreiro sem que ninguém formalmente lhe ensine?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A criança aprende convivendo, observando, ouvindo, imitando, esperando e participando. Em vez de uma transmissão escolar formal com cartilhas, a formação religiosa nos terreiros ocorre por corporalidade, rituais, brincadeiras, silêncios e convivência comunitária contínua, assimilando linguagens e normas antes mesmo de conseguir explicá-las verbalmente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como a criança percebe e reconhece a Pombagira antes de saber seu nome?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Antes de aprender a palavra 'Pombagira' ou sua genealogia, a criança nota sinais sensoriais e espaciais: a transformação na postura e no caminhar de quem incorpora, a alteração no tom de voz, o canto que inicia, a resposta coletiva dos adultos e a atmosfera solene da gira. Nomear reorganiza a percepção daquilo que o corpo já havia registrado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o papel da brincadeira e da ludicidade na formação da criança de terreiro?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pesquisas etnográficas demonstram que brincar não é mera distração, mas um dispositivo pedagógico central. Ao 'brincar de terreiro', cantar cantigas e simular rituais, as crianças experimentam papéis sociais, elaboram vivências complexas e transformam observação passiva em experiência ativa de pertencimento."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como o silêncio atua como tecnologia de aprendizagem nas religiões de matriz africana?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O silêncio educa ao estabelecer limites espaciais e rituais ('ali não se entra', 'agora não'). Além disso, ensina que a tradição oral não é ausência de segredo: saber também significa discernir o momento adequado de falar e tratar experiências sagradas com reverência, evitando a banalização do sagrado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Crianças de terreiro enfrentam racismo religioso fora da comunidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. O terreiro não é uma bolha isolada; ao saírem para escolas e espaços públicos marcados por estigmatização colonial e racismo religioso, as crianças frequentemente enfrentam o conflito entre o respeito aprendido internamente e a desqualificação externa, exigindo a gestão precoce de sua identidade religiosa."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Toda percepção ou sensibilidade infantil deve ser interpretada como mediunidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A pesquisa rigorosa e o cuidado ético diferenciam imaginação, emoção e sensibilidade natural da infância de fenômenos mediúnicos. Embora comunidades possam atribuir leituras espirituais a certos fatos, transformar qualquer comportamento infantil em mediunidade compromete a proteção da criança e a seriedade dos fundamentos do terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a importância da oralidade e da memória corporal na transmissão das tradições?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Como tradições vivas que prescindem de manuais dogmáticos, a Umbanda e o Candomblé se transmitem através da presença e da memória inscrita no corpo: ritmos de atabaque, posturas, respeito aos mais velhos e cantigas passadas de avós para mães e filhos, tornando a criança a ponte viva de continuidade do axé."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Crianças de terreiro enfrentam racismo religioso fora da comunidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O terreiro não é uma bolha isolada; ao saírem para escolas e espaços públicos marcados por estigmatização colonial e racismo religioso, as crianças frequentemente enfrentam o conflito entre o respeito aprendido internamente e a desqualificação externa, exigindo a gestão precoce de sua identidade religiosa."
+          }
         },
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/#knowledge-graph",
-          "name": "Pombagiras Knowledge Graph",
-          "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "keywords": [
-            "Pombagira",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Infância no Terreiro",
-            "Oralidade",
-            "Arquétipos Espirituais",
-            "Antropologia Afro-Brasileira"
-          ]
+          "@type": "Question",
+          "name": "Toda percepção ou sensibilidade infantil deve ser interpretada como mediunidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A pesquisa rigorosa e o cuidado ético diferenciam imaginação, emoção e sensibilidade natural da infância de fenômenos mediúnicos. Embora comunidades possam atribuir leituras espirituais a certos fatos, transformar qualquer comportamento infantil em mediunidade compromete a proteção da criança e a seriedade dos fundamentos do terreiro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a importância da oralidade e da memória corporal na transmissão das tradições?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Como tradições vivas que prescindem de manuais dogmáticos, a Umbanda e o Candomblé se transmitem através da presença e da memória inscrita no corpo: ritmos de atabaque, posturas, respeito aos mais velhos e cantigas passadas de avós para mães e filhos, tornando a criança a ponte viva de continuidade do axé."
+          }
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/#knowledge-graph",
+      "name": "Pombagiras Knowledge Graph",
+      "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "keywords": [
+        "Pombagira",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Infância no Terreiro",
+        "Oralidade",
+        "Arquétipos Espirituais",
+        "Antropologia Afro-Brasileira"
+      ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS Personalizado & Mobile-First Fiel ao Sistema Pombagiras -->

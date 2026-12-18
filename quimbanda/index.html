@@ -433,202 +433,247 @@
 
     <!-- Schema.org e Grafo Semântico Unificado (Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora de antropologia e ensaísta afro-brasileira.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo antropológico e teológico sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/quimbanda/#webpage",
+      "url": "https://pombagiras.com/quimbanda/",
+      "name": "Pombagiras na Quimbanda: Fundamento, Atuação e Mistérios da Esquerda",
+      "description": "Investigação rigorosa sobre as Pombagiras na Quimbanda, desmistificando estereótipos comerciais e abordando fundamentos, reinos, falanges e poder da esquerda.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/RACISMO/QUIMBANDA.png"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/quimbanda/#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/quimbanda/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora de antropologia e ensaísta afro-brasileira.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Quimbanda",
+          "item": "https://pombagiras.com/quimbanda/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/quimbanda/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/quimbanda/#webpage"
+      },
+      "headline": "Pombagiras na Quimbanda: fundamento, atuação, poder e os mistérios da esquerda",
+      "description": "Ensaio e investigação antropológica e ritual sobre o culto de Pombagiras na Quimbanda brasileira, desfazendo mitos comerciais e aprofundando sua cosmologia soberana.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://pombagiras.com/quimbanda/",
+      "image": "https://cdn.pombagiras.com/RACISMO/QUIMBANDA.png",
+      "datePublished": "2026-09-20T00:00:00-03:00",
+      "dateModified": "2026-09-20T00:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "keywords": [
+        "Pombagiras na Quimbanda",
+        "Quimbanda",
+        "Linha de Exu",
+        "Esquerda",
+        "Tronqueira",
+        "Reinos de Quimbanda",
+        "Antropologia Afro-Brasileira",
+        "Maria Padilha",
+        "Rosa Caveira",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/quimbanda/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que significa falar de Pombagira dentro da Quimbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Quimbanda não possui uma única organização ritual universal. Em diversas casas, ela aparece como um culto estruturado onde Pombagira é uma senhora da esquerda, guardiã, agente de justiça e força ritual autônoma, operando em reinos e falanges sem submissão moralista."
+          }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo antropológico e teológico sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Pombagira é apenas a mulher de Exu na Quimbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Essa é uma simplificação que empobrece seu culto. Pombagira possui nomes próprios, pontos riscados e cantados, narrativas míticas, assentamentos, campos de atuação e autoridade ritual própria que não se reduzem a uma versão secundária de Exu."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/quimbanda/#webpage",
-          "url": "https://pombagiras.com/quimbanda/",
-          "name": "Pombagiras na Quimbanda: Fundamento, Atuação e Mistérios da Esquerda",
-          "description": "Investigação rigorosa sobre as Pombagiras na Quimbanda, desmistificando estereótipos comerciais e abordando fundamentos, reinos, falanges e poder da esquerda.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/RACISMO/QUIMBANDA.png"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/quimbanda/#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Pombagira na Quimbanda trabalha apenas para trazer o amor de volta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Reduzir Pombagira a amarrações amorosas é fruto do mercado esotérico comercial. Na Quimbanda tradicional, ela é procurada para justiça, defesa, proteção pesada, quebra de padrões tóxicos, prosperidade, autonomia e reorganização profunda da vida."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/quimbanda/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Quimbanda",
-              "item": "https://pombagiras.com/quimbanda/"
-            }
-          ]
+          "@type": "Question",
+          "name": "A esquerda na Quimbanda significa o mal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A associação entre esquerda e maldade é fruto da cristianização colonial. Na Quimbanda, a esquerda lida com o terreno, o liminar, a transgressão, a sobrevivência e os conflitos que a moral religiosa convencional prefere esconder, sem expulsá-los do sagrado."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/quimbanda/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/quimbanda/#webpage"
-          },
-          "headline": "Pombagiras na Quimbanda: fundamento, atuação, poder e os mistérios da esquerda",
-          "description": "Ensaio e investigação antropológica e ritual sobre o culto de Pombagiras na Quimbanda brasileira, desfazendo mitos comerciais e aprofundando sua cosmologia soberana.",
-          "inLanguage": "pt-BR",
-          "mainEntityOfPage": "https://pombagiras.com/quimbanda/",
-          "image": "https://cdn.pombagiras.com/RACISMO/QUIMBANDA.png",
-          "datePublished": "2026-09-20T00:00:00-03:00",
-          "dateModified": "2026-09-20T00:00:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "keywords": [
-            "Pombagiras na Quimbanda",
-            "Quimbanda",
-            "Linha de Exu",
-            "Esquerda",
-            "Tronqueira",
-            "Reinos de Quimbanda",
-            "Antropologia Afro-Brasileira",
-            "Maria Padilha",
-            "Rosa Caveira",
-            "Alexia Melusine"
-          ]
+          "@type": "Question",
+          "name": "Existe uma Pombagira mais forte ou um ranking universal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe ranking universal. Cada tradição, linhagem e casa de Quimbanda organiza seus Reinos, falanges e autoridades de acordo com seus próprios fundamentos iniciáticos e tradições orais. A hierarquia é interna a cada linhagem."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/quimbanda/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que significa falar de Pombagira dentro da Quimbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A Quimbanda não possui uma única organização ritual universal. Em diversas casas, ela aparece como um culto estruturado onde Pombagira é uma senhora da esquerda, guardiã, agente de justiça e força ritual autônoma, operando em reinos e falanges sem submissão moralista."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira é apenas a mulher de Exu na Quimbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Essa é uma simplificação que empobrece seu culto. Pombagira possui nomes próprios, pontos riscados e cantados, narrativas míticas, assentamentos, campos de atuação e autoridade ritual própria que não se reduzem a uma versão secundária de Exu."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira na Quimbanda trabalha apenas para trazer o amor de volta?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Reduzir Pombagira a amarrações amorosas é fruto do mercado esotérico comercial. Na Quimbanda tradicional, ela é procurada para justiça, defesa, proteção pesada, quebra de padrões tóxicos, prosperidade, autonomia e reorganização profunda da vida."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A esquerda na Quimbanda significa o mal?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A associação entre esquerda e maldade é fruto da cristianização colonial. Na Quimbanda, a esquerda lida com o terreno, o liminar, a transgressão, a sobrevivência e os conflitos que a moral religiosa convencional prefere esconder, sem expulsá-los do sagrado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Existe uma Pombagira mais forte ou um ranking universal?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe ranking universal. Cada tradição, linhagem e casa de Quimbanda organiza seus Reinos, falanges e autoridades de acordo com seus próprios fundamentos iniciáticos e tradições orais. A hierarquia é interna a cada linhagem."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a importância da encruzilhada no culto de Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A encruzilhada não é apenas um endereço geográfico, mas o símbolo de uma condição existencial liminar: o ponto de passagem, escolha, risco e travessia onde o desejo humano encontra suas responsabilidades e consequências."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o medo e o respeito andam juntos na Quimbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O temor ritual não expressa pavor demoníaco, mas respeito diante de uma força espiritual séria que não pode ser tratada como fetiche ou brinquedo. Toda relação com a esquerda envolve reciprocidade, disciplina e consequências."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como a incorporação e a linguagem corporal se manifestam na Quimbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pombagira é experimentada no corpo através de postura altiva, voz marcante, dança, riso soberano e olhares que quebram hipocrisias. O corpo do médium torna-se o próprio território da autoridade feminina desmistificada."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é a importância da encruzilhada no culto de Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A encruzilhada não é apenas um endereço geográfico, mas o símbolo de uma condição existencial liminar: o ponto de passagem, escolha, risco e travessia onde o desejo humano encontra suas responsabilidades e consequências."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que o medo e o respeito andam juntos na Quimbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O temor ritual não expressa pavor demoníaco, mas respeito diante de uma força espiritual séria que não pode ser tratada como fetiche ou brinquedo. Toda relação com a esquerda envolve reciprocidade, disciplina e consequências."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a incorporação e a linguagem corporal se manifestam na Quimbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pombagira é experimentada no corpo através de postura altiva, voz marcante, dança, riso soberano e olhares que quebram hipocrisias. O corpo do médium torna-se o próprio território da autoridade feminina desmistificada."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 </head>
 <body>

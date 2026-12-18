@@ -62,117 +62,154 @@
     
     <!-- Schema.org Knowledge Graph Avançado -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "additionalName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Exu",
-            "Antropologia das religiões afro-brasileiras",
-            "SEO semântico",
-            "Arquitetura de conhecimento",
-            "Narrativas espirituais digitais",
-            "Inteligência Artificial",
-            "Direção de Vídeo IA",
-            "Desenvolvimento Web"
-          ],
-          "hasCredential": [
-            "Criadora do Pombagiras.com e AlexiaMelusine.com",
-            "Pesquisadora independente de narrativas afro-espirituais digitais"
-          ]
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          }
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          }
-        },
-        {
-          "@type": "ProfilePage",
-          "@id": "https://pombagiras.com/alexiamelusine/#webpage",
-          "url": "https://pombagiras.com/alexiamelusine/",
-          "name": "ALEXIA MELUSINE | Portfólio & Perfil Oficial",
-          "description": "Perfil e portfólio oficial de Alexia Melusine. Pesquisadora, desenvolvedora e curadora.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "mainEntity": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "inLanguage": "pt-BR"
-        },
-        {
-          "@type": "ImageGallery",
-          "@id": "https://pombagiras.com/alexiamelusine/#gallery",
-          "name": "Ensaio Fotográfico - Galeria de Sombras",
-          "description": "Coleção fotográfica conceitual e pessoal de Alexia Melusine em ambiente de luz e sombra.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          }
-        }
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Exu",
+        "Antropologia das religiões afro-brasileiras",
+        "SEO semântico",
+        "Arquitetura de conhecimento",
+        "Narrativas espirituais digitais",
+        "Inteligência Artificial",
+        "Direção de Vídeo IA",
+        "Desenvolvimento Web"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "additionalName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@alexiamelusine.com",
+      "hasCredential": [
+        "Criadora do Pombagiras.com e AlexiaMelusine.com",
+        "Pesquisadora independente de narrativas afro-espirituais digitais"
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://pombagiras.com/alexiamelusine/#webpage",
+      "url": "https://pombagiras.com/alexiamelusine/",
+      "name": "ALEXIA MELUSINE | Portfólio & Perfil Oficial",
+      "description": "Perfil e portfólio oficial de Alexia Melusine. Pesquisadora, desenvolvedora e curadora.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "ImageGallery",
+      "@id": "https://pombagiras.com/alexiamelusine/#gallery",
+      "name": "Ensaio Fotográfico - Galeria de Sombras",
+      "description": "Coleção fotográfica conceitual e pessoal de Alexia Melusine em ambiente de luz e sombra.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      }
     }
+  ]
+}
     </script>
 
     <!-- ESTILOS AVANÇADOS COM DESIGN SYSTEM HARMONIZADO EM PRETO E BRANCO -->

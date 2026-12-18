@@ -65,206 +65,244 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Ponto Riscado",
+        "Pemba Sagrada",
+        "Grafia Ritual Afro-Brasileira",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Umbanda Tradicional",
+        "Quimbanda Tradicional",
+        "Cosmologia de Exu e Pombagira",
+        "Patrimônio Cultural Imaterial"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/ponto-riscado/#webpage",
+      "url": "https://pombagiras.com/ponto-riscado/",
+      "name": "O Ponto Riscado como Documento: Símbolos, Memória e Território | pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Estudo antropológico e documental sobre os pontos riscados nas tradições de Exu e Pombagira por Alexia Melusine: símbolos, geometria, território e ética de preservação.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/ponto-riscado/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-10-01T12:00:00-03:00",
+      "dateModified": "2026-10-01T13:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/ponto-riscado/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": [
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Ponto Riscado",
-            "Pemba Sagrada",
-            "Grafia Ritual Afro-Brasileira",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Umbanda Tradicional",
-            "Quimbanda Tradicional",
-            "Cosmologia de Exu e Pombagira",
-            "Patrimônio Cultural Imaterial"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portal Pombagiras.com",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ponto Riscado",
+          "item": "https://pombagiras.com/ponto-riscado/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/ponto-riscado/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/ponto-riscado/#webpage"
+      },
+      "headline": "O ponto riscado como documento: símbolos, memória e território",
+      "description": "Uma análise profunda sobre o ponto riscado enquanto documento gráfico ritual, memória cultural, limites éticos de pesquisa e a preservação do silêncio nas tradições de Exu e Pombagira por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/RISO/RISCADOO.png",
+      "datePublished": "2026-10-01T12:00:00-03:00",
+      "dateModified": "2026-10-01T13:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/ponto-riscado/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "ponto riscado, pontos riscados, riscado, pombagira, exu, pemba, grafia ritual, antropologia afro-brasileira, umbanda, quimbanda, geometria sagrada, tridente, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/ponto-riscado/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é um ponto riscado e qual a sua função nas tradições afro-brasileiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O ponto riscado é uma composição gráfica sagrada executada com pemba no chão consagrado, associada à manifestação ritual de determinada entidade ou força espiritual. Longe de ser mero adorno, ele atua como assinatura energética, delimitador de espaço, canal de firmeza e síntese do fundamento transmitido oralmente dentro de uma casa religiosa."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Existe um dicionário universal ou significado único para cada símbolo nos pontos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe um 'dicionário nacional dos pontos riscados'. O significado de cada elemento — seja uma coroa, cruz, estrela ou tridente — depende estritamente da casa, da região, da linhagem iniciática e do contexto ritual em que foi desenhado. Transformar a diversidade gráfica afro-brasileira em uma tabela fixa é um equívoco metodológico."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/ponto-riscado/#webpage",
-          "url": "https://pombagiras.com/ponto-riscado/",
-          "name": "O Ponto Riscado como Documento: Símbolos, Memória e Território | pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "Estudo antropológico e documental sobre os pontos riscados nas tradições de Exu e Pombagira por Alexia Melusine: símbolos, geometria, território e ética de preservação.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/ponto-riscado/#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-10-01T12:00:00-03:00",
-          "dateModified": "2026-10-01T13:00:00-03:00"
+          "@type": "Question",
+          "name": "Qual o significado de símbolos como tridente, cruz, coroas e encruzilhadas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada símbolo carrega camadas polissêmicas. O tridente remete ao movimento, polaridade e governo dos caminhos vitais (e não ao maniqueísmo colonial do 'diabo'); a cruz articula o cruzamento de eixos espaciais e a ancestralidade; a coroa expressa soberania e realeza arquetípica; e a encruzilhada marca a passagem, a escolha, o encontro e a circulação de possibilidades."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/ponto-riscado/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Portal Pombagiras.com",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Ponto Riscado",
-              "item": "https://pombagiras.com/ponto-riscado/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que esta página não ensina a fazer pontos riscados nem expõe desenhos reservados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque existe uma fronteira ética fundamental entre pesquisar a história de uma linguagem sagrada e expor fundamentos internos de comunidades tradicionais. Em tradições de matriz oral, o silêncio faz parte do patrimônio coletivo. O Pombagiras.com não transforma segredos iniciáticos em tutoriais, respeitando o direito das casas de protegerem seus mistérios."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/ponto-riscado/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/ponto-riscado/#webpage"
-          },
-          "headline": "O ponto riscado como documento: símbolos, memória e território",
-          "description": "Uma análise profunda sobre o ponto riscado enquanto documento gráfico ritual, memória cultural, limites éticos de pesquisa e a preservação do silêncio nas tradições de Exu e Pombagira por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/RISO/RISCADOO.png",
-          "datePublished": "2026-10-01T12:00:00-03:00",
-          "dateModified": "2026-10-01T13:00:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/ponto-riscado/#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "ponto riscado, pontos riscados, riscado, pombagira, exu, pemba, grafia ritual, antropologia afro-brasileira, umbanda, quimbanda, geometria sagrada, tridente, Alexia Melusine"
+          "@type": "Question",
+          "name": "Qual a diferença entre documentação cultural e exposição de fundamentos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Documentar é registrar a história, as recorrências estéticas, as variações territoriais e a memória das comunidades que mantêm essas práticas vivas, sempre com consentimento. Expor, por outro lado, é violar o contexto, desrespeitar votos de segredo e transformar símbolos sagrados em mercadoria ou conteúdo sensacionalista desprovido de raiz."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/ponto-riscado/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que é um ponto riscado e qual a sua função nas tradições afro-brasileiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O ponto riscado é uma composição gráfica sagrada executada com pemba no chão consagrado, associada à manifestação ritual de determinada entidade ou força espiritual. Longe de ser mero adorno, ele atua como assinatura energética, delimitador de espaço, canal de firmeza e síntese do fundamento transmitido oralmente dentro de uma casa religiosa."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Existe um dicionário universal ou significado único para cada símbolo nos pontos?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe um 'dicionário nacional dos pontos riscados'. O significado de cada elemento — seja uma coroa, cruz, estrela ou tridente — depende estritamente da casa, da região, da linhagem iniciática e do contexto ritual em que foi desenhado. Transformar a diversidade gráfica afro-brasileira em uma tabela fixa é um equívoco metodológico."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual o significado de símbolos como tridente, cruz, coroas e encruzilhadas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Cada símbolo carrega camadas polissêmicas. O tridente remete ao movimento, polaridade e governo dos caminhos vitais (e não ao maniqueísmo colonial do 'diabo'); a cruz articula o cruzamento de eixos espaciais e a ancestralidade; a coroa expressa soberania e realeza arquetípica; e a encruzilhada marca a passagem, a escolha, o encontro e a circulação de possibilidades."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que esta página não ensina a fazer pontos riscados nem expõe desenhos reservados?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque existe uma fronteira ética fundamental entre pesquisar a história de uma linguagem sagrada e expor fundamentos internos de comunidades tradicionais. Em tradições de matriz oral, o silêncio faz parte do patrimônio coletivo. O Pombagiras.com não transforma segredos iniciáticos em tutoriais, respeitando o direito das casas de protegerem seus mistérios."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a diferença entre documentação cultural e exposição de fundamentos?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Documentar é registrar a história, as recorrências estéticas, as variações territoriais e a memória das comunidades que mantêm essas práticas vivas, sempre com consentimento. Expor, por outro lado, é violar o contexto, desrespeitar votos de segredo e transformar símbolos sagrados em mercadoria ou conteúdo sensacionalista desprovido de raiz."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Os pontos riscados mudam de acordo com o território e a linhagem da casa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. As tradições religiosas brasileiras são vivas e circularam por cidades, estados e famílias espirituais diversas. A maneira como uma casa no Rio de Janeiro, em Salvador, no Rio Grande do Sul ou em São Paulo desenha determinado fundamento reflete trajetórias migratórias, influências e aprendizados específicos, demonstrando que a diferença é riqueza e não erro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma inteligência artificial pode determinar o fundamento de um ponto riscado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Uma inteligência artificial pode reconhecer geometrias visuais, formas vetoriais ou contornos de estrelas e tridentes, mas ela é incapaz de acessar a experiência espiritual, o axé, a história oral e o fundamento de uma comunidade iniciática. A tecnologia pode auxiliar a catalogação, mas jamais substituir a autoridade da tradição viva."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que acontece com o ponto riscado quando uma casa antiga encerra suas atividades?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Quando um terreiro fecha e os anciãos falecem sem deixar herdeiros rituais, parte expressiva dessa memória corre o risco de desaparecer. Muitas vezes resta apenas um fragmento, uma folha de caderno ou uma foto sem legenda. Por isso, estudar o ponto riscado como documento é um ato urgente de preservação da memória imaterial afro-brasileira."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Os pontos riscados mudam de acordo com o território e a linhagem da casa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As tradições religiosas brasileiras são vivas e circularam por cidades, estados e famílias espirituais diversas. A maneira como uma casa no Rio de Janeiro, em Salvador, no Rio Grande do Sul ou em São Paulo desenha determinado fundamento reflete trajetórias migratórias, influências e aprendizados específicos, demonstrando que a diferença é riqueza e não erro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uma inteligência artificial pode determinar o fundamento de um ponto riscado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Uma inteligência artificial pode reconhecer geometrias visuais, formas vetoriais ou contornos de estrelas e tridentes, mas ela é incapaz de acessar a experiência espiritual, o axé, a história oral e o fundamento de uma comunidade iniciática. A tecnologia pode auxiliar a catalogação, mas jamais substituir a autoridade da tradição viva."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que acontece com o ponto riscado quando uma casa antiga encerra suas atividades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quando um terreiro fecha e os anciãos falecem sem deixar herdeiros rituais, parte expressiva dessa memória corre o risco de desaparecer. Muitas vezes resta apenas um fragmento, uma folha de caderno ou uma foto sem legenda. Por isso, estudar o ponto riscado como documento é um ato urgente de preservação da memória imaterial afro-brasileira."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

@@ -70,236 +70,279 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Cotidiano dos Terreiros",
+        "Desenvolvimento Mediúnico",
+        "Pombagiras",
+        "Cambonos",
+        "Ogãs",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das Religiões Afro-Brasileiras"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage",
+      "url": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/",
+      "name": "O que acontece entre uma gira e outra? O cotidiano invisível das Pombagiras, dos terreiros e de quem mantém a vida espiritual em movimento",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Descubra o cotidiano dos terreiros entre uma gira e outra: desenvolvimento mediúnico, preparação, cambonos, ogãs, convivência e responsabilidades.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-26T10:00:00-03:00",
+      "dateModified": "2026-11-26T10:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://alexiamelusine.com/#person",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "Cotidiano dos Terreiros",
-                "Desenvolvimento Mediúnico",
-                "Pombagiras",
-                "Cambonos",
-                "Ogãs",
-                "Umbanda",
-                "Quimbanda",
-                "Antropologia das Religiões Afro-Brasileiras"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://alexiamelusine.com/#person"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage",
-            "url": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/",
-            "name": "O que acontece entre uma gira e outra? O cotidiano invisível das Pombagiras, dos terreiros e de quem mantém a vida espiritual em movimento",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "Descubra o cotidiano dos terreiros entre uma gira e outra: desenvolvimento mediúnico, preparação, cambonos, ogãs, convivência e responsabilidades.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-11-26T10:00:00-03:00",
-            "dateModified": "2026-11-26T10:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "O que acontece entre uma gira e outra?",
-                    "item": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage"
-            },
-            "headline": "O que acontece entre uma gira e outra? O cotidiano invisível das Pombagiras, dos terreiros e de quem mantém a vida espiritual em movimento",
-            "alternativeHeadline": "Uma investigação sobre os bastidores da vida religiosa, os cuidados que não aparecem nas fotografias, a preparação das comunidades, a responsabilidade mediúnica e tudo aquilo que continua existindo depois que os atabaques silenciam.",
-            "description": "Descubra o cotidiano dos terreiros entre uma gira e outra: desenvolvimento mediúnico, preparação, cambonos, ogãs, convivência e responsabilidades.",
-            "articleSection": "Estudos, cotidiano religioso e desmistificação",
-            "image": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/capa.jpg",
-            "datePublished": "2026-11-26T10:00:00-03:00",
-            "dateModified": "2026-11-26T10:00:00-03:00",
-            "author": {
-                "@id": "https://alexiamelusine.com/#person"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "o que acontece entre uma gira e outra, cotidiano dos terreiros, vida dos médiuns, bastidores da gira, cambonos, ogãs, desenvolvimento mediúnico, organização religiosa, Umbanda e Quimbanda"
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#faq",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage"
-            },
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "1. O que um médium faz entre uma gira e outra?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Depende da tradição, da organização da casa e das responsabilidades individuais. Pode haver estudo, participação em atividades internas, compromissos religiosos, convivência comunitária e cuidados pessoais. Não existe uma rotina universal."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "2. A relação com uma Pombagira continua depois da gira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Em diferentes comunidades, a relação religiosa é compreendida como algo que não se limita à incorporação. Entretanto, as explicações sobre essa continuidade variam conforme os fundamentos e as interpretações de cada tradição."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "3. O médium precisa fazer alguma coisa todos os dias para sua Pombagira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não existe uma obrigação diária universal aplicável a todas as pessoas e comunidades. Práticas devocionais e orientações específicas dependem da tradição e da orientação religiosa de cada casa."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "4. O que acontece depois que uma entidade desincorpora?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "As explicações variam entre tradições e experiências individuais. O encerramento da manifestação faz parte de uma dinâmica religiosa própria, que deve ser compreendida dentro dos fundamentos da comunidade. Não é adequado estabelecer uma explicação única para todas as experiências."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "5. O terreiro funciona somente nos dias de gira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não necessariamente. Algumas casas mantêm atividades de estudo, organização, manutenção, reuniões e outras responsabilidades em dias sem trabalhos públicos."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "6. Quem não incorpora pode participar da vida religiosa?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim. Muitas comunidades possuem diferentes funções e formas de participação que não dependem de incorporação. A organização varia de acordo com a tradição e a casa."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "7. O médium pode ficar semanas sem participar de uma gira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "As condições dependem dos compromissos assumidos, das orientações da casa e das circunstâncias pessoais. Ausências não devem ser automaticamente interpretadas como abandono espiritual."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "8. Toda Pombagira exige obrigações entre uma gira e outra?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. Não existe um modelo universal de obrigações. As práticas variam entre comunidades, linhagens e fundamentos religiosos."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "9. O que são os bastidores de um terreiro?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "São as atividades que sustentam a vida comunitária, como organização, manutenção, limpeza, administração, preparação, acolhimento, estudo e transmissão de conhecimentos."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "10. Por que o cotidiano dos terreiros precisa ser documentado?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Porque a história religiosa não é constituída apenas por cerimônias públicas. O cotidiano permite compreender a organização das comunidades, a transmissão de conhecimentos, as relações humanas e a continuidade das tradições."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "11. É correto fotografar e divulgar tudo o que acontece em uma gira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. O registro deve respeitar consentimento, privacidade, autorização e os limites de exposição estabelecidos pela comunidade. Determinados conhecimentos e práticas podem ser reservados."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "12. O que acontece quando um terreiro encerra suas atividades?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "As trajetórias variam. Alguns integrantes podem seguir em outras comunidades, enquanto outros preservam conhecimentos e memórias de maneira independente. O encerramento de um espaço físico não significa necessariamente o desaparecimento de toda a memória religiosa construída ali."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "O que acontece entre uma gira e outra?",
+          "item": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage"
+      },
+      "headline": "O que acontece entre uma gira e outra? O cotidiano invisível das Pombagiras, dos terreiros e de quem mantém a vida espiritual em movimento",
+      "alternativeHeadline": "Uma investigação sobre os bastidores da vida religiosa, os cuidados que não aparecem nas fotografias, a preparação das comunidades, a responsabilidade mediúnica e tudo aquilo que continua existindo depois que os atabaques silenciam.",
+      "description": "Descubra o cotidiano dos terreiros entre uma gira e outra: desenvolvimento mediúnico, preparação, cambonos, ogãs, convivência e responsabilidades.",
+      "articleSection": "Estudos, cotidiano religioso e desmistificação",
+      "image": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/capa.jpg",
+      "datePublished": "2026-11-26T10:00:00-03:00",
+      "dateModified": "2026-11-26T10:00:00-03:00",
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "o que acontece entre uma gira e outra, cotidiano dos terreiros, vida dos médiuns, bastidores da gira, cambonos, ogãs, desenvolvimento mediúnico, organização religiosa, Umbanda e Quimbanda"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/o-que-acontece-entre-uma-gira-e-outra/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. O que um médium faz entre uma gira e outra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da tradição, da organização da casa e das responsabilidades individuais. Pode haver estudo, participação em atividades internas, compromissos religiosos, convivência comunitária e cuidados pessoais. Não existe uma rotina universal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. A relação com uma Pombagira continua depois da gira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em diferentes comunidades, a relação religiosa é compreendida como algo que não se limita à incorporação. Entretanto, as explicações sobre essa continuidade variam conforme os fundamentos e as interpretações de cada tradição."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. O médium precisa fazer alguma coisa todos os dias para sua Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma obrigação diária universal aplicável a todas as pessoas e comunidades. Práticas devocionais e orientações específicas dependem da tradição e da orientação religiosa de cada casa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4. O que acontece depois que uma entidade desincorpora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As explicações variam entre tradições e experiências individuais. O encerramento da manifestação faz parte de uma dinâmica religiosa própria, que deve ser compreendida dentro dos fundamentos da comunidade. Não é adequado estabelecer uma explicação única para todas as experiências."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5. O terreiro funciona somente nos dias de gira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Algumas casas mantêm atividades de estudo, organização, manutenção, reuniões e outras responsabilidades em dias sem trabalhos públicos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6. Quem não incorpora pode participar da vida religiosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Muitas comunidades possuem diferentes funções e formas de participação que não dependem de incorporação. A organização varia de acordo com a tradição e a casa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "7. O médium pode ficar semanas sem participar de uma gira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As condições dependem dos compromissos assumidos, das orientações da casa e das circunstâncias pessoais. Ausências não devem ser automaticamente interpretadas como abandono espiritual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "8. Toda Pombagira exige obrigações entre uma gira e outra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Não existe um modelo universal de obrigações. As práticas variam entre comunidades, linhagens e fundamentos religiosos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "9. O que são os bastidores de um terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "São as atividades que sustentam a vida comunitária, como organização, manutenção, limpeza, administração, preparação, acolhimento, estudo e transmissão de conhecimentos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "10. Por que o cotidiano dos terreiros precisa ser documentado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque a história religiosa não é constituída apenas por cerimônias públicas. O cotidiano permite compreender a organização das comunidades, a transmissão de conhecimentos, as relações humanas e a continuidade das tradições."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "11. É correto fotografar e divulgar tudo o que acontece em uma gira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. O registro deve respeitar consentimento, privacidade, autorização e os limites de exposição estabelecidos pela comunidade. Determinados conhecimentos e práticas podem ser reservados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "12. O que acontece quando um terreiro encerra suas atividades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As trajetórias variam. Alguns integrantes podem seguir em outras comunidades, enquanto outros preservam conhecimentos e memórias de maneira independente. O encerramento de um espaço físico não significa necessariamente o desaparecimento de toda a memória religiosa construída ali."
+          }
+        }
+      ]
+    }
+  ]
 }
     </script>
 

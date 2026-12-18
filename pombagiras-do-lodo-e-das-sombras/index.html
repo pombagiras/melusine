@@ -65,199 +65,237 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras do Lodo",
+        "Maria Mulambo",
+        "Rosa Caveira",
+        "Sete Catacumbas",
+        "Territórios Liminares",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Quimbanda Tradicional",
+        "Umbanda",
+        "Cosmologia Sagrada"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#webpage",
+      "url": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/",
+      "name": "Pombagiras do Lodo, das Sombras e dos Territórios Liminares | pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Sete nomes, sete imagens e uma advertência necessária sobre aquilo que a tradição realmente preservou.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-23T12:00:00-03:00",
+      "dateModified": "2026-09-23T13:30:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": [
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Pombagiras do Lodo",
-            "Maria Mulambo",
-            "Rosa Caveira",
-            "Sete Catacumbas",
-            "Territórios Liminares",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Quimbanda Tradicional",
-            "Umbanda",
-            "Cosmologia Sagrada"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portal Pombagiras.com",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pombagiras do Lodo e das Sombras",
+          "item": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#webpage"
+      },
+      "headline": "Pombagiras do Lodo, das Sombras e dos Territórios Liminares",
+      "description": "Sete nomes, sete imagens e uma advertência necessária sobre aquilo que a tradição realmente preservou por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/DONATIVOS/SETE%20POMBAGIRAS.png",
+      "datePublished": "2026-09-23T12:00:00-03:00",
+      "dateModified": "2026-09-23T13:30:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Pombagira do Lodo, Pombagiras das Sombras, Territórios Liminares, Maria Mulambo da Figueira, Maria Mulambo das Sete Covas, Pombagira Sete Catacumbas, Rosa Caveira, Pombagira das Matas, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que o imaginário do lodo simboliza nas tradições de Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O lodo é um símbolo potente de limiaridade: mistura água e terra, vida e decomposição, movimento e imobilidade. Em termos culturais e espirituais, ele representa aquilo que a sociedade empurrou para baixo e preferiu não enxergar. Longe de ser apenas sujeira ou negatividade, o lodo é matéria biológica e simbólica em constante transformação, dialogando com o papel arquetípico da Pombagira que acolhe o que foi marginalizado e transmuta rejeição em poder."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Quem é a Pombagira do Lodo e qual a sua função nas narrativas religiosas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pombagira do Lodo aparece em fontes religiosas e linhagens contemporâneas associada a regiões espirituais densas ou purgatoriais. Diferente de caricaturas que a retratam como força punitiva, as tradições que a cultuam enfatizam seu papel de guardiã, vigília e proteção em zonas de difícil acesso espiritual, demonstrando que mesmo as profundezas mais densas possuem governo e amparo."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#webpage",
-          "url": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/",
-          "name": "Pombagiras do Lodo, das Sombras e dos Territórios Liminares | pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "Sete nomes, sete imagens e uma advertência necessária sobre aquilo que a tradição realmente preservou.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-23T12:00:00-03:00",
-          "dateModified": "2026-09-23T13:30:00-03:00"
+          "@type": "Question",
+          "name": "Por que Maria Mulambo é associada ao território do que foi descartado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O termo 'Mulambo' evoca aquilo que perdeu valor para o olhar convencional — o trapo, a sobra, o desprezado. A cosmologia de Maria Mulambo subverte essa lógica: o que a sociedade considera indigno adquire realeza e voz no território sagrado. Essa linguagem simbólica demonstra que aquilo que foi jogado fora pode retornar transformado em fonte insubstituível de soberania e cura."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Portal Pombagiras.com",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Pombagiras do Lodo e das Sombras",
-              "item": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Como compreender denominações como Maria Mulambo da Figueira e Maria Mulambo das Sete Covas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Essas denominações refletem cruzamentos rituais e simbólicos profundos. A Figueira, em muitas matrizes ancestrais, não é mero cenário, mas eixo cósmico de passagem, memória e ligação com as almas. As 'Sete Covas' utilizam o número sete como marcador de força, ciclo e domínio sobre a finitude. Tratá-las meramente como 'endereços geográficos' é um erro: são linhagens e qualificações rituais com dinâmicas próprias."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#webpage"
-          },
-          "headline": "Pombagiras do Lodo, das Sombras e dos Territórios Liminares",
-          "description": "Sete nomes, sete imagens e uma advertência necessária sobre aquilo que a tradição realmente preservou por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/DONATIVOS/SETE%20POMBAGIRAS.png",
-          "datePublished": "2026-09-23T12:00:00-03:00",
-          "dateModified": "2026-09-23T13:30:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "Pombagira do Lodo, Pombagiras das Sombras, Territórios Liminares, Maria Mulambo da Figueira, Maria Mulambo das Sete Covas, Pombagira Sete Catacumbas, Rosa Caveira, Pombagira das Matas, Alexia Melusine"
+          "@type": "Question",
+          "name": "Qual o significado de entidades associadas à morte como Rosa Caveira e Sete Catacumbas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rosa Caveira e Sete Catacumbas operam na pedagogia do limite. A caveira e o túmulo representam a verdade que permanece após a dissolução das aparências, a ancestralidade e o encerramento inegociável de ciclos. Em vez de personificações do terror, funcionam como guardiãs rigorosas que trabalham sobre o luto, a decomposição necessária e a regeneração espiritual."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/pombagiras-do-lodo-e-das-sombras/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que o imaginário do lodo simboliza nas tradições de Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O lodo é um símbolo potente de limiaridade: mistura água e terra, vida e decomposição, movimento e imobilidade. Em termos culturais e espirituais, ele representa aquilo que a sociedade empurrou para baixo e preferiu não enxergar. Longe de ser apenas sujeira ou negatividade, o lodo é matéria biológica e simbólica em constante transformação, dialogando com o papel arquetípico da Pombagira que acolhe o que foi marginalizado e transmuta rejeição em poder."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quem é a Pombagira do Lodo e qual a sua função nas narrativas religiosas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pombagira do Lodo aparece em fontes religiosas e linhagens contemporâneas associada a regiões espirituais densas ou purgatoriais. Diferente de caricaturas que a retratam como força punitiva, as tradições que a cultuam enfatizam seu papel de guardiã, vigília e proteção em zonas de difícil acesso espiritual, demonstrando que mesmo as profundezas mais densas possuem governo e amparo."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que Maria Mulambo é associada ao território do que foi descartado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O termo 'Mulambo' evoca aquilo que perdeu valor para o olhar convencional — o trapo, a sobra, o desprezado. A cosmologia de Maria Mulambo subverte essa lógica: o que a sociedade considera indigno adquire realeza e voz no território sagrado. Essa linguagem simbólica demonstra que aquilo que foi jogado fora pode retornar transformado em fonte insubstituível de soberania e cura."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como compreender denominações como Maria Mulambo da Figueira e Maria Mulambo das Sete Covas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Essas denominações refletem cruzamentos rituais e simbólicos profundos. A Figueira, em muitas matrizes ancestrais, não é mero cenário, mas eixo cósmico de passagem, memória e ligação com as almas. As 'Sete Covas' utilizam o número sete como marcador de força, ciclo e domínio sobre a finitude. Tratá-las meramente como 'endereços geográficos' é um erro: são linhagens e qualificações rituais com dinâmicas próprias."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual o significado de entidades associadas à morte como Rosa Caveira e Sete Catacumbas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Rosa Caveira e Sete Catacumbas operam na pedagogia do limite. A caveira e o túmulo representam a verdade que permanece após a dissolução das aparências, a ancestralidade e o encerramento inegociável de ciclos. Em vez de personificações do terror, funcionam como guardiãs rigorosas que trabalham sobre o luto, a decomposição necessária e a regeneração espiritual."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Entidades ligadas a cemitérios, covas ou ao lodo são entidades malignas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Essa confusão resulta de uma moral colonial e maniqueísta que projeta o conceito de pecado cristão sobre cosmologias afro-brasileiras. O cemitério é campo de ancestralidade e repouso; a cova é guardiã de memória; e o lodo é terreno de transmutação. Trabalhar em regiões densas não torna uma entidade maligna, mas sim especializada em resgates e amparos onde outras forças não operam."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Expressões como 'Sete Sombras' e 'Portais Subterrâneos' são fundamentos universais?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não são universais. Embora circulem na literatura espiritualista recente e em algumas casas específicas, não possuem a mesma documentação etnográfica histórica que nomes canônicos como Maria Padilha ou Maria Mulambo. Devem ser compreendidas como tradições localizadas, construções contemporâneas ou hipóteses de investigação, e não como regras obrigatórias de toda a Umbanda ou Quimbanda."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Entidades ligadas a cemitérios, covas ou ao lodo são entidades malignas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Essa confusão resulta de uma moral colonial e maniqueísta que projeta o conceito de pecado cristão sobre cosmologias afro-brasileiras. O cemitério é campo de ancestralidade e repouso; a cova é guardiã de memória; e o lodo é terreno de transmutação. Trabalhar em regiões densas não torna uma entidade maligna, mas sim especializada em resgates e amparos onde outras forças não operam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Expressões como 'Sete Sombras' e 'Portais Subterrâneos' são fundamentos universais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não são universais. Embora circulem na literatura espiritualista recente e em algumas casas específicas, não possuem a mesma documentação etnográfica histórica que nomes canônicos como Maria Padilha ou Maria Mulambo. Devem ser compreendidas como tradições localizadas, construções contemporâneas ou hipóteses de investigação, e não como regras obrigatórias de toda a Umbanda ou Quimbanda."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

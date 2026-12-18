@@ -67,196 +67,234 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagira de Cada Geração",
+        "Tradição Oral",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Umbanda e Quimbanda Tradicional",
+        "Memória Cultural e Transformações Religiosas",
+        "Iconografia e Simbologia de Exu e Pombagira"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pombagira-de-cada-geracao#webpage",
+      "url": "https://pombagiras.com/pombagira-de-cada-geracao",
+      "name": "A Pombagira que Cada Geração Inventa | Pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Qual é a Pombagira verdadeira? Ensaio antropológico e espiritual sobre as transformações, permanências e a memória viva das Guardiãs por Alexia Melusine.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pombagira-de-cada-geracao#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-28T11:50:00-03:00",
+      "dateModified": "2026-09-28T11:50:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pombagira-de-cada-geracao#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": [
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Pombagira de Cada Geração",
-            "Tradição Oral",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Umbanda e Quimbanda Tradicional",
-            "Memória Cultural e Transformações Religiosas",
-            "Iconografia e Simbologia de Exu e Pombagira"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portal Pombagiras.com",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pombagira de Cada Geração",
+          "item": "https://pombagiras.com/pombagira-de-cada-geracao"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/pombagira-de-cada-geracao#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-de-cada-geracao#webpage"
+      },
+      "headline": "A Pombagira que cada geração inventa",
+      "description": "Qual é a Pombagira verdadeira? Uma investigação antropológica, histórica e espiritual sobre as transformações, permanências e a memória viva das Guardiãs por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/PODCAST/Ledxa%20(2).png",
+      "datePublished": "2026-09-28T11:50:00-03:00",
+      "dateModified": "2026-09-28T11:50:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/pombagira-de-cada-geracao#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Pombagira de cada geração, Pombagira verdadeira, tradição viva, antropologia afro-brasileira, Umbanda, Quimbanda, memória oral, Maria Padilha, Rosa Caveira, Maria Mulambo, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/pombagira-de-cada-geracao#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Existe uma 'Pombagira verdadeira' ou definitiva nas tradições de terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A busca por uma 'Pombagira verdadeira' única e imutável desconsidera a natureza viva e plural das religiões afro-brasileiras. Pombagira não é um catálogo congelado com biografia universal, mas uma tradição oral transmitida de pessoa para pessoa. Cada comunidade, linhagem e época agrega vivências territoriais, culturais e históricas, tornando a diversidade de manifestações uma característica legítima de uma cosmologia dinâmica."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Por que as narrativas e representações visuais das Pombagiras mudam entre gerações?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O território e os códigos estéticos de cada época moldam a forma como a entidade é descrita e vivenciada. No ambiente urbano, surgem símbolos atrelados à noite, à circulação e ao trabalho, enquanto a música atua como arquivo afetivo e gerador de memória. Roupas e cantigas consideradas 'tradicionais' hoje já foram inovações de gerações passadas, revelando que a tradição se constrói e se ressignifica continuamente."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/pombagira-de-cada-geracao#webpage",
-          "url": "https://pombagiras.com/pombagira-de-cada-geracao",
-          "name": "A Pombagira que Cada Geração Inventa | Pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "Qual é a Pombagira verdadeira? Ensaio antropológico e espiritual sobre as transformações, permanências e a memória viva das Guardiãs por Alexia Melusine.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/pombagira-de-cada-geracao#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-28T11:50:00-03:00",
-          "dateModified": "2026-09-28T11:50:00-03:00"
+          "@type": "Question",
+          "name": "Qual é o impacto da internet e das redes sociais na criação de consensos sobre Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A internet acelerou a circulação das narrativas e transformou versões locais em referências nacionais devido à visibilidade algorítmica. No entanto, repetição digital não equivale a documentação histórica ou fundamento litúrgico. A proliferação de vídeos e postagens padronizadas muitas vezes simplifica a complexidade das tradições, gerando falsos consensos que exigem rigor crítico dos pesquisadores."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/pombagira-de-cada-geracao#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Portal Pombagiras.com",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Pombagira de Cada Geração",
-              "item": "https://pombagiras.com/pombagira-de-cada-geracao"
-            }
-          ]
+          "@type": "Question",
+          "name": "Quando uma tradição se transforma com o tempo, ela deixa de ser uma tradição autêntica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Tradição não é imobilidade cadavérica; para sobreviver e continuar dialogando com novas gerações, ela precisa se adaptar às transformações socioculturais sem perder seus fundamentos basilares e vínculos comunitários. O que permanece frequentemente não é a forma externa, mas a força do nome, o fundamento ritual e a capacidade viva de transmissão e pertencimento."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/pombagira-de-cada-geracao#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/pombagira-de-cada-geracao#webpage"
-          },
-          "headline": "A Pombagira que cada geração inventa",
-          "description": "Qual é a Pombagira verdadeira? Uma investigação antropológica, histórica e espiritual sobre as transformações, permanências e a memória viva das Guardiãs por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/PODCAST/Ledxa%20(2).png",
-          "datePublished": "2026-09-28T11:50:00-03:00",
-          "dateModified": "2026-09-28T11:50:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/pombagira-de-cada-geracao#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "Pombagira de cada geração, Pombagira verdadeira, tradição viva, antropologia afro-brasileira, Umbanda, Quimbanda, memória oral, Maria Padilha, Rosa Caveira, Maria Mulambo, Alexia Melusine"
+          "@type": "Question",
+          "name": "Por que é metodologicamente perigoso tentar fixar uma 'biografia oficial' para cada Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tentar atribuir data de nascimento, cidade natal, profissão ou características rígidas como se fossem verdades universais é um vício contemporâneo da cultura de consumo. Uma mesma denominação (como Maria Padilha ou Rosa Caveira) funciona como um receptáculo simbólico acolhendo múltiplas histórias ao longo das décadas, sem que nenhuma delas possa se autoproclamar a única e exclusiva dona do mistério."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/pombagira-de-cada-geracao#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Existe uma 'Pombagira verdadeira' ou definitiva nas tradições de terreiro?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A busca por uma 'Pombagira verdadeira' única e imutável desconsidera a natureza viva e plural das religiões afro-brasileiras. Pombagira não é um catálogo congelado com biografia universal, mas uma tradição oral transmitida de pessoa para pessoa. Cada comunidade, linhagem e época agrega vivências territoriais, culturais e históricas, tornando a diversidade de manifestações uma característica legítima de uma cosmologia dinâmica."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que as narrativas e representações visuais das Pombagiras mudam entre gerações?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O território e os códigos estéticos de cada época moldam a forma como a entidade é descrita e vivenciada. No ambiente urbano, surgem símbolos atrelados à noite, à circulação e ao trabalho, enquanto a música atua como arquivo afetivo e gerador de memória. Roupas e cantigas consideradas 'tradicionais' hoje já foram inovações de gerações passadas, revelando que a tradição se constrói e se ressignifica continuamente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o impacto da internet e das redes sociais na criação de consensos sobre Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A internet acelerou a circulação das narrativas e transformou versões locais em referências nacionais devido à visibilidade algorítmica. No entanto, repetição digital não equivale a documentação histórica ou fundamento litúrgico. A proliferação de vídeos e postagens padronizadas muitas vezes simplifica a complexidade das tradições, gerando falsos consensos que exigem rigor crítico dos pesquisadores."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quando uma tradição se transforma com o tempo, ela deixa de ser uma tradição autêntica?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. Tradição não é imobilidade cadavérica; para sobreviver e continuar dialogando com novas gerações, ela precisa se adaptar às transformações socioculturais sem perder seus fundamentos basilares e vínculos comunitários. O que permanece frequentemente não é a forma externa, mas a força do nome, o fundamento ritual e a capacidade viva de transmissão e pertencimento."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que é metodologicamente perigoso tentar fixar uma 'biografia oficial' para cada Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Tentar atribuir data de nascimento, cidade natal, profissão ou características rígidas como se fossem verdades universais é um vício contemporâneo da cultura de consumo. Uma mesma denominação (como Maria Padilha ou Rosa Caveira) funciona como um receptáculo simbólico acolhendo múltiplas histórias ao longo das décadas, sem que nenhuma delas possa se autoproclamar a única e exclusiva dona do mistério."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como as discussões contemporâneas de gênero e autonomia influenciam a interpretação das Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Cada época relê as forças espirituais com a linguagem de seu tempo. Expressões antigas como 'mulher de gênio forte' hoje dialogam com conceitos de emancipação, autonomia e respeito à pluralidade de corpos e existências. Reconhecer essas novas leituras enriquece a reflexão cultural, desde que não se apaguem as raízes orais e os contextos originários onde tais narrativas nasceram."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a responsabilidade ética da geração atual em relação à memória das Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A geração atual dispõe de recursos digitais sem precedentes para pesquisar, registrar e preservar a memória oral. Contudo, preservar com rigor ético significa também respeitar o silêncio e o sigilo litúrgico: nem tudo que pode ser documentado deve ser exposto como mercadoria na internet. O compromisso ético central consiste em salvaguardar a memória sem transformar o sagrado em produto espetacularizado."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Como as discussões contemporâneas de gênero e autonomia influenciam a interpretação das Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada época relê as forças espirituais com a linguagem de seu tempo. Expressões antigas como 'mulher de gênio forte' hoje dialogam com conceitos de emancipação, autonomia e respeito à pluralidade de corpos e existências. Reconhecer essas novas leituras enriquece a reflexão cultural, desde que não se apaguem as raízes orais e os contextos originários onde tais narrativas nasceram."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a responsabilidade ética da geração atual em relação à memória das Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A geração atual dispõe de recursos digitais sem precedentes para pesquisar, registrar e preservar a memória oral. Contudo, preservar com rigor ético significa também respeitar o silêncio e o sigilo litúrgico: nem tudo que pode ser documentado deve ser exposto como mercadoria na internet. O compromisso ético central consiste em salvaguardar a memória sem transformar o sagrado em produto espetacularizado."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

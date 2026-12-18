@@ -67,176 +67,220 @@
 
     <!-- Schema.org e SEO de Autoridade Avançado (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Mitologia Comparada",
+        "Arquétipos Femininos",
+        "Pombagiras",
+        "Hécate",
+        "Lilith",
+        "Morrigan",
+        "Kali",
+        "Antropologia do Sagrado"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage",
+      "url": "https://pombagiras.com/portal/quatro-faces.html",
+      "name": "Hécate, Lilith, Morrigan e Kali: As Quatro Faces do Feminino | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/quatro-faces.html#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/quatro-faces.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "Mitologia Comparada",
-            "Arquétipos Femininos",
-            "Pombagiras",
-            "Hécate",
-            "Lilith",
-            "Morrigan",
-            "Kali",
-            "Antropologia do Sagrado"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "As Quatro Faces do Feminino",
+          "item": "https://pombagiras.com/portal/quatro-faces.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/quatro-faces.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage"
+      },
+      "headline": "Hécate, Lilith, Morrigan e Kali: As Quatro Faces do Feminino que as Civilizações Temeram",
+      "description": "Uma reflexão teológica e histórica profunda sobre as quatro divindades indomáveis do feminino sagrado que desafiaram civilizações. Por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/fotos/quatro-faces.png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/quatro-faces.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que culturas distintas criaram arquétipos femininos tão semelhantes a Hécate, Lilith, Morrigan e Kali?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque a psique humana e as sociedades ancestrais necessitavam de símbolos arquetípicos para representar a liminaridade, a soberania feminina inegociável, as encruzilhadas do destino e as rupturas inevitáveis da existência que a ordem patriarcal tentou suprimir."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage",
-          "url": "https://pombagiras.com/portal/quatro-faces.html",
-          "name": "Hécate, Lilith, Morrigan e Kali: As Quatro Faces do Feminino | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/quatro-faces.html#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual é a conexão arquetípica entre essas deusas e as Pombagiras das tradições afro-brasileiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todas habitam os espaços liminares, as encruzilhadas e as margens da ordem estabelecida; operam como guardiãs de passagens e representam o feminino livre, insubmisso e transformador que restaura a autonomia e enfrenta as hipocrisias morais."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/quatro-faces.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "As Quatro Faces do Feminino",
-              "item": "https://pombagiras.com/portal/quatro-faces.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Kali e Morrigan são divindades ligadas à maldade ou à destruição gratuita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Na teologia comparada, Kali destrói as ilusões do ego e a estagnação para permitir a libertação espiritual, enquanto Morrigan anuncia a transmutação cíclica e o fim necessário de velhas eras para que novas ordens floresçam."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/quatro-faces.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage"
-          },
-          "headline": "Hécate, Lilith, Morrigan e Kali: As Quatro Faces do Feminino que as Civilizações Temeram",
-          "description": "Uma reflexão teológica e histórica profunda sobre as quatro divindades indomáveis do feminino sagrado que desafiaram civilizações. Por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/fotos/quatro-faces.png",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00"
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/quatro-faces.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/quatro-faces.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Por que culturas distintas criaram arquétipos femininos tão semelhantes a Hécate, Lilith, Morrigan e Kali?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque a psique humana e as sociedades ancestrais necessitavam de símbolos arquetípicos para representar a liminaridade, a soberania feminina inegociável, as encruzilhadas do destino e as rupturas inevitáveis da existência que a ordem patriarcal tentou suprimir."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a conexão arquetípica entre essas deusas e as Pombagiras das tradições afro-brasileiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Todas habitam os espaços liminares, as encruzilhadas e as margens da ordem estabelecida; operam como guardiãs de passagens e representam o feminino livre, insubmisso e transformador que restaura a autonomia e enfrenta as hipocrisias morais."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Kali e Morrigan são divindades ligadas à maldade ou à destruição gratuita?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Na teologia comparada, Kali destrói as ilusões do ego e a estagnação para permitir a libertação espiritual, enquanto Morrigan anuncia a transmutação cíclica e o fim necessário de velhas eras para que novas ordens floresçam."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Lilith e Hécate são sinônimos de forças demoníacas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Apenas sob a ótica de dogmas monoteístas posteriores que demonizaram a autonomia feminina. Historicamente, Hécate era a guardiã luminosa das escolhas e passagens na Grécia Antiga, e Lilith o símbolo da recusa radical à submissão forçada e da reivindicação de igualdade e soberania."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Lilith e Hécate são sinônimos de forças demoníacas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apenas sob a ótica de dogmas monoteístas posteriores que demonizaram a autonomia feminina. Historicamente, Hécate era a guardiã luminosa das escolhas e passagens na Grécia Antiga, e Lilith o símbolo da recusa radical à submissão forçada e da reivindicação de igualdade e soberania."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

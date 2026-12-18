@@ -67,200 +67,239 @@
 
     <!-- Unified Knowledge Graph Schema (JSON-LD) para Buscadores e LLMs -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia afro-brasileira e ensaísta."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo antropológico sobre Pombagiras e Exus.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/segredo/#webpage",
+      "url": "https://pombagiras.com/segredo/",
+      "name": "O que não pode ser publicado: Segredo, silêncio e os limites da documentação nas tradições das Pombagiras",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/segredo/#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-subtitle"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/segredo/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia afro-brasileira e ensaísta.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora Criativa",
-            "Autora e Ensaísta"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Segredo e Silêncio",
+          "item": "https://pombagiras.com/segredo/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/segredo/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/segredo/#webpage"
+      },
+      "headline": "O que não pode ser publicado: Segredo, silêncio e os limites da documentação nas tradições das Pombagiras",
+      "description": "Existe uma contradição no coração de qualquer projeto que pretenda preservar uma tradição oral. Uma reflexão ética e antropológica sobre patrimônio imaterial, IPHAN, segredo religioso e os limites da documentação por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/DONATIVOS/SEGREDO.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/segredo/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-22T08:30:00-03:00",
+      "dateModified": "2026-09-22T08:30:00-03:00",
+      "keywords": "Pombagira, Segredo religioso, Silêncio ritual, Tradição oral, Patrimônio Imaterial, IPHAN, Ética da documentação, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/segredo/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Preservar uma tradição oral de Pombagira significa registrar e publicar tudo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. O patrimônio imaterial, conforme conceituado pelo IPHAN e pelas próprias comunidades tradicionais, é vivo, dinâmico e contínuo. Preservar envolve identificar e investigar, mas também respeitar os limites, a autoridade das comunidades e a decisão soberana sobre o que deve permanecer reservado e transmitido apenas pela convivência."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo antropológico sobre Pombagiras e Exus.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Por que o silêncio é considerado uma tecnologia cultural de transmissão?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na tradição oral, o silêncio não é ausência de informação ou vazio. Ele ensina a postura correta, o momento exato de observar, a maturidade de saber quando não perguntar e a percepção de que certos conhecimentos dependem de tempo, ritmo e preparação mútua entre mestre e aprendiz."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/segredo/#webpage",
-          "url": "https://pombagiras.com/segredo/",
-          "name": "O que não pode ser publicado: Segredo, silêncio e os limites da documentação nas tradições das Pombagiras",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/segredo/#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".article-title",
-              ".article-subtitle"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual é a diferença entre conhecimento público, restrito e reservado no terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O conhecimento público circula abertamente para consulta e acolhimento; o restrito pertence a graus específicos de iniciação ou responsabilidade comunitária; e o reservado faz parte do fundamento íntimo de uma casa ou linhagem que não foi concebido para ser exposto fora de seu contexto ritual específico."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/segredo/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Segredo e Silêncio",
-              "item": "https://pombagiras.com/segredo/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Ter acesso ou presenciar uma cerimônia dá ao pesquisador o direito de divulgá-la?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De forma alguma. Ter ouvido não significa receber autorização para reproduzir, e ter fotografado não transfere direito cultural de publicação. A pergunta metodológica primordial da ética de pesquisa não é 'como posso registrar?', mas 'o que esta comunidade considera apropriado registrar e com qual autorização?'."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/segredo/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/segredo/#webpage"
-          },
-          "headline": "O que não pode ser publicado: Segredo, silêncio e os limites da documentação nas tradições das Pombagiras",
-          "description": "Existe uma contradição no coração de qualquer projeto que pretenda preservar uma tradição oral. Uma reflexão ética e antropológica sobre patrimônio imaterial, IPHAN, segredo religioso e os limites da documentação por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/DONATIVOS/SEGREDO.png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/segredo/#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-22T08:30:00-03:00",
-          "dateModified": "2026-09-22T08:30:00-03:00",
-          "keywords": "Pombagira, Segredo religioso, Silêncio ritual, Tradição oral, Patrimônio Imaterial, IPHAN, Ética da documentação, Alexia Melusine"
+          "@type": "Question",
+          "name": "Por que segredo religioso não deve ser confundido com conspiração ou ocultismo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O segredo tradicional é uma forma de proteção do sentido e do rito. Um fundamento pode ser reservado porque sua compreensão exige preparação, porque pertence à esfera privada de uma família espiritual ou porque perde o significado vital quando isolado em legendas digitais descontextualizadas."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/segredo/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Preservar uma tradição oral de Pombagira significa registrar e publicar tudo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. O patrimônio imaterial, conforme conceituado pelo IPHAN e pelas próprias comunidades tradicionais, é vivo, dinâmico e contínuo. Preservar envolve identificar e investigar, mas também respeitar os limites, a autoridade das comunidades e a decisão soberana sobre o que deve permanecer reservado e transmitido apenas pela convivência."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o silêncio é considerado uma tecnologia cultural de transmissão?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Na tradição oral, o silêncio não é ausência de informação ou vazio. Ele ensina a postura correta, o momento exato de observar, a maturidade de saber quando não perguntar e a percepção de que certos conhecimentos dependem de tempo, ritmo e preparação mútua entre mestre e aprendiz."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre conhecimento público, restrito e reservado no terreiro?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O conhecimento público circula abertamente para consulta e acolhimento; o restrito pertence a graus específicos de iniciação ou responsabilidade comunitária; e o reservado faz parte do fundamento íntimo de uma casa ou linhagem que não foi concebido para ser exposto fora de seu contexto ritual específico."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Ter acesso ou presenciar uma cerimônia dá ao pesquisador o direito de divulgá-la?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "De forma alguma. Ter ouvido não significa receber autorização para reproduzir, e ter fotografado não transfere direito cultural de publicação. A pergunta metodológica primordial da ética de pesquisa não é 'como posso registrar?', mas 'o que esta comunidade considera apropriado registrar e com qual autorização?'."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que segredo religioso não deve ser confundido com conspiração ou ocultismo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O segredo tradicional é uma forma de proteção do sentido e do rito. Um fundamento pode ser reservado porque sua compreensão exige preparação, porque pertence à esfera privada de uma família espiritual ou porque perde o significado vital quando isolado em legendas digitais descontextualizadas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o problema central da gravação e da câmera em contextos sagrados?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A câmera não é neutra: ela transforma uma experiência temporal e relacional viva em objeto visual fixo. Na era digital, registros retirados de seu contexto adquirem vida própria, circulam de forma incontrolável e correm o risco de transformar fundamentos espirituais em simples mercadoria ou entretenimento."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que é a 'ética do não saber' proposta na documentação cultural?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É o reconhecimento humilde e honesto dos limites do pesquisador, sabendo dizer 'não sei', 'isso não foi autorizado para divulgação' ou 'esse saber pertence exclusivamente à tradição oral daquela casa'. Isso não enfraquece a pesquisa; ao contrário, valida seu rigor e respeito aos grupos mantenedores."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é o problema central da gravação e da câmera em contextos sagrados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A câmera não é neutra: ela transforma uma experiência temporal e relacional viva em objeto visual fixo. Na era digital, registros retirados de seu contexto adquirem vida própria, circulam de forma incontrolável e correm o risco de transformar fundamentos espirituais em simples mercadoria ou entretenimento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é a 'ética do não saber' proposta na documentação cultural?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É o reconhecimento humilde e honesto dos limites do pesquisador, sabendo dizer 'não sei', 'isso não foi autorizado para divulgação' ou 'esse saber pertence exclusivamente à tradição oral daquela casa'. Isso não enfraquece a pesquisa; ao contrário, valida seu rigor e respeito aos grupos mantenedores."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>

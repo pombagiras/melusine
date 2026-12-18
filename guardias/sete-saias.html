@@ -58,174 +58,246 @@
 
     <!-- Unified JSON-LD Schema.org Graph -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "description": "Curadora do ecossistema Pombagiras.com, dedicada à desmistificação e preservação ética das guardiãs de Esquerda."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "POMBAGIRAS.COM",
+      "description": "Portal de Desmistificação, Arte & Filosofia Ancestral das Guardiãs de Esquerda.",
+      "publisher": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/guardias/sete-saias.html#dataset",
+      "name": "Dataset Teológico e Litúrgico de Pombagira Sete Saias",
+      "description": "Base taxonômica, correspondências rituais, atributos sagrados e fundamentos arquetípicos da Guardiã Pombagira Sete Saias.",
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "creator": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "keywords": [
+        "Sete Saias",
+        "Pombagira",
+        "Umbanda",
+        "Quimbanda",
+        "Oxumaré",
+        "Sete Cores",
+        "Sagitário"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/guardias/sete-saias.html#webpage",
+      "url": "https://pombagiras.com/guardias/sete-saias.html",
+      "name": "Pombagira Sete Saias: Alegria, Versatilidade e os Sete Caminhos | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/pombagira_sete_saias.png"
+      },
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-11-03T07:00:00-03:00",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/guardias/sete-saias.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://alexiamelusine.com/#person",
-          "name": "Alexia Melusine",
-          "url": "https://alexiamelusine.com",
-          "sameAs": [
-            "https://pombagiras.com/alexiamelusine/",
-            "https://www.wikidata.org/wiki/Q139714039"
-          ],
-          "jobTitle": "Pesquisadora e Ensaísta de Filosofia Religiosa",
-          "description": "Curadora do ecossistema Pombagiras.com, dedicada à desmistificação e preservação ética das guardiãs de Esquerda."
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portal",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "POMBAGIRAS.COM",
-          "description": "Portal de Desmistificação, Arte & Filosofia Ancestral das Guardiãs de Esquerda.",
-          "publisher": {
-            "@id": "https://alexiamelusine.com/#person"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guardiãs",
+          "item": "https://pombagiras.com/guardias/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "POMBAGIRAS.COM",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png",
-            "width": 512,
-            "height": 512
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pombagira Sete Saias",
+          "item": "https://pombagiras.com/guardias/sete-saias.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/guardias/sete-saias.html#article",
+      "headline": "Pombagira Sete Saias: Alegria, Versatilidade e os Sete Caminhos",
+      "description": "Estudo aprofundado sobre Pombagira Sete Saias: história, mistérios, oração sagrada e regência espiritual por Alexia Melusine.",
+      "mainEntityOfPage": "https://pombagiras.com/guardias/sete-saias.html",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-11-03T07:00:00-03:00",
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/pombagira_sete_saias.png",
+        "width": 1200,
+        "height": 675
+      },
+      "inLanguage": "pt-BR",
+      "keywords": [
+        "Pombagira Sete Saias",
+        "Sete Saias",
+        "Umbanda",
+        "Quimbanda",
+        "Oxumaré",
+        "Sagitário",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/guardias/sete-saias.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é o arquétipo principal e o mistério de Pombagira Sete Saias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pombagira Sete Saias corporifica o mistério da multiplicidade de caminhos, versatilidade, transmutação e celebração da vida. Cada uma de suas sete saias simboliza uma esfera de atuação espiritual, uma encruzilhada de possibilidades e um raio de energia do arco-íris regido por Oxumaré. Ela atua desfazendo bloqueios com leveza, dança e alegria contagiante, sem jamais abrir mão de sua imensa autoridade litúrgica."
           }
         },
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/guardias/sete-saias.html#dataset",
-          "name": "Dataset Teológico e Litúrgico de Pombagira Sete Saias",
-          "description": "Base taxonômica, correspondências rituais, atributos sagrados e fundamentos arquetípicos da Guardiã Pombagira Sete Saias.",
-          "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-          "creator": {
-            "@id": "https://alexiamelusine.com/#person"
-          },
-          "keywords": ["Sete Saias", "Pombagira", "Umbanda", "Quimbanda", "Oxumaré", "Sete Cores", "Sagitário"]
+          "@type": "Question",
+          "name": "Qual é a regência astral e orixá de afinidade de Pombagira Sete Saias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na Umbanda e Quimbanda tradicional, sua vibração afina-se primordialmente com o arquétipo expansivo e aventureiro de Sagitário e com o mistério de Oxumaré (o orixá do movimento contínuo, da renovação e dos ciclos da cobra e do arco-íris). Ela manipula energias em espiral para transformar a estagnação em fluidez e progresso."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/guardias/sete-saias.html#webpage",
-          "url": "https://pombagiras.com/guardias/sete-saias.html",
-          "name": "Pombagira Sete Saias: Alegria, Versatilidade e os Sete Caminhos | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/pombagira_sete_saias.png"
-          },
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-11-03T07:00:00-03:00",
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Quais são as cores, velas e elementos sagrados utilizados em seus ritos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pombagira Sete Saias responde à totalidade das sete cores do arco-íris, com ênfase no vermelho, amarelo, azul, verde, laranja, violeta e rosa. Em seus trabalhos, utilizam-se velas multicoloridas ou de sete cores, fitas de cetim coloridas, champagne rosé de boa qualidade, rosas de diversas tonalidades e adornos vibrantes que simbolizam fartura e beleza."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/guardias/sete-saias.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Portal",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Guardiãs",
-              "item": "https://pombagiras.com/guardias/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Pombagira Sete Saias",
-              "item": "https://pombagiras.com/guardias/sete-saias.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Onde se localizam os principais pontos de força de Pombagira Sete Saias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seus pontos de força e irradiação concentram-se em encruzilhadas abertas e movimentadas (especialmente cruzamentos em T ou Y cheios de vida), salões de festa, rodas de samba, praças arborizadas e locais onde haja celebração, arte e circulação constante de pessoas."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/guardias/sete-saias.html#article",
-          "headline": "Pombagira Sete Saias: Alegria, Versatilidade e os Sete Caminhos",
-          "description": "Estudo aprofundado sobre Pombagira Sete Saias: história, mistérios, oração sagrada e regência espiritual por Alexia Melusine.",
-          "mainEntityOfPage": "https://pombagiras.com/guardias/sete-saias.html",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-11-03T07:00:00-03:00",
-          "author": {
-            "@id": "https://alexiamelusine.com/#person"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/pombagira_sete_saias.png",
-            "width": 1200,
-            "height": 675
-          },
-          "inLanguage": "pt-BR",
-          "keywords": ["Pombagira Sete Saias", "Sete Saias", "Umbanda", "Quimbanda", "Oxumaré", "Sagitário", "Alexia Melusine"]
+          "@type": "Question",
+          "name": "Qual é a melhor lua e horário para firmar orações e oferendas para Sete Saias?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O momento de maior ápice energético é durante a Lua Cheia (que simboliza plenitude, expansão e celebração) ou na Lua Crescente. Os horários mais propícios são às 19:00 (o despertar da noite e do movimento social) ou durante tardes ensolaradas de sábado e sexta-feira."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/guardias/sete-saias.html#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Qual é o arquétipo principal e o mistério de Pombagira Sete Saias?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pombagira Sete Saias corporifica o mistério da multiplicidade de caminhos, versatilidade, transmutação e celebração da vida. Cada uma de suas sete saias simboliza uma esfera de atuação espiritual, uma encruzilhada de possibilidades e um raio de energia do arco-íris regido por Oxumaré. Ela atua desfazendo bloqueios com leveza, dança e alegria contagiante, sem jamais abrir mão de sua imensa autoridade litúrgica."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a regência astral e orixá de afinidade de Pombagira Sete Saias?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Na Umbanda e Quimbanda tradicional, sua vibração afina-se primordialmente com o arquétipo expansivo e aventureiro de Sagitário e com o mistério de Oxumaré (o orixá do movimento contínuo, da renovação e dos ciclos da cobra e do arco-íris). Ela manipula energias em espiral para transformar a estagnação em fluidez e progresso."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quais são as cores, velas e elementos sagrados utilizados em seus ritos?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pombagira Sete Saias responde à totalidade das sete cores do arco-íris, com ênfase no vermelho, amarelo, azul, verde, laranja, violeta e rosa. Em seus trabalhos, utilizam-se velas multicoloridas ou de sete cores, fitas de cetim coloridas, champagne rosé de boa qualidade, rosas de diversas tonalidades e adornos vibrantes que simbolizam fartura e beleza."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Onde se localizam os principais pontos de força de Pombagira Sete Saias?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Seus pontos de força e irradiação concentram-se em encruzilhadas abertas e movimentadas (especialmente cruzamentos em T ou Y cheios de vida), salões de festa, rodas de samba, praças arborizadas e locais onde haja celebração, arte e circulação constante de pessoas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a melhor lua e horário para firmar orações e oferendas para Sete Saias?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O momento de maior ápice energético é durante a Lua Cheia (que simboliza plenitude, expansão e celebração) ou na Lua Crescente. Os horários mais propícios são às 19:00 (o despertar da noite e do movimento social) ou durante tardes ensolaradas de sábado e sexta-feira."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como Pombagira Sete Saias atua na cura emocional e quebra de demandas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sua atuação ocorre desfazendo amarras espirituais através do movimento giratório, dissipando energias densas de tristeza, depressão e desesperança com vibrações de vitalidade e alegria. Ela ensina que a cura espiritual muitas vezes começa pelo resgate da autoestima, da flexibilidade diante das mudanças e da coragem para explorar novos caminhos."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Como Pombagira Sete Saias atua na cura emocional e quebra de demandas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sua atuação ocorre desfazendo amarras espirituais através do movimento giratório, dissipando energias densas de tristeza, depressão e desesperança com vibrações de vitalidade e alegria. Ela ensina que a cura espiritual muitas vezes começa pelo resgate da autoestima, da flexibilidade diante das mudanças e da coragem para explorar novos caminhos."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Canônicos -->

@@ -71,202 +71,252 @@
 
     <!-- Unified Knowledge Graph Schema (JSON-LD) para Buscadores e LLMs -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine é pesquisadora independente de antropologia afro-brasileira, desenvolvedora web e ensaísta."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo antropológico sobre Pombagiras e Exus.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/glossario/#webpage",
+      "url": "https://pombagiras.com/glossario/",
+      "name": "Glossário Regional de Pombagira: Palavras que Mudam de Lugar, Tradição e Contexto",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/glossario/#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/glossario/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine é pesquisadora independente de antropologia afro-brasileira, desenvolvedora web e ensaísta.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Autora e Ensaísta"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Glossário Regional",
+          "item": "https://pombagiras.com/glossario/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/glossario/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/glossario/#webpage"
+      },
+      "headline": "Glossário Regional de Pombagira: Palavras que Mudam de Lugar, Tradição e Contexto",
+      "description": "Atlas linguístico e documental sobre os termos, expressões e fundamentos das Pombagiras, Exus, Umbanda e Quimbanda por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/DONATIVOS/GLOSSARIO%20(2).png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/glossario/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-22T09:30:00-03:00",
+      "dateModified": "2026-09-22T09:30:00-03:00"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://pombagiras.com/glossario/#termset",
+      "name": "Glossário e Atlas Linguístico das Pombagiras",
+      "description": "Acervo semântico e antropológico de verbetes relacionados às tradições das Pombagiras, Umbanda e Quimbanda.",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "termCode": "pombagira",
+          "name": "Pombagira",
+          "description": "Entidade espiritual feminina cultuada na Umbanda e Quimbanda brasileira, associada à encruzilhada, autonomia, quebra de demandas e transformação."
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "laroye",
+          "name": "Laroyê",
+          "description": "Saudação sagrada de origem iorubá reservada exclusivamente a Exus e Pombagiras."
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "mojuba",
+          "name": "Mojubá",
+          "description": "Expressão de reverência e deferência solene que significa 'eu apresento minhas homenagens'."
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "tronqueira",
+          "name": "Tronqueira",
+          "description": "Espaço sagrado e consagrado na entrada do terreiro que abriga os assentamentos e firmezas de Exu e Pombagira."
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "pade",
+          "name": "Padê",
+          "description": "Oferenda primordial de farinha de mandioca temperada oferecida a Exu antes de qualquer rito."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/glossario/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que este projeto é um glossário e não um 'dicionário' definitivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A palavra 'dicionário' pressupõe autoridade centralizadora e definições fixas universais. A linguagem das Pombagiras é dinâmica, viva e territorial: este glossário documenta usos, contextos e linhagens sem transformar uma prática particular em dogma absoluto."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo antropológico sobre Pombagiras e Exus.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Uma mesma palavra pode ter significados diferentes em casas ou tradições distintas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Palavras como 'esquerda', 'trabalho', 'guia', 'falange' ou 'moça' possuem sentidos litúrgicos e práticos que variam enormemente entre Umbanda, Quimbanda, Candomblé e tradições regionais como o Catimbó-Jurema."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/glossario/#webpage",
-          "url": "https://pombagiras.com/glossario/",
-          "name": "Glossário Regional de Pombagira: Palavras que Mudam de Lugar, Tradição e Contexto",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/glossario/#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "O que significam os selos de grau de documentação (verde, amarelo e vermelho)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O selo verde indica registro histórico, etnográfico ou bibliográfico consistente; o amarelo indica prática comunitária consolidada com etimologia ou origem debatida; e o vermelho sinaliza tradição transmitida puramente por via oral sem fontes documentais escritas antigas."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/glossario/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Glossário Regional",
-              "item": "https://pombagiras.com/glossario/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Como a internet fabrica e espalha falsas etimologias sobre Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frequentemente, criadores de conteúdo repetem mitos inventados recentemente sem base histórica. Com o tempo, a repetição algorítmica passa a ser tratada como verdade antiga. O glossário ensina o leitor a diferenciar tradição oral legítima de invenção digital recente."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/glossario/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/glossario/#webpage"
-          },
-          "headline": "Glossário Regional de Pombagira: Palavras que Mudam de Lugar, Tradição e Contexto",
-          "description": "Atlas linguístico e documental sobre os termos, expressões e fundamentos das Pombagiras, Exus, Umbanda e Quimbanda por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/DONATIVOS/GLOSSARIO%20(2).png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/glossario/#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-22T09:30:00-03:00",
-          "dateModified": "2026-09-22T09:30:00-03:00"
-        },
-        {
-          "@type": "DefinedTermSet",
-          "@id": "https://pombagiras.com/glossario/#termset",
-          "name": "Glossário e Atlas Linguístico das Pombagiras",
-          "description": "Acervo semântico e antropológico de verbetes relacionados às tradições das Pombagiras, Umbanda e Quimbanda.",
-          "hasDefinedTerm": [
-            {
-              "@type": "DefinedTerm",
-              "termCode": "pombagira",
-              "name": "Pombagira",
-              "description": "Entidade espiritual feminina cultuada na Umbanda e Quimbanda brasileira, associada à encruzilhada, autonomia, quebra de demandas e transformação."
-            },
-            {
-              "@type": "DefinedTerm",
-              "termCode": "laroye",
-              "name": "Laroyê",
-              "description": "Saudação sagrada de origem iorubá reservada exclusivamente a Exus e Pombagiras."
-            },
-            {
-              "@type": "DefinedTerm",
-              "termCode": "mojuba",
-              "name": "Mojubá",
-              "description": "Expressão de reverência e deferência solene que significa 'eu apresento minhas homenagens'."
-            },
-            {
-              "@type": "DefinedTerm",
-              "termCode": "tronqueira",
-              "name": "Tronqueira",
-              "description": "Espaço sagrado e consagrado na entrada do terreiro que abriga os assentamentos e firmezas de Exu e Pombagira."
-            },
-            {
-              "@type": "DefinedTerm",
-              "termCode": "pade",
-              "name": "Padê",
-              "description": "Oferenda primordial de farinha de mandioca temperada oferecida a Exu antes de qualquer rito."
-            }
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/glossario/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Por que este projeto é um glossário e não um 'dicionário' definitivo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A palavra 'dicionário' pressupõe autoridade centralizadora e definições fixas universais. A linguagem das Pombagiras é dinâmica, viva e territorial: este glossário documenta usos, contextos e linhagens sem transformar uma prática particular em dogma absoluto."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma mesma palavra pode ter significados diferentes em casas ou tradições distintas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. Palavras como 'esquerda', 'trabalho', 'guia', 'falange' ou 'moça' possuem sentidos litúrgicos e práticos que variam enormemente entre Umbanda, Quimbanda, Candomblé e tradições regionais como o Catimbó-Jurema."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significam os selos de grau de documentação (verde, amarelo e vermelho)?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O selo verde indica registro histórico, etnográfico ou bibliográfico consistente; o amarelo indica prática comunitária consolidada com etimologia ou origem debatida; e o vermelho sinaliza tradição transmitida puramente por via oral sem fontes documentais escritas antigas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como a internet fabrica e espalha falsas etimologias sobre Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Frequentemente, criadores de conteúdo repetem mitos inventados recentemente sem base histórica. Com o tempo, a repetição algorítmica passa a ser tratada como verdade antiga. O glossário ensina o leitor a diferenciar tradição oral legítima de invenção digital recente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença real entre uma falange e uma entidade individual?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A falange é uma corrente coletiva e arquetípica (como Maria Padilha ou Rosa Caveira) que congrega milhares de espíritos afins; a entidade é o espírito singular específico que se manifesta através de um médium individual na gira."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é a diferença real entre uma falange e uma entidade individual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A falange é uma corrente coletiva e arquetípica (como Maria Padilha ou Rosa Caveira) que congrega milhares de espíritos afins; a entidade é o espírito singular específico que se manifesta através de um médium individual na gira."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>

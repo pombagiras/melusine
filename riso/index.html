@@ -64,232 +64,268 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das religiões afro-brasileiras",
+        "O Riso Ritual",
+        "Gargalhada das Pombagiras",
+        "Desmistificação Religiosa",
+        "Arquitetura de Conhecimento Ancestral"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/riso#webpage",
+      "url": "https://pombagiras.com/riso",
+      "name": "O Riso das Pombagiras: Linguagem, Mistério e Espelho Ritual | POMBAGIRAS.COM",
+      "description": "Por que tantas Pombagiras riem? Uma análise profunda sobre a gargalhada sagrada, pedagogia espiritual, desmistificação e resistência por Alexia Melusine.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/riso#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-title",
+          ".speakable-description"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/riso#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia das religiões afro-brasileiras",
-            "O Riso Ritual",
-            "Gargalhada das Pombagiras",
-            "Desmistificação Religiosa",
-            "Arquitetura de Conhecimento Ancestral"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
-        },
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Riso das Pombagiras",
+          "item": "https://pombagiras.com/riso"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/riso#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/riso#webpage"
+      },
+      "headline": "O Riso das Pombagiras: Linguagem, Mistério e Espelho Ritual",
+      "description": "Uma análise profunda sobre a gargalhada, o mistério, a pedagogia espiritual e a resistência ancestral das Pombagiras na Umbanda e Quimbanda.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/RISO/RISO%20(1).png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/riso#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-14T08:00:00-03:00",
+      "dateModified": "2026-09-14T08:00:00-03:00",
+      "keywords": "Pombagira, Riso, Gargalhada, Descarrego, Umbanda, Quimbanda, Desmistificação, Sagrado Feminino, Resistência, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/riso#faq",
+      "mainEntity": [
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "Question",
+          "name": "Por que tantas Pombagiras riem na gira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A gargalhada da Pombagira não possui uma tradução única ou universal. Na experiência ritual e nas pesquisas antropológicas, o riso cumpre múltiplas funções: atua como linguagem corporal e sonora, estabelece presença, desafia hierarquias e moralismos, desconstrói pretensões e acolhe o consulente devolvendo-lhe a própria responsabilidade."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/riso#webpage",
-          "url": "https://pombagiras.com/riso",
-          "name": "O Riso das Pombagiras: Linguagem, Mistério e Espelho Ritual | POMBAGIRAS.COM",
-          "description": "Por que tantas Pombagiras riem? Uma análise profunda sobre a gargalhada sagrada, pedagogia espiritual, desmistificação e resistência por Alexia Melusine.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/riso#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".speakable-title",
-              ".speakable-description"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "A gargalhada da Pombagira serve exclusivamente para descarrego espiritual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não exclusivamente. Embora em diversas tradições de terreiro a gargalhada seja compreendida como um movimento vibratório capaz de cortar energias densas e promover descarrego, reduzi-la apenas a isso empobrece seu significado. O riso é também comunicação, ensinamento pedagógico, enfrentamento e afirmação de soberania."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/riso#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Riso das Pombagiras",
-              "item": "https://pombagiras.com/riso"
-            }
-          ]
+          "@type": "Question",
+          "name": "O riso da Pombagira é deboche ou zombaria da dor alheia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A Pombagira não caçoa do sofrimento humano genuíno. Quando há ironia ou zombaria em sua manifestação, ela se dirige às pretensões de controle, à hipocrisia, às mentiras que a pessoa conta para si mesma e às tentativas de terceirizar escolhas, funcionando como um espelho de autorreflexão e não como crueldade."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/riso#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/riso#webpage"
-          },
-          "headline": "O Riso das Pombagiras: Linguagem, Mistério e Espelho Ritual",
-          "description": "Uma análise profunda sobre a gargalhada, o mistério, a pedagogia espiritual e a resistência ancestral das Pombagiras na Umbanda e Quimbanda.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/RISO/RISO%20(1).png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/riso#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-14T08:00:00-03:00",
-          "dateModified": "2026-09-14T08:00:00-03:00",
-          "keywords": "Pombagira, Riso, Gargalhada, Descarrego, Umbanda, Quimbanda, Desmistificação, Sagrado Feminino, Resistência, Alexia Melusine"
+          "@type": "Question",
+          "name": "Toda Pombagira tem a obrigação de gargalhar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Trata-se de um equívoco frequente alimentado por estereótipos da internet. Existem Pombagiras com manifestações silenciosas, graves, austeras e contidas, cuja força se expressa pela firmeza do olhar, pelos passos rituais ou pelo próprio silêncio. A ausência de riso não indica fraqueza espiritual."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/riso#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Por que tantas Pombagiras riem na gira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A gargalhada da Pombagira não possui uma tradução única ou universal. Na experiência ritual e nas pesquisas antropológicas, o riso cumpre múltiplas funções: atua como linguagem corporal e sonora, estabelece presença, desafia hierarquias e moralismos, desconstrói pretensões e acolhe o consulente devolvendo-lhe a própria responsabilidade."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A gargalhada da Pombagira serve exclusivamente para descarrego espiritual?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não exclusivamente. Embora em diversas tradições de terreiro a gargalhada seja compreendida como um movimento vibratório capaz de cortar energias densas e promover descarrego, reduzi-la apenas a isso empobrece seu significado. O riso é também comunicação, ensinamento pedagógico, enfrentamento e afirmação de soberania."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O riso da Pombagira é deboche ou zombaria da dor alheia?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A Pombagira não caçoa do sofrimento humano genuíno. Quando há ironia ou zombaria em sua manifestação, ela se dirige às pretensões de controle, à hipocrisia, às mentiras que a pessoa conta para si mesma e às tentativas de terceirizar escolhas, funcionando como um espelho de autorreflexão e não como crueldade."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Toda Pombagira tem a obrigação de gargalhar?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Trata-se de um equívoco frequente alimentado por estereótipos da internet. Existem Pombagiras com manifestações silenciosas, graves, austeras e contidas, cuja força se expressa pela firmeza do olhar, pelos passos rituais ou pelo próprio silêncio. A ausência de riso não indica fraqueza espiritual."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O volume ou timbre da gargalhada é prova de incorporação autêntica?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "De forma alguma. A tradição de terreiro e a experiência religiosa ensinam que não existe 'teste da gargalhada'. O volume, a duração e o timbre não atestam autenticidade mediúnica. O que valida uma manifestação é o conjunto ritual completo: comportamento ético, fundamentos, firmeza, respeito e a memória da comunidade do terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a Pombagira muitas vezes ri diante de uma pergunta do consulente?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O riso funciona como uma pedagogia da desestabilização. Diante de perguntas que buscam previsões mágicas para fugir de decisões reais (como 'ele vai voltar?'), a gargalhada desconcerta, desmonta a fantasia de controle e devolve a responsabilidade para a consciência de quem perguntou ('por que você quer que ele volte?')."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a relação entre o riso da Pombagira e a resistência do feminino?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Historicamente, a sociedade patriarcal tentou policiar e silenciar o corpo e o riso das mulheres. A gargalhada livre, altiva e sem amarras da Pombagira quebra os moldes da docilidade feminina domesticada, configurando uma insubordinação corporal sagrada e uma tecnologia de sobrevivência e continuidade cultural afro-brasileira."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O volume ou timbre da gargalhada é prova de incorporação autêntica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "De forma alguma. A tradição de terreiro e a experiência religiosa ensinam que não existe 'teste da gargalhada'. O volume, a duração e o timbre não atestam autenticidade mediúnica. O que valida uma manifestação é o conjunto ritual completo: comportamento ético, fundamentos, firmeza, respeito e a memória da comunidade do terreiro."
+          }
         },
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/#knowledge-graph",
-          "name": "Pombagiras Knowledge Graph",
-          "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "keywords": [
-            "Pombagira",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Riso Ritual",
-            "Gargalhada de Pombagira",
-            "Arquétipos Espirituais",
-            "Antropologia Afro-Brasileira"
-          ]
+          "@type": "Question",
+          "name": "Por que a Pombagira muitas vezes ri diante de uma pergunta do consulente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O riso funciona como uma pedagogia da desestabilização. Diante de perguntas que buscam previsões mágicas para fugir de decisões reais (como 'ele vai voltar?'), a gargalhada desconcerta, desmonta a fantasia de controle e devolve a responsabilidade para a consciência de quem perguntou ('por que você quer que ele volte?')."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a relação entre o riso da Pombagira e a resistência do feminino?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Historicamente, a sociedade patriarcal tentou policiar e silenciar o corpo e o riso das mulheres. A gargalhada livre, altiva e sem amarras da Pombagira quebra os moldes da docilidade feminina domesticada, configurando uma insubordinação corporal sagrada e uma tecnologia de sobrevivência e continuidade cultural afro-brasileira."
+          }
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/#knowledge-graph",
+      "name": "Pombagiras Knowledge Graph",
+      "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "keywords": [
+        "Pombagira",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Riso Ritual",
+        "Gargalhada de Pombagira",
+        "Arquétipos Espirituais",
+        "Antropologia Afro-Brasileira"
+      ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS Personalizado & Mobile-First Fiel ao Sistema Pombagiras -->

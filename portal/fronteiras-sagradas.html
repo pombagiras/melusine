@@ -67,200 +67,244 @@
 
     <!-- Schema.org e SEO de Autoridade Avançado (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das religiões afro-brasileiras",
+        "Ética nos pedidos espirituais",
+        "Soberania de Pombagira",
+        "Desmistificação de amarrações"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras. +200 páginas de conteúdo sagrado.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "foundingDate": "2024-01-01"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage",
+      "url": "https://pombagiras.com/portal/fronteiras-sagradas.html",
+      "name": "Fronteiras Sagradas: Por Que Seu Pedido à Pombagira Pode Ser Espiritualmente Ofensivo | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-subtitle"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia das religiões afro-brasileiras",
-            "Ética nos pedidos espirituais",
-            "Soberania de Pombagira",
-            "Desmistificação de amarrações"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras. +200 páginas de conteúdo sagrado.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com",
-          "foundingDate": "2024-01-01"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Fronteiras Sagradas: Por Que Seu Pedido à Pombagira Pode Ser Espiritualmente Ofensivo",
+          "item": "https://pombagiras.com/portal/fronteiras-sagradas.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage"
+      },
+      "headline": "Fronteiras Sagradas: Por Que Seu Pedido à Pombagira Pode Ser Espiritualmente Ofensivo",
+      "alternativeHeadline": "Uma análise profunda sobre a ética nos pedidos espirituais, devoção vs conveniência e a soberania das Guardiãs",
+      "description": "Uma análise profunda sobre a ética nos pedidos espirituais, o erro da negociação mercantil com Pombagiras, devoção vs conveniência, autonomia e a soberania das Guardiãs por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/BOM.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00",
+      "articleSection": "Ética Espiritual",
+      "keywords": [
+        "Fronteiras Sagradas",
+        "pedidos a Pombagira",
+        "ética espiritual",
+        "soberania de Pombagira",
+        "amarração amorosa",
+        "devoção e conveniência",
+        "Alexia Melusine",
+        "Pombagiras.com"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que pedir para dominar a vontade de alguém é espiritualmente problemático?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque suprime a autonomia e a liberdade alheias, transformando amor em posse. Pombagira é símbolo de dignidade e autonomia feminina, não um instrumento para anular a vontade dos outros."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage",
-          "url": "https://pombagiras.com/portal/fronteiras-sagradas.html",
-          "name": "Fronteiras Sagradas: Por Que Seu Pedido à Pombagira Pode Ser Espiritualmente Ofensivo | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".article-title",
-              ".article-subtitle"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Pombagira funciona como prestadora de serviços espirituais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Pombagira é uma entidade ancestral soberana com vontade, critérios e hierarquia própria. Reduzi-la a uma troca comercial mercantil afronta a tradição espiritual."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Fronteiras Sagradas: Por Que Seu Pedido à Pombagira Pode Ser Espiritualmente Ofensivo",
-              "item": "https://pombagiras.com/portal/fronteiras-sagradas.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Pombagira pune quem faz um pedido errado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pombagira não age por vingança ou capricho infantil. Ela atua dentro das leis da causa e efeito e da justiça espiritual. Pedidos movidos por obsessão, vaidade ou crueldade frequentemente trazem consequências negativas de volta para quem pediu, como fruto do próprio desequilíbrio."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage"
-          },
-          "headline": "Fronteiras Sagradas: Por Que Seu Pedido à Pombagira Pode Ser Espiritualmente Ofensivo",
-          "alternativeHeadline": "Uma análise profunda sobre a ética nos pedidos espirituais, devoção vs conveniência e a soberania das Guardiãs",
-          "description": "Uma análise profunda sobre a ética nos pedidos espirituais, o erro da negociação mercantil com Pombagiras, devoção vs conveniência, autonomia e a soberania das Guardiãs por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/BOM.png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00",
-          "articleSection": "Ética Espiritual",
-          "keywords": [
-            "Fronteiras Sagradas",
-            "pedidos a Pombagira",
-            "ética espiritual",
-            "soberania de Pombagira",
-            "amarração amorosa",
-            "devoção e conveniência",
-            "Alexia Melusine",
-            "Pombagiras.com"
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/fronteiras-sagradas.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Por que pedir para dominar a vontade de alguém é espiritualmente problemático?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque suprime a autonomia e a liberdade alheias, transformando amor em posse. Pombagira é símbolo de dignidade e autonomia feminina, não um instrumento para anular a vontade dos outros."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira funciona como prestadora de serviços espirituais?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Pombagira é uma entidade ancestral soberana com vontade, critérios e hierarquia própria. Reduzi-la a uma troca comercial mercantil afronta a tradição espiritual."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira pune quem faz um pedido errado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pombagira não age por vingança ou capricho infantil. Ela atua dentro das leis da causa e efeito e da justiça espiritual. Pedidos movidos por obsessão, vaidade ou crueldade frequentemente trazem consequências negativas de volta para quem pediu, como fruto do próprio desequilíbrio."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que caracteriza um pedido respeitoso e ético à Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Um pedido respeitoso busca força para enfrentar consequências, discernimento para agir, coragem, amor-próprio e maturidade interior, sem terceirizar a responsabilidade pessoal."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O que caracteriza um pedido respeitoso e ético à Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Um pedido respeitoso busca força para enfrentar consequências, discernimento para agir, coragem, amor-próprio e maturidade interior, sem terceirizar a responsabilidade pessoal."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

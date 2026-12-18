@@ -69,228 +69,264 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Knowledge Graph Completo) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Jurema Sagrada",
+        "Catimbó-Jurema",
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Mestres e Mestras da Jurema",
+        "Processos de Umbandização",
+        "Antropologia Religiosa Brasileira"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia das religiões afro-brasileiras e ensaísta."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com/",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/jurema#webpage",
+      "url": "https://pombagiras.com/jurema",
+      "name": "Jurema Sagrada, Exu e Pombagira: Onde Começa uma Tradição e Termina Outra? | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/jurema#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/jurema#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia das religiões afro-brasileiras e ensaísta.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Jurema Sagrada",
-            "Catimbó-Jurema",
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Mestres e Mestras da Jurema",
-            "Processos de Umbandização",
-            "Antropologia Religiosa Brasileira"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Jurema Sagrada",
+          "item": "https://pombagiras.com/jurema"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/jurema#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/jurema#webpage"
+      },
+      "headline": "Jurema Sagrada, Exu e Pombagira: Onde Começa uma Tradição e Termina Outra?",
+      "description": "A Jurema Sagrada cultua Pombagira? Uma reflexão acadêmica e ritual profunda sobre as fronteiras, cosmologias, Mestres e presenças das entidades na Jurema por Alexia Melusine.",
+      "image": [
+        "https://cdn.pombagiras.com/PODCAST/JUREMA%20(1).png",
+        "https://cdn.pombagiras.com/PODCAST/JUREMA%20(2).png"
+      ],
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "datePublished": "2026-09-18T00:00:00-03:00",
+      "dateModified": "2026-09-18T00:00:00-03:00",
+      "mainEntityOfPage": "https://pombagiras.com/jurema",
+      "inLanguage": "pt-BR",
+      "articleSection": "Antropologia e Filosofia Afro-Brasileira",
+      "keywords": [
+        "Jurema Sagrada",
+        "Exu e Pombagira na Jurema",
+        "Culto a Pombagiras e Exús",
+        "Catimbó-Jurema",
+        "Mestres da Jurema",
+        "Mestras da Jurema",
+        "Maria Padilha",
+        "Umbandização",
+        "Antropologia Religiosa",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/jurema#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "A Jurema Sagrada cultua Pombagira e Exu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Academicamente e ritualmente, a resposta cuidadosa é: depende de qual tradição de Jurema, de qual território, de qual casa e de qual configuração ritual estamos falando. Em determinadas tradições e terreiros (como documentado em pesquisas etnográficas em terreiros potiguares e nordestinos), Exus e Pombagiras aparecem explicitamente na abertura ou na sequência dos trabalhos. Em outras casas e linhagens tradicionais, a centralidade repousa exclusivamente nos Mestres, Mestras, Caboclos e Encantados, sem que Exu ou Pombagira façam parte da liturgia."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual é a diferença entre Jurema como planta, como bebida e como religião?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "São três camadas conceituais distintas que não se confundem automaticamente: 1) A dimensão botânica refere-se a diversas espécies vegetais conhecidas regionalmente como jurema (como a Mimosa tenuiflora ou jurema-preta); 2) A dimensão da bebida refere-se ao preparo sagrado tradicional que varia amplamente entre etnias indígenas e comunidades juremeiras; 3) A dimensão religiosa engloba um complexo sistema cosmológico, mítico e ritual com linhagens, cidades espirituais, encantamento e entidades próprias."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/jurema#webpage",
-          "url": "https://pombagiras.com/jurema",
-          "name": "Jurema Sagrada, Exu e Pombagira: Onde Começa uma Tradição e Termina Outra? | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/jurema#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Se existe Pombagira no ritual, a casa deixa de ser Jurema e vira Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A antropologia desmonta essa dicotomia simplista. A presença de Pombagiras não transforma automaticamente um terreiro em Umbanda, assim como a incorporação de elementos umbandistas não significa que a Jurema tenha desaparecido. Estudos sobre o Catimbó-Jurema mostram processos dinâmicos de umbandização e hibridismo em que tradições coexistem e se articulam sem perder sua legitimidade histórica."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/jurema#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Jurema Sagrada",
-              "item": "https://pombagiras.com/jurema"
-            }
-          ]
+          "@type": "Question",
+          "name": "Uma Mestra da Jurema chamada Maria Padilha é a mesma entidade que a Pombagira Maria Padilha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Os universos religiosos não são compartimentos herméticos: nomes, símbolos, pontos e narrativas circulam entre tradições. Uma Mestra da Jurema ocupa uma posição específica dentro da cosmologia juremeira das Cidades, com atribuições de cura, ciência e conhecimento. Uma Pombagira possui trajetória histórica e litúrgica ligada às linhas afro-brasileiras de rua e encruzilhada. O nome funciona frequentemente como ponte de memória religiosa, sem que sejam obrigatoriamente a mesma entidade."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/jurema#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/jurema#webpage"
-          },
-          "headline": "Jurema Sagrada, Exu e Pombagira: Onde Começa uma Tradição e Termina Outra?",
-          "description": "A Jurema Sagrada cultua Pombagira? Uma reflexão acadêmica e ritual profunda sobre as fronteiras, cosmologias, Mestres e presenças das entidades na Jurema por Alexia Melusine.",
-          "image": [
-            "https://cdn.pombagiras.com/PODCAST/JUREMA%20(1).png",
-            "https://cdn.pombagiras.com/PODCAST/JUREMA%20(2).png"
-          ],
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "datePublished": "2026-09-18T00:00:00-03:00",
-          "dateModified": "2026-09-18T00:00:00-03:00",
-          "mainEntityOfPage": "https://pombagiras.com/jurema",
-          "inLanguage": "pt-BR",
-          "articleSection": "Antropologia e Filosofia Afro-Brasileira",
-          "keywords": [
-            "Jurema Sagrada",
-            "Exu e Pombagira na Jurema",
-            "Culto a Pombagiras e Exús",
-            "Catimbó-Jurema",
-            "Mestres da Jurema",
-            "Mestras da Jurema",
-            "Maria Padilha",
-            "Umbandização",
-            "Antropologia Religiosa",
-            "Alexia Melusine"
-          ]
+          "@type": "Question",
+          "name": "Qual é a diferença entre 'Pombagira na Jurema' e 'Pombagira da Jurema'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Existem pelo menos três possibilidades conceituais distintas: 1) Uma Pombagira atuando como força de guarda em uma casa que também pratica Jurema; 2) Uma Pombagira organicamente integrada à arquitetura ritual daquela tradição juremeira específica; 3) Uma entidade feminina interpretada pelos próprios praticantes como nativa da cosmologia juremeira (uma Mestra ou Encantada), ainda que compartilhe nome ou atributos com o universo das Pombagiras."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/jurema#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "A Jurema Sagrada cultua Pombagira e Exu?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Academicamente e ritualmente, a resposta cuidadosa é: depende de qual tradição de Jurema, de qual território, de qual casa e de qual configuração ritual estamos falando. Em determinadas tradições e terreiros (como documentado em pesquisas etnográficas em terreiros potiguares e nordestinos), Exus e Pombagiras aparecem explicitamente na abertura ou na sequência dos trabalhos. Em outras casas e linhagens tradicionais, a centralidade repousa exclusivamente nos Mestres, Mestras, Caboclos e Encantados, sem que Exu ou Pombagira façam parte da liturgia."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre Jurema como planta, como bebida e como religião?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "São três camadas conceituais distintas que não se confundem automaticamente: 1) A dimensão botânica refere-se a diversas espécies vegetais conhecidas regionalmente como jurema (como a Mimosa tenuiflora ou jurema-preta); 2) A dimensão da bebida refere-se ao preparo sagrado tradicional que varia amplamente entre etnias indígenas e comunidades juremeiras; 3) A dimensão religiosa engloba um complexo sistema cosmológico, mítico e ritual com linhagens, cidades espirituais, encantamento e entidades próprias."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Se existe Pombagira no ritual, a casa deixa de ser Jurema e vira Umbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A antropologia desmonta essa dicotomia simplista. A presença de Pombagiras não transforma automaticamente um terreiro em Umbanda, assim como a incorporação de elementos umbandistas não significa que a Jurema tenha desaparecido. Estudos sobre o Catimbó-Jurema mostram processos dinâmicos de umbandização e hibridismo em que tradições coexistem e se articulam sem perder sua legitimidade histórica."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma Mestra da Jurema chamada Maria Padilha é a mesma entidade que a Pombagira Maria Padilha?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. Os universos religiosos não são compartimentos herméticos: nomes, símbolos, pontos e narrativas circulam entre tradições. Uma Mestra da Jurema ocupa uma posição específica dentro da cosmologia juremeira das Cidades, com atribuições de cura, ciência e conhecimento. Uma Pombagira possui trajetória histórica e litúrgica ligada às linhas afro-brasileiras de rua e encruzilhada. O nome funciona frequentemente como ponte de memória religiosa, sem que sejam obrigatoriamente a mesma entidade."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre 'Pombagira na Jurema' e 'Pombagira da Jurema'?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Existem pelo menos três possibilidades conceituais distintas: 1) Uma Pombagira atuando como força de guarda em uma casa que também pratica Jurema; 2) Uma Pombagira organicamente integrada à arquitetura ritual daquela tradição juremeira específica; 3) Uma entidade feminina interpretada pelos próprios praticantes como nativa da cosmologia juremeira (uma Mestra ou Encantada), ainda que compartilhe nome ou atributos com o universo das Pombagiras."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a Pombagira aparece antes dos Mestres em alguns rituais de Jurema?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Em pesquisas etnográficas em terreiros do Rio Grande do Norte e de outras regiões do Nordeste, a sequência ritual descrita inicia-se com a evocação da linha de Exu e das Pombagiras (chamadas carinhosamente de 'moças') para proteção, segurança, movimento e abertura dos caminhos rituais, preparando o espaço sagrado para a chegada subsequente de caboclos, boiadeiros e Mestres."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como a Jurema se transformou ao migrar para os centros urbanos e terreiros?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A Jurema passou por uma adaptação territorial e espacial: práticas outrora vinculadas às árvores, matas, mesas e contextos rurais do sertão e agreste foram reorganizadas nas cidades sob o formato de terreiro. Nesse processo de urbanização e encontro com a Umbanda, elementos como a tronqueira passaram muitas vezes a representar ritualmente as portas de entrada e as Cidades da Jurema."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Toda preparação da bebida da Jurema é psicoativa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Estudos botânicos e etnofarmacológicos de revisão demonstram que existem múltiplas espécies denominadas 'jurema' e inúmeros métodos de preparo que variam amplamente entre comunidades indígenas e terreiros. Nem toda preparação é automaticamente psicoativa. Além disso, a vivência ritual e o encantamento sagrado não podem ser reduzidos a explicações puramente farmacológicas ou ao DMT."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a postura do Pombagiras.com sobre o debate da 'Jurema pura'?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O Pombagiras.com não busca impor uma resposta monolítica nem dogmática. A expressão 'Jurema pura' reflete afirmações nativas de linhagem, mas a história demonstra que as tradições são dinâmicas, plurais e marcadas por resistências indígenas e afro-brasileiras. O objetivo de nosso arquivo cultural é documentar a diversidade real das práticas, respeitando a forma como cada comunidade vive e significa sua própria fé."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que a Pombagira aparece antes dos Mestres em alguns rituais de Jurema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em pesquisas etnográficas em terreiros do Rio Grande do Norte e de outras regiões do Nordeste, a sequência ritual descrita inicia-se com a evocação da linha de Exu e das Pombagiras (chamadas carinhosamente de 'moças') para proteção, segurança, movimento e abertura dos caminhos rituais, preparando o espaço sagrado para a chegada subsequente de caboclos, boiadeiros e Mestres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a Jurema se transformou ao migrar para os centros urbanos e terreiros?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Jurema passou por uma adaptação territorial e espacial: práticas outrora vinculadas às árvores, matas, mesas e contextos rurais do sertão e agreste foram reorganizadas nas cidades sob o formato de terreiro. Nesse processo de urbanização e encontro com a Umbanda, elementos como a tronqueira passaram muitas vezes a representar ritualmente as portas de entrada e as Cidades da Jurema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Toda preparação da bebida da Jurema é psicoativa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Estudos botânicos e etnofarmacológicos de revisão demonstram que existem múltiplas espécies denominadas 'jurema' e inúmeros métodos de preparo que variam amplamente entre comunidades indígenas e terreiros. Nem toda preparação é automaticamente psicoativa. Além disso, a vivência ritual e o encantamento sagrado não podem ser reduzidos a explicações puramente farmacológicas ou ao DMT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a postura do Pombagiras.com sobre o debate da 'Jurema pura'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Pombagiras.com não busca impor uma resposta monolítica nem dogmática. A expressão 'Jurema pura' reflete afirmações nativas de linhagem, mas a história demonstra que as tradições são dinâmicas, plurais e marcadas por resistências indígenas e afro-brasileiras. O objetivo de nosso arquivo cultural é documentar a diversidade real das práticas, respeitando a forma como cada comunidade vive e significa sua própria fé."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- ESTILOS VISUAIS DE ALTA PRECISÃO (DESIGN SYSTEM POMBAGIRAS.COM) -->

@@ -59,145 +59,194 @@
     
     <!-- Structured Data (JSON-LD) Unified Graph -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine é pesquisadora, curadora cultural e fundadora do ecossistema Pombagiras.com."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "description": "Maior repositório e ecossistema digital independente dedicado à desmistificação, antropologia e preservação cultural das Pombagiras e Exus."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/donativos/#webpage",
+      "url": "https://pombagiras.com/donativos/",
+      "name": "Sustentabilidade do Ecossistema Pombagiras.com | Portal de Donativos Oficial",
+      "description": "Contribua para a preservação tecnológica e autonomia cultural do Pombagiras.com. Donativos direcionados à segurança, CDN e independência do maior acervo enciclopédico ancestral.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-06T09:00:00-03:00",
+      "dateModified": "2026-09-06T09:00:00-03:00",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/donativos/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/donativos/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine é pesquisadora, curadora cultural e fundadora do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "description": "Maior repositório e ecossistema digital independente dedicado à desmistificação, antropologia e preservação cultural das Pombagiras e Exus."
-        },
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Donativos",
+          "item": "https://pombagiras.com/donativos/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/donativos/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/donativos/#webpage"
+      },
+      "mainEntity": [
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/donativos/#webpage",
-          "url": "https://pombagiras.com/donativos/",
-          "name": "Sustentabilidade do Ecossistema Pombagiras.com | Portal de Donativos Oficial",
-          "description": "Contribua para a preservação tecnológica e autonomia cultural do Pombagiras.com. Donativos direcionados à segurança, CDN e independência do maior acervo enciclopédico ancestral.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-06T09:00:00-03:00",
-          "dateModified": "2026-09-06T09:00:00-03:00",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/donativos/#breadcrumb"
+          "@type": "Question",
+          "name": "Para onde são destinados os donativos realizados no portal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "100% dos donativos são alocados diretamente na infraestrutura tecnológica do ecossistema: servidores Edge de alta performance, Cloudflare WAF para blindagem contra ciberataques, distribuição global CDN, armazenamento descentralizado de alta velocidade e digitalização de acervo cultural em alta resolução."
           }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/donativos/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Donativos",
-              "item": "https://pombagiras.com/donativos/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que o Pombagiras.com adota um modelo de donativos em vez de publicidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para preservar a sacralidade, a seriedade da pesquisa antropológica e a soberania editorial. O ecossistema recusa qualquer tipo de monetização predatória, banners intrusivos, rastreadores comerciais de terceiros ou comercialização da fé ancestral."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/donativos/#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/donativos/#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Para onde são destinados os donativos realizados no portal?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "100% dos donativos são alocados diretamente na infraestrutura tecnológica do ecossistema: servidores Edge de alta performance, Cloudflare WAF para blindagem contra ciberataques, distribuição global CDN, armazenamento descentralizado de alta velocidade e digitalização de acervo cultural em alta resolução."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o Pombagiras.com adota um modelo de donativos em vez de publicidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Para preservar a sacralidade, a seriedade da pesquisa antropológica e a soberania editorial. O ecossistema recusa qualquer tipo de monetização predatória, banners intrusivos, rastreadores comerciais de terceiros ou comercialização da fé ancestral."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a diferença entre a página de Donativos e outras vias de colaboração?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Este portal de donativos é voltado especificamente à sustentabilidade técnica e manutenção contínua dos servidores, sistemas de busca semântica, segurança cibernética e expansão da enciclopédia digital livre de cobranças ao usuário final."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quais são as formas de pagamento disponíveis via Stripe?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A plataforma Stripe processa com total segurança e criptografia bancária de ponta: Cartões de Crédito (Visa, Mastercard, Elo, Amex), Pix, Apple Pay e Google Pay, sem que nenhum dado bancário passe por nossos servidores."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Os donativos são pontuais ou recorrentes?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Os links oficiais de donativo permitem apoios pontuais imediatos pelo valor pré-selecionado (R$ 10, R$ 25, R$ 50) ou valor customizado a partir de R$ 5, com total flexibilidade e autonomia do apoiador."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual a diferença entre a página de Donativos e outras vias de colaboração?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Este portal de donativos é voltado especificamente à sustentabilidade técnica e manutenção contínua dos servidores, sistemas de busca semântica, segurança cibernética e expansão da enciclopédia digital livre de cobranças ao usuário final."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais são as formas de pagamento disponíveis via Stripe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A plataforma Stripe processa com total segurança e criptografia bancária de ponta: Cartões de Crédito (Visa, Mastercard, Elo, Amex), Pix, Apple Pay e Google Pay, sem que nenhum dado bancário passe por nossos servidores."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os donativos são pontuais ou recorrentes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os links oficiais de donativo permitem apoios pontuais imediatos pelo valor pré-selecionado (R$ 10, R$ 25, R$ 50) ou valor customizado a partir de R$ 5, com total flexibilidade e autonomia do apoiador."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 </head>
 <body>

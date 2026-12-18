@@ -69,132 +69,175 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exus",
+        "Pombagira que não gosta de festas",
+        "Pombagira séria e silenciosa",
+        "Autoridade e Silêncio Espiritual",
+        "Incorporação e Espectáculo",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Quimbanda Tradicional",
+        "Umbanda",
+        "Ética e Filosofia de Terreiro",
+        "Pluralidade Espiritual"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#webpage",
+      "url": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/",
+      "name": "A Pombagira que não gosta de festas: autoridade, silêncio e presenças sem exuberância",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Nem toda Pombagira gargalha, dança ou gosta de festas. Uma investigação sobre autoridade, silêncio e presenças reservadas — sem transformar a seriedade em superioridade espiritual.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-05T07:00:00-03:00",
+      "dateModified": "2026-11-05T07:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://pombagiras.com/#author",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com/",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "Pombagiras",
-                "Exus",
-                "Pombagira que não gosta de festas",
-                "Pombagira séria e silenciosa",
-                "Autoridade e Silêncio Espiritual",
-                "Incorporação e Espectáculo",
-                "Antropologia das Religiões Afro-Brasileiras",
-                "Quimbanda Tradicional",
-                "Umbanda",
-                "Ética e Filosofia de Terreiro",
-                "Pluralidade Espiritual"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://pombagiras.com/#author"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#webpage",
-            "url": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/",
-            "name": "A Pombagira que não gosta de festas: autoridade, silêncio e presenças sem exuberância",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "Nem toda Pombagira gargalha, dança ou gosta de festas. Uma investigação sobre autoridade, silêncio e presenças reservadas — sem transformar a seriedade em superioridade espiritual.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-11-05T07:00:00-03:00",
-            "dateModified": "2026-11-05T07:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "A Pombagira que não gosta de festas",
-                    "item": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#webpage"
-            },
-            "headline": "A Pombagira que não gosta de festas: a autoridade, o silêncio e as presenças que não precisam de exuberância",
-            "description": "Nem toda Pombagira gargalha, dança ou gosta de festas. Uma investigação sobre autoridade, silêncio e presenças reservadas — sem transformar a seriedade em superioridade espiritual.",
-            "image": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/capa.png",
-            "datePublished": "2026-11-05T07:00:00-03:00",
-            "dateModified": "2026-11-05T07:00:00-03:00",
-            "author": {
-                "@id": "https://pombagiras.com/#author"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "Pombagira que não gosta de festas, Pombagira séria, Pombagira silenciosa, Pombagira reservada, Pombagira austera, Pombagira discreta, Pombagira que não dança, Pombagira que não gargalha, Pombagira e autoridade, Pombagira e silêncio, Pombagira maternal sem ser expansiva, Pombagira e espetáculo, Pombagira e incorporação, Pombagira e festa, pluralidade de Pombagiras, Alexia Melusine"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "A Pombagira que não gosta de festas",
+          "item": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#webpage"
+      },
+      "headline": "A Pombagira que não gosta de festas: a autoridade, o silêncio e as presenças que não precisam de exuberância",
+      "description": "Nem toda Pombagira gargalha, dança ou gosta de festas. Uma investigação sobre autoridade, silêncio e presenças reservadas — sem transformar a seriedade em superioridade espiritual.",
+      "image": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/capa.png",
+      "datePublished": "2026-11-05T07:00:00-03:00",
+      "dateModified": "2026-11-05T07:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/pombagira-que-nao-gosta-de-festas/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Pombagira que não gosta de festas, Pombagira séria, Pombagira silenciosa, Pombagira reservada, Pombagira austera, Pombagira discreta, Pombagira que não dança, Pombagira que não gargalha, Pombagira e autoridade, Pombagira e silêncio, Pombagira maternal sem ser expansiva, Pombagira e espetáculo, Pombagira e incorporação, Pombagira e festa, pluralidade de Pombagiras, Alexia Melusine"
+    }
+  ]
 }
     </script>
 

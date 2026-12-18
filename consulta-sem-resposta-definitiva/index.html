@@ -68,202 +68,245 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exus",
+        "Consultas Espirituais",
+        "Limites da Interpretação Espiritual",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Quimbanda Tradicional",
+        "Umbanda",
+        "Ética e Filosofia de Terreiro",
+        "Autonomia e Discernimento"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#webpage",
+      "url": "https://pombagiras.com/consulta-sem-resposta-definitiva/",
+      "name": "Quando a consulta não oferece uma resposta definitiva: o silêncio, a incerteza e os limites da interpretação espiritual",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "O que significa quando uma consulta espiritual com Pombagiras não oferece uma resposta definitiva? Uma investigação sobre silêncio, incerteza, espera, limites da interpretação e responsabilidade — sem promessas de certeza absoluta.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-10-30T08:00:00-03:00",
+      "dateModified": "2026-10-30T08:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exus",
-            "Consultas Espirituais",
-            "Limites da Interpretação Espiritual",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Quimbanda Tradicional",
-            "Umbanda",
-            "Ética e Filosofia de Terreiro",
-            "Autonomia e Discernimento"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Quando a consulta não oferece uma resposta definitiva",
+          "item": "https://pombagiras.com/consulta-sem-resposta-definitiva/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#webpage"
+      },
+      "headline": "Quando a consulta não oferece uma resposta definitiva: o silêncio, a incerteza e os limites da interpretação espiritual",
+      "description": "O que significa quando uma consulta espiritual com Pombagiras não oferece uma resposta definitiva? Uma investigação sobre silêncio, incerteza, espera, limites da interpretação e responsabilidade — sem promessas de certeza absoluta.",
+      "image": "https://pombagiras.com/consulta-sem-resposta-definitiva/capa.png",
+      "datePublished": "2026-10-30T08:00:00-03:00",
+      "dateModified": "2026-10-30T08:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "consulta espiritual sem resposta, Pombagira e incerteza, silêncio na consulta espiritual, consulta inconclusiva, limites da interpretação espiritual, Pombagira e espera, perguntas sem resposta, responsabilidade na consulta espiritual, sinais de alerta em consultas, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Uma consulta que não oferece resposta significa que existe algum problema espiritual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Uma resposta inconclusiva pode decorrer de limitações interpretativas, características do método utilizado, formulação da pergunta ou ausência de elementos suficientes. Não é correto presumir automaticamente a existência de um problema espiritual."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Por que uma entidade ou orientação espiritual não responde a determinada pergunta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As explicações variam conforme a tradição e a compreensão religiosa de cada casa. Não existe uma explicação universal. É importante não inventar significados para uma resposta ausente nem presumir que toda ausência de conclusão representa uma mensagem oculta."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#webpage",
-          "url": "https://pombagiras.com/consulta-sem-resposta-definitiva/",
-          "name": "Quando a consulta não oferece uma resposta definitiva: o silêncio, a incerteza e os limites da interpretação espiritual",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "O que significa quando uma consulta espiritual com Pombagiras não oferece uma resposta definitiva? Uma investigação sobre silêncio, incerteza, espera, limites da interpretação e responsabilidade — sem promessas de certeza absoluta.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-10-30T08:00:00-03:00",
-          "dateModified": "2026-10-30T08:00:00-03:00"
+          "@type": "Question",
+          "name": "É correto procurar outra casa quando não recebo uma resposta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A pessoa possui liberdade para procurar outra orientação. Entretanto, é importante compreender que diferentes casas podem trabalhar com fundamentos distintos e apresentar interpretações diferentes. Procurar sucessivamente alguém que confirme aquilo que se deseja ouvir pode aumentar a confusão."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Quando a consulta não oferece uma resposta definitiva",
-              "item": "https://pombagiras.com/consulta-sem-resposta-definitiva/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Uma consulta pode prever o futuro de outra pessoa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Algumas tradições atribuem capacidades divinatórias às suas práticas, mas isso não significa que toda previsão seja infalível ou que a liberdade de terceiros possa ser tratada como algo garantido. Afirmações absolutas sobre pensamentos, vontades e decisões de outras pessoas merecem cautela."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#webpage"
-          },
-          "headline": "Quando a consulta não oferece uma resposta definitiva: o silêncio, a incerteza e os limites da interpretação espiritual",
-          "description": "O que significa quando uma consulta espiritual com Pombagiras não oferece uma resposta definitiva? Uma investigação sobre silêncio, incerteza, espera, limites da interpretação e responsabilidade — sem promessas de certeza absoluta.",
-          "image": "https://pombagiras.com/consulta-sem-resposta-definitiva/capa.png",
-          "datePublished": "2026-10-30T08:00:00-03:00",
-          "dateModified": "2026-10-30T08:00:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "consulta espiritual sem resposta, Pombagira e incerteza, silêncio na consulta espiritual, consulta inconclusiva, limites da interpretação espiritual, Pombagira e espera, perguntas sem resposta, responsabilidade na consulta espiritual, sinais de alerta em consultas, Alexia Melusine"
+          "@type": "Question",
+          "name": "O que significa quando dizem que uma situação depende da minha escolha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Significa que a situação pode envolver fatores sobre os quais você possui alguma influência. Suas atitudes, decisões e limites podem participar do desenvolvimento dos acontecimentos. Isso não significa que você controle tudo ou seja responsável por aquilo que outras pessoas fazem."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/consulta-sem-resposta-definitiva/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Uma consulta que não oferece resposta significa que existe algum problema espiritual?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. Uma resposta inconclusiva pode decorrer de limitações interpretativas, características do método utilizado, formulação da pergunta ou ausência de elementos suficientes. Não é correto presumir automaticamente a existência de um problema espiritual."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que uma entidade ou orientação espiritual não responde a determinada pergunta?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As explicações variam conforme a tradição e a compreensão religiosa de cada casa. Não existe uma explicação universal. É importante não inventar significados para uma resposta ausente nem presumir que toda ausência de conclusão representa uma mensagem oculta."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "É correto procurar outra casa quando não recebo uma resposta?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A pessoa possui liberdade para procurar outra orientação. Entretanto, é importante compreender que diferentes casas podem trabalhar com fundamentos distintos e apresentar interpretações diferentes. Procurar sucessivamente alguém que confirme aquilo que se deseja ouvir pode aumentar a confusão."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma consulta pode prever o futuro de outra pessoa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Algumas tradições atribuem capacidades divinatórias às suas práticas, mas isso não significa que toda previsão seja infalível ou que a liberdade de terceiros possa ser tratada como algo garantido. Afirmações absolutas sobre pensamentos, vontades e decisões de outras pessoas merecem cautela."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa quando dizem que uma situação depende da minha escolha?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Significa que a situação pode envolver fatores sobre os quais você possui alguma influência. Suas atitudes, decisões e limites podem participar do desenvolvimento dos acontecimentos. Isso não significa que você controle tudo ou seja responsável por aquilo que outras pessoas fazem."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Posso tomar uma decisão sem esperar outra consulta?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. A consulta não retira sua autonomia. Decisões pessoais podem e devem considerar informações concretas, consequências, valores, segurança e circunstâncias reais. Ninguém precisa permanecer indefinidamente esperando uma autorização espiritual para conduzir a própria vida."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma Pombagira pode não oferecer a resposta que desejo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As experiências e interpretações religiosas variam entre tradições e casas. Não seria correto estabelecer uma regra universal sobre como todas as Pombagiras se manifestam ou orientam. O importante é não transformar expectativas pessoais em exigências sobre uma entidade."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Devo pagar por novas consultas até conseguir uma resposta?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe obrigação geral de realizar consultas sucessivas para obter uma conclusão. Desconfie de pressões financeiras, ameaças e procedimentos apresentados como indispensáveis sem explicações claras. A liberdade de interromper uma consulta ou recusar um serviço precisa ser respeitada."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Posso tomar uma decisão sem esperar outra consulta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A consulta não retira sua autonomia. Decisões pessoais podem e devem considerar informações concretas, consequências, valores, segurança e circunstâncias reais. Ninguém precisa permanecer indefinidamente esperando uma autorização espiritual para conduzir a própria vida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uma Pombagira pode não oferecer a resposta que desejo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As experiências e interpretações religiosas variam entre tradições e casas. Não seria correto estabelecer uma regra universal sobre como todas as Pombagiras se manifestam ou orientam. O importante é não transformar expectativas pessoais em exigências sobre uma entidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo pagar por novas consultas até conseguir uma resposta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe obrigação geral de realizar consultas sucessivas para obter uma conclusão. Desconfie de pressões financeiras, ameaças e procedimentos apresentados como indispensáveis sem explicações claras. A liberdade de interromper uma consulta ou recusar um serviço precisa ser respeitada."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

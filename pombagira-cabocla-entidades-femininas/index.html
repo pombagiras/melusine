@@ -69,207 +69,250 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Caboclas",
+        "Mestras da Jurema",
+        "Jurema Sagrada",
+        "Entidades Femininas Afro-Brasileiras",
+        "Umbanda",
+        "Quimbanda",
+        "Encantaria",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Diversidade Religiosa"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage",
+      "url": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/",
+      "name": "Pombagira, Cabocla e outras entidades femininas: como distinguir suas identidades e tradições?",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Entenda como diferentes comunidades religiosas distinguem Pombagiras, Caboclas, entidades femininas da Jurema e outras manifestações espirituais. Uma investigação sobre identidades, fundamentos, linhas de trabalho e diversidade religiosa.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-19T10:00:00-03:00",
+      "dateModified": "2026-11-19T10:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://alexiamelusine.com/#person",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com/",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "Pombagiras",
-                "Caboclas",
-                "Mestras da Jurema",
-                "Jurema Sagrada",
-                "Entidades Femininas Afro-Brasileiras",
-                "Umbanda",
-                "Quimbanda",
-                "Encantaria",
-                "Antropologia das Religiões Afro-Brasileiras",
-                "Diversidade Religiosa"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://alexiamelusine.com/#person"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage",
-            "url": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/",
-            "name": "Pombagira, Cabocla e outras entidades femininas: como distinguir suas identidades e tradições?",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "Entenda como diferentes comunidades religiosas distinguem Pombagiras, Caboclas, entidades femininas da Jurema e outras manifestações espirituais. Uma investigação sobre identidades, fundamentos, linhas de trabalho e diversidade religiosa.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-11-19T10:00:00-03:00",
-            "dateModified": "2026-11-19T10:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Pombagira, Cabocla e outras entidades femininas: diferenças, aproximações e identidades nas tradições afro-brasileiras",
-                    "item": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage"
-            },
-            "headline": "Pombagira, Cabocla e outras entidades femininas: diferenças, aproximações e identidades nas tradições afro-brasileiras",
-            "alternativeHeadline": "Pombagira, Cabocla e outras entidades femininas: como distinguir suas identidades e tradições?",
-            "description": "Entenda como diferentes comunidades religiosas distinguem Pombagiras, Caboclas, entidades femininas da Jurema e outras manifestações espirituais. Uma investigação sobre identidades, fundamentos, linhas de trabalho e diversidade religiosa.",
-            "articleSection": "Estudos, identidades espirituais e diversidade das tradições",
-            "image": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/capa.jpg",
-            "datePublished": "2026-11-19T10:00:00-03:00",
-            "dateModified": "2026-11-19T10:00:00-03:00",
-            "wordCount": 4664,
-            "author": {
-                "@id": "https://alexiamelusine.com/#person"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "Pombagira e Cabocla; Entidades femininas da Umbanda; Mestras da Jurema; Diferenças entre Pombagira e Cabocla; Entidades femininas afro-brasileiras; Pombagira e Jurema Sagrada"
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#faq",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage"
-            },
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "1. Pombagira e Cabocla são a mesma entidade?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não devem ser consideradas equivalentes automaticamente. São categorias reconhecidas em diferentes contextos religiosos, com identidades e fundamentos próprios. Eventuais aproximações precisam ser compreendidas segundo a tradição de cada comunidade."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "2. Uma Cabocla pode trabalhar na esquerda?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Isso depende da organização e da interpretação religiosa da casa. Não se deve presumir que todas as comunidades utilizem a mesma divisão entre direita e esquerda ou os mesmos critérios de pertencimento."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "3. Toda Mestra da Jurema é uma Pombagira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. Mestra é uma categoria importante em diferentes tradições juremeiras. Sua identidade não deve ser automaticamente convertida em Pombagira, mesmo quando existem aproximações simbólicas ou rituais."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "4. Uma mesma casa pode trabalhar com Pombagiras, Caboclas e Mestras?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim. Existem comunidades nas quais diferentes tradições e categorias espirituais convivem. A maneira como são organizadas depende dos fundamentos daquela casa."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "5. Uma entidade pode ter características de mais de uma categoria?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Pode apresentar características que lembrem diferentes categorias, mas isso não determina automaticamente seu pertencimento. É necessário considerar o reconhecimento e os fundamentos da comunidade."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "6. A cor da roupa determina se uma entidade é Pombagira ou Cabocla?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. Cores e vestimentas podem possuir significados religiosos, mas não constituem critérios universais de identificação."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "7. Existem outras entidades femininas além de Pombagiras, Caboclas e Mestras?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim. Diferentes tradições reconhecem Pretas-Velhas, encantadas, ciganas, entidades femininas regionais e outras denominações. Cada uma precisa ser compreendida em seu contexto."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "8. Por que existem diferenças entre as classificações das casas?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Porque as religiões possuem histórias, processos de transmissão, fundamentos, influências regionais e formas de organização diferentes. A diversidade interna faz parte da realidade dessas tradições."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pombagira, Cabocla e outras entidades femininas: diferenças, aproximações e identidades nas tradições afro-brasileiras",
+          "item": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage"
+      },
+      "headline": "Pombagira, Cabocla e outras entidades femininas: diferenças, aproximações e identidades nas tradições afro-brasileiras",
+      "alternativeHeadline": "Pombagira, Cabocla e outras entidades femininas: como distinguir suas identidades e tradições?",
+      "description": "Entenda como diferentes comunidades religiosas distinguem Pombagiras, Caboclas, entidades femininas da Jurema e outras manifestações espirituais. Uma investigação sobre identidades, fundamentos, linhas de trabalho e diversidade religiosa.",
+      "articleSection": "Estudos, identidades espirituais e diversidade das tradições",
+      "image": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/capa.jpg",
+      "datePublished": "2026-11-19T10:00:00-03:00",
+      "dateModified": "2026-11-19T10:00:00-03:00",
+      "wordCount": 4664,
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Pombagira e Cabocla; Entidades femininas da Umbanda; Mestras da Jurema; Diferenças entre Pombagira e Cabocla; Entidades femininas afro-brasileiras; Pombagira e Jurema Sagrada"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-cabocla-entidades-femininas/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. Pombagira e Cabocla são a mesma entidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não devem ser consideradas equivalentes automaticamente. São categorias reconhecidas em diferentes contextos religiosos, com identidades e fundamentos próprios. Eventuais aproximações precisam ser compreendidas segundo a tradição de cada comunidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. Uma Cabocla pode trabalhar na esquerda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Isso depende da organização e da interpretação religiosa da casa. Não se deve presumir que todas as comunidades utilizem a mesma divisão entre direita e esquerda ou os mesmos critérios de pertencimento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. Toda Mestra da Jurema é uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Mestra é uma categoria importante em diferentes tradições juremeiras. Sua identidade não deve ser automaticamente convertida em Pombagira, mesmo quando existem aproximações simbólicas ou rituais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4. Uma mesma casa pode trabalhar com Pombagiras, Caboclas e Mestras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Existem comunidades nas quais diferentes tradições e categorias espirituais convivem. A maneira como são organizadas depende dos fundamentos daquela casa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5. Uma entidade pode ter características de mais de uma categoria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode apresentar características que lembrem diferentes categorias, mas isso não determina automaticamente seu pertencimento. É necessário considerar o reconhecimento e os fundamentos da comunidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6. A cor da roupa determina se uma entidade é Pombagira ou Cabocla?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Cores e vestimentas podem possuir significados religiosos, mas não constituem critérios universais de identificação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "7. Existem outras entidades femininas além de Pombagiras, Caboclas e Mestras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Diferentes tradições reconhecem Pretas-Velhas, encantadas, ciganas, entidades femininas regionais e outras denominações. Cada uma precisa ser compreendida em seu contexto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "8. Por que existem diferenças entre as classificações das casas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque as religiões possuem histórias, processos de transmissão, fundamentos, influências regionais e formas de organização diferentes. A diversidade interna faz parte da realidade dessas tradições."
+          }
+        }
+      ]
+    }
+  ]
 }
     </script>
 

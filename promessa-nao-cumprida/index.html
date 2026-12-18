@@ -68,218 +68,261 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Promessas Religiosas",
+        "Votos e Obrigações Rituais",
+        "Reparação Espiritual",
+        "Pombagiras",
+        "Exus",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Quimbanda Tradicional",
+        "Umbanda",
+        "Ética e Filosofia de Terreiro"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/promessa-nao-cumprida/#webpage",
+      "url": "https://pombagiras.com/promessa-nao-cumprida/",
+      "name": "Quando não consegue cumprir uma promessa religiosa: arrependimento e reparação espiritual | Pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "O que acontece quando uma promessa religiosa não é cumprida? Entenda promessa, voto e obrigação, o medo de cobrança espiritual, arrependimento e reparação responsável em Umbanda, Quimbanda e tradições afro-brasileiras, sem ameaças e sem exploração.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/promessa-nao-cumprida/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-10-26T08:00:00-03:00",
+      "dateModified": "2026-10-26T08:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/promessa-nao-cumprida/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Promessas Religiosas",
-            "Votos e Obrigações Rituais",
-            "Reparação Espiritual",
-            "Pombagiras",
-            "Exus",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Quimbanda Tradicional",
-            "Umbanda",
-            "Ética e Filosofia de Terreiro"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Promessa não cumprida",
+          "item": "https://pombagiras.com/promessa-nao-cumprida/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/promessa-nao-cumprida/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/promessa-nao-cumprida/#webpage"
+      },
+      "headline": "Quando a pessoa não consegue cumprir o que prometeu: promessas religiosas, arrependimento e reparação espiritual",
+      "description": "Uma investigação sobre a palavra empenhada, os limites humanos, a responsabilidade religiosa e os caminhos possíveis depois de uma promessa não cumprida por Alexia Melusine.",
+      "image": "https://pombagiras.com/promessa-nao-cumprida/capa.png",
+      "datePublished": "2026-10-26T08:00:00-03:00",
+      "dateModified": "2026-10-26T08:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/promessa-nao-cumprida/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "promessa não cumprida, promessa religiosa não cumprida, arrependimento e reparação espiritual, promessa para Pombagira, voto e obrigação ritual, Umbanda promessa, Quimbanda promessa, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/promessa-nao-cumprida/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que acontece quando uma pessoa promete algo no campo religioso e não consegue cumprir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma consequência punitiva automática nem universal. O primeiro passo é examinar a natureza do que foi prometido, as circunstâncias em que o compromisso surgiu e as possibilidades reais da pessoa. Responsabilidade religiosa não equivale a desespero, e reconhecer um limite material ou humano não significa desrespeito ou desprezo pelo sagrado."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Promessa, voto, obrigação e compromisso são a mesma coisa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Uma promessa religiosa costuma ser uma manifestação devocional ou de gratidão; o voto possui caráter mais formal e de consciência conforme a tradição; a obrigação ritual decorre de fundamentos litúrgicos comunitários ou etapas de iniciação; e o compromisso moral exige reparações concretas e éticas no plano humano. Confundir essas categorias transforma problemas distintos em dívidas espirituais genéricas."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/promessa-nao-cumprida/#webpage",
-          "url": "https://pombagiras.com/promessa-nao-cumprida/",
-          "name": "Quando não consegue cumprir uma promessa religiosa: arrependimento e reparação espiritual | Pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "O que acontece quando uma promessa religiosa não é cumprida? Entenda promessa, voto e obrigação, o medo de cobrança espiritual, arrependimento e reparação responsável em Umbanda, Quimbanda e tradições afro-brasileiras, sem ameaças e sem exploração.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/promessa-nao-cumprida/#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-10-26T08:00:00-03:00",
-          "dateModified": "2026-10-26T08:00:00-03:00"
+          "@type": "Question",
+          "name": "Existe uma punição espiritual inevitável por uma promessa não cumprida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Apresentar qualquer promessa não cumprida como geradora de castigo automático é generalizar indevidamente interpretações que não representam todas as tradições. Cada comunidade interpreta compromissos segundo seus fundamentos, considerando circunstâncias, intenção, viabilidade e orientação de lideranças idôneas, sem imposição de dívida sobrenatural fatalista."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/promessa-nao-cumprida/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Promessa não cumprida",
-              "item": "https://pombagiras.com/promessa-nao-cumprida/"
-            }
-          ]
+          "@type": "Question",
+          "name": "O que acontece quando a promessa foi feita a uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não há fundamento para afirmar universalmente que toda promessa descumprida a uma Pombagira produz castigo, ruína afetiva ou perseguição espiritual. Embora relatos pessoais circulem no imaginário popular, nenhuma entidade séria deve ter seu nome usado para fabricar ameaças, impor medo ou extorquir dinheiro sob o pretexto de escapar de desgraças."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/promessa-nao-cumprida/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/promessa-nao-cumprida/#webpage"
-          },
-          "headline": "Quando a pessoa não consegue cumprir o que prometeu: promessas religiosas, arrependimento e reparação espiritual",
-          "description": "Uma investigação sobre a palavra empenhada, os limites humanos, a responsabilidade religiosa e os caminhos possíveis depois de uma promessa não cumprida por Alexia Melusine.",
-          "image": "https://pombagiras.com/promessa-nao-cumprida/capa.png",
-          "datePublished": "2026-10-26T08:00:00-03:00",
-          "dateModified": "2026-10-26T08:00:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/promessa-nao-cumprida/#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "promessa não cumprida, promessa religiosa não cumprida, arrependimento e reparação espiritual, promessa para Pombagira, voto e obrigação ritual, Umbanda promessa, Quimbanda promessa, Alexia Melusine"
+          "@type": "Question",
+          "name": "É necessário realizar outra oferenda ou algum ritual para reparar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma resposta universal ou receita padrão. A necessidade de atos rituais depende dos fundamentos da tradição específica e da natureza do compromisso. Não se deve aceitar fórmulas mágicas universais nem contrair dívidas financeiras para realizar oferendas sob pressão ou terrorismo religioso."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/promessa-nao-cumprida/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que acontece quando uma pessoa promete algo no campo religioso e não consegue cumprir?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe uma consequência punitiva automática nem universal. O primeiro passo é examinar a natureza do que foi prometido, as circunstâncias em que o compromisso surgiu e as possibilidades reais da pessoa. Responsabilidade religiosa não equivale a desespero, e reconhecer um limite material ou humano não significa desrespeito ou desprezo pelo sagrado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Promessa, voto, obrigação e compromisso são a mesma coisa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Uma promessa religiosa costuma ser uma manifestação devocional ou de gratidão; o voto possui caráter mais formal e de consciência conforme a tradição; a obrigação ritual decorre de fundamentos litúrgicos comunitários ou etapas de iniciação; e o compromisso moral exige reparações concretas e éticas no plano humano. Confundir essas categorias transforma problemas distintos em dívidas espirituais genéricas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Existe uma punição espiritual inevitável por uma promessa não cumprida?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Apresentar qualquer promessa não cumprida como geradora de castigo automático é generalizar indevidamente interpretações que não representam todas as tradições. Cada comunidade interpreta compromissos segundo seus fundamentos, considerando circunstâncias, intenção, viabilidade e orientação de lideranças idôneas, sem imposição de dívida sobrenatural fatalista."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que acontece quando a promessa foi feita a uma Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não há fundamento para afirmar universalmente que toda promessa descumprida a uma Pombagira produz castigo, ruína afetiva ou perseguição espiritual. Embora relatos pessoais circulem no imaginário popular, nenhuma entidade séria deve ter seu nome usado para fabricar ameaças, impor medo ou extorquir dinheiro sob o pretexto de escapar de desgraças."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "É necessário realizar outra oferenda ou algum ritual para reparar?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe uma resposta universal ou receita padrão. A necessidade de atos rituais depende dos fundamentos da tradição específica e da natureza do compromisso. Não se deve aceitar fórmulas mágicas universais nem contrair dívidas financeiras para realizar oferendas sob pressão ou terrorismo religioso."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que fazer quando alguém diz que a entidade vai cobrar a promessa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É fundamental agir com prudência e interromper decisões tomadas sob pânico. Ninguém comprova uma punição espiritual apenas anunciando-a, e cobranças imediatas de dinheiro, ameaças de tragédia ou exigências de segredo constituem sinais claros de abuso. É legítimo questionar os fundamentos e buscar uma segunda opinião independente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como retomar o caminho depois de uma promessa não cumprida?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Retomar o caminho envolve reconstruir os fatos com serenidade, reconhecer a realidade material atual, buscar orientação respeitosa compatível com a tradição, reparar danos concretos caso existam prejuízos reais a terceiros e evitar fazer novas promessas impulsivas para tentar compensar a culpa."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quando a culpa se transforma em medo constante, o que fazer?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Se a culpa vira angústia persistente, sensação constante de perseguição, insônia ou rituais compulsivos de alívio, é recomendável procurar apoio psicológico profissional e diálogo com orientadores religiosos responsáveis. Cuidado com a saúde mental e espiritualidade não são opostos e devem caminhar juntos."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A pessoa deve contrair dívidas para cumprir uma promessa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Não existe justificativa ética ou teológica para colocar alguém em endividamento, fome ou privação de necessidades básicas para cumprir uma promessa religiosa. A impossibilidade material e financeira deve ser reconhecida honestamente sem que seja interpretada como falta de fé ou deslealdade."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "É possível agir com responsabilidade depois de não ter conseguido cumprir?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. Agir com responsabilidade significa olhar a verdade sobre o ocorrido sem fugir nem sucumbir ao pânico. Envolve discernir o que era viável, o que mudou, reparar o que for concretamente possível no plano material ou comunitário e rejeitar qualquer tentativa de manipulação que transforme vulnerabilidade humana em instrumento de coerção."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O que fazer quando alguém diz que a entidade vai cobrar a promessa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É fundamental agir com prudência e interromper decisões tomadas sob pânico. Ninguém comprova uma punição espiritual apenas anunciando-a, e cobranças imediatas de dinheiro, ameaças de tragédia ou exigências de segredo constituem sinais claros de abuso. É legítimo questionar os fundamentos e buscar uma segunda opinião independente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como retomar o caminho depois de uma promessa não cumprida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Retomar o caminho envolve reconstruir os fatos com serenidade, reconhecer a realidade material atual, buscar orientação respeitosa compatível com a tradição, reparar danos concretos caso existam prejuízos reais a terceiros e evitar fazer novas promessas impulsivas para tentar compensar a culpa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quando a culpa se transforma em medo constante, o que fazer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se a culpa vira angústia persistente, sensação constante de perseguição, insônia ou rituais compulsivos de alívio, é recomendável procurar apoio psicológico profissional e diálogo com orientadores religiosos responsáveis. Cuidado com a saúde mental e espiritualidade não são opostos e devem caminhar juntos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A pessoa deve contrair dívidas para cumprir uma promessa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Não existe justificativa ética ou teológica para colocar alguém em endividamento, fome ou privação de necessidades básicas para cumprir uma promessa religiosa. A impossibilidade material e financeira deve ser reconhecida honestamente sem que seja interpretada como falta de fé ou deslealdade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É possível agir com responsabilidade depois de não ter conseguido cumprir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Agir com responsabilidade significa olhar a verdade sobre o ocorrido sem fugir nem sucumbir ao pânico. Envolve discernir o que era viável, o que mudou, reparar o que for concretamente possível no plano material ou comunitário e rejeitar qualquer tentativa de manipulação que transforme vulnerabilidade humana em instrumento de coerção."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

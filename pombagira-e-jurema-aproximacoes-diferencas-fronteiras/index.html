@@ -70,223 +70,266 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Jurema Sagrada",
+        "Catimbó-Jurema",
+        "Mestras da Jurema",
+        "Pombagiras",
+        "Exus",
+        "Umbanda",
+        "Quimbanda",
+        "Tradições Afro-Brasileiras e Indígenas",
+        "Encantados",
+        "Antropologia das Religiões Afro-Brasileiras"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage",
+      "url": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/",
+      "name": "Pombagira e a Jurema: aproximações, diferenças e fronteiras entre tradições",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Pombagira pertence à Jurema? Um estudo sobre encontros, Mestras, vocabulários compartilhados e as fronteiras entre Umbanda, Quimbanda e Jurema.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-25T10:00:00-03:00",
+      "dateModified": "2026-11-25T10:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://alexiamelusine.com/#person",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com/",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "Jurema Sagrada",
-                "Catimbó-Jurema",
-                "Mestras da Jurema",
-                "Pombagiras",
-                "Exus",
-                "Umbanda",
-                "Quimbanda",
-                "Tradições Afro-Brasileiras e Indígenas",
-                "Encantados",
-                "Antropologia das Religiões Afro-Brasileiras"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://alexiamelusine.com/#person"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage",
-            "url": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/",
-            "name": "Pombagira e a Jurema: aproximações, diferenças e fronteiras entre tradições",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "Pombagira pertence à Jurema? Um estudo sobre encontros, Mestras, vocabulários compartilhados e as fronteiras entre Umbanda, Quimbanda e Jurema.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-11-25T10:00:00-03:00",
-            "dateModified": "2026-11-25T10:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Pombagira e a Jurema: aproximações, diferenças e fronteiras entre tradições",
-                    "item": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage"
-            },
-            "headline": "Pombagira e a Jurema: aproximações, diferenças e fronteiras entre tradições",
-            "alternativeHeadline": "Uma investigação sobre encontros religiosos, entidades femininas, vocabulários compartilhados e as distinções que precisam ser preservadas entre Umbanda, Quimbanda e Jurema.",
-            "description": "Pombagira pertence à Jurema? Um estudo sobre encontros, Mestras, vocabulários compartilhados e as fronteiras entre Umbanda, Quimbanda e Jurema.",
-            "articleSection": "Estudos, Jurema e tradições religiosas",
-            "image": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/capa.jpg",
-            "datePublished": "2026-11-25T10:00:00-03:00",
-            "dateModified": "2026-11-25T10:00:00-03:00",
-            "wordCount": 4758,
-            "author": {
-                "@id": "https://alexiamelusine.com/#person"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "pombagira e a jurema, jurema sagrada, pombagira pertence a jurema, mestras da jurema, mestres, catimbo-jurema, umbanda quimbanda jurema, encantados, cidades da jurema, fronteiras entre tradicoes"
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#faq",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage"
-            },
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "1. Pombagira pertence à Jurema Sagrada?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não existe uma resposta universal. Algumas comunidades juremeiras reconhecem Pombagiras em suas práticas religiosas, enquanto outras não trabalham com essas entidades. A resposta depende da tradição, da comunidade, do território e dos fundamentos envolvidos."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "2. Qual é a diferença entre uma Mestra da Jurema e uma Pombagira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Uma Mestra pertence ao universo cosmológico da Jurema, conforme a organização de sua comunidade. Pombagira possui trajetórias e posições próprias nas tradições em que é reconhecida. Podem existir semelhanças, mas não se deve presumir identidade entre elas."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "3. Maria Padilha pode ser uma Mestra da Jurema?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Em determinadas comunidades, podem existir entidades reconhecidas como Mestras com esse nome. Isso não significa que sejam automaticamente idênticas às Pombagiras Maria Padilha de outras tradições. É necessário compreender a história e a classificação utilizadas por cada comunidade."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "4. Toda casa de Jurema trabalha com Pombagira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. Existem comunidades nas quais Pombagiras integram as práticas religiosas e outras nas quais não possuem participação. A presença não é uma regra universal."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "5. A Jurema é uma linha da Umbanda?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não é correto reduzir a Jurema a uma linha da Umbanda. A Jurema possui trajetórias históricas, dimensões indígenas, cosmologias e formas próprias de organização. Existem, entretanto, comunidades nas quais práticas juremeiras e umbandistas se articulam."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "6. Qual é a relação entre Quimbanda e Jurema?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "A relação varia conforme as comunidades e suas histórias. Podem existir aproximações e intercâmbios, mas a Quimbanda e a Jurema não devem ser tratadas como uma única tradição nem como sistemas que necessariamente compartilham os mesmos fundamentos."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "7. Se uma casa trabalha com Umbanda, Quimbanda e Jurema, ela perde sua identidade religiosa?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não necessariamente. Existem comunidades que organizam diferentes práticas e fundamentos em uma mesma estrutura religiosa. A identidade depende de sua história, organização, transmissão e reconhecimento comunitário."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "8. Por que algumas pessoas dizem que Mestra e Pombagira são a mesma coisa?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Essa afirmação pode surgir de semelhanças entre nomes, narrativas, características ou experiências religiosas. Entretanto, a semelhança não comprova identidade cosmológica. É preciso investigar como cada comunidade compreende suas entidades."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "9. O que significa respeitar as fronteiras entre tradições?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Significa reconhecer que cada comunidade possui conhecimentos, nomenclaturas, práticas e fundamentos próprios. Também significa não impor classificações externas, não generalizar experiências particulares e respeitar os conhecimentos que não são destinados à exposição pública."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "10. É possível estudar essas relações sem pertencer a uma casa religiosa?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim. É possível realizar pesquisas históricas, antropológicas, documentais e culturais, desde que exista responsabilidade metodológica, respeito às comunidades, cuidado com as fontes e reconhecimento dos limites de quem pesquisa. Estudar uma tradição não significa possuir autoridade sobre seus fundamentos."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pombagira e a Jurema: aproximações, diferenças e fronteiras entre tradições",
+          "item": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage"
+      },
+      "headline": "Pombagira e a Jurema: aproximações, diferenças e fronteiras entre tradições",
+      "alternativeHeadline": "Uma investigação sobre encontros religiosos, entidades femininas, vocabulários compartilhados e as distinções que precisam ser preservadas entre Umbanda, Quimbanda e Jurema.",
+      "description": "Pombagira pertence à Jurema? Um estudo sobre encontros, Mestras, vocabulários compartilhados e as fronteiras entre Umbanda, Quimbanda e Jurema.",
+      "articleSection": "Estudos, Jurema e tradições religiosas",
+      "image": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/capa.jpg",
+      "datePublished": "2026-11-25T10:00:00-03:00",
+      "dateModified": "2026-11-25T10:00:00-03:00",
+      "wordCount": 4758,
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "pombagira e a jurema, jurema sagrada, pombagira pertence a jurema, mestras da jurema, mestres, catimbo-jurema, umbanda quimbanda jurema, encantados, cidades da jurema, fronteiras entre tradicoes"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-e-jurema-aproximacoes-diferencas-fronteiras/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. Pombagira pertence à Jurema Sagrada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma resposta universal. Algumas comunidades juremeiras reconhecem Pombagiras em suas práticas religiosas, enquanto outras não trabalham com essas entidades. A resposta depende da tradição, da comunidade, do território e dos fundamentos envolvidos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. Qual é a diferença entre uma Mestra da Jurema e uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uma Mestra pertence ao universo cosmológico da Jurema, conforme a organização de sua comunidade. Pombagira possui trajetórias e posições próprias nas tradições em que é reconhecida. Podem existir semelhanças, mas não se deve presumir identidade entre elas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. Maria Padilha pode ser uma Mestra da Jurema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em determinadas comunidades, podem existir entidades reconhecidas como Mestras com esse nome. Isso não significa que sejam automaticamente idênticas às Pombagiras Maria Padilha de outras tradições. É necessário compreender a história e a classificação utilizadas por cada comunidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4. Toda casa de Jurema trabalha com Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Existem comunidades nas quais Pombagiras integram as práticas religiosas e outras nas quais não possuem participação. A presença não é uma regra universal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5. A Jurema é uma linha da Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é correto reduzir a Jurema a uma linha da Umbanda. A Jurema possui trajetórias históricas, dimensões indígenas, cosmologias e formas próprias de organização. Existem, entretanto, comunidades nas quais práticas juremeiras e umbandistas se articulam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6. Qual é a relação entre Quimbanda e Jurema?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A relação varia conforme as comunidades e suas histórias. Podem existir aproximações e intercâmbios, mas a Quimbanda e a Jurema não devem ser tratadas como uma única tradição nem como sistemas que necessariamente compartilham os mesmos fundamentos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "7. Se uma casa trabalha com Umbanda, Quimbanda e Jurema, ela perde sua identidade religiosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Existem comunidades que organizam diferentes práticas e fundamentos em uma mesma estrutura religiosa. A identidade depende de sua história, organização, transmissão e reconhecimento comunitário."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "8. Por que algumas pessoas dizem que Mestra e Pombagira são a mesma coisa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Essa afirmação pode surgir de semelhanças entre nomes, narrativas, características ou experiências religiosas. Entretanto, a semelhança não comprova identidade cosmológica. É preciso investigar como cada comunidade compreende suas entidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "9. O que significa respeitar as fronteiras entre tradições?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Significa reconhecer que cada comunidade possui conhecimentos, nomenclaturas, práticas e fundamentos próprios. Também significa não impor classificações externas, não generalizar experiências particulares e respeitar os conhecimentos que não são destinados à exposição pública."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "10. É possível estudar essas relações sem pertencer a uma casa religiosa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. É possível realizar pesquisas históricas, antropológicas, documentais e culturais, desde que exista responsabilidade metodológica, respeito às comunidades, cuidado com as fontes e reconhecimento dos limites de quem pesquisa. Estudar uma tradição não significa possuir autoridade sobre seus fundamentos."
+          }
+        }
+      ]
+    }
+  ]
 }
     </script>
 

@@ -66,202 +66,246 @@
 
     <!-- Schema.org e SEO de Autoridade (Unified Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das religiões afro-brasileiras",
+        "Arquétipos espirituais femininos",
+        "Maria Padilha",
+        "Historiografia e Tradição Oral"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras. +200 páginas de conteúdo sagrado.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "foundingDate": "2024-01-01"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/dossie.html#webpage",
+      "url": "https://pombagiras.com/portal/dossie.html",
+      "name": "Dossiê Histórico-Antropológico: As Doze Pombagiras | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/dossie.html#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-subtitle"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/dossie.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia das religiões afro-brasileiras",
-            "Arquétipos espirituais femininos",
-            "Maria Padilha",
-            "Historiografia e Tradição Oral"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras. +200 páginas de conteúdo sagrado.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com",
-          "foundingDate": "2024-01-01"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dossiê Histórico-Antropológico: As Doze Pombagiras",
+          "item": "https://pombagiras.com/portal/dossie.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/dossie.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/dossie.html#webpage"
+      },
+      "headline": "Dossiê Histórico-Antropológico: As Doze Pombagiras",
+      "alternativeHeadline": "Arquétipos, Memória Oral e Disputas de Sentido nas Religiões de Matriz Africana",
+      "description": "Um mapa crítico e científico detalhando a história, relatos de terreiro e a pesquisa antropológica sobre as doze principais entidades Pombagiras por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/DOSSIE.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/dossie.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00",
+      "articleSection": "Dossiê Antropológico",
+      "keywords": [
+        "Doze Pombagiras",
+        "Dossiê Pombagiras",
+        "Maria Padilha",
+        "Maria Mulambo",
+        "Maria Quitéria",
+        "Rosa Caveira",
+        "Maria Navalha",
+        "Antropologia afro-brasileira",
+        "Alexia Melusine",
+        "Pombagiras.com"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/dossie.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/dossie.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "As Pombagiras nascem do mal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A leitura antropológica mostra que as Pombagiras não nascem de uma transgressão estética ou maldade, mas do enquadramento colonial e patriarcal que criminalizava e demonizava qualquer mulher autônoma e fora dos padrões morais impostos."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/dossie.html#webpage",
-          "url": "https://pombagiras.com/portal/dossie.html",
-          "name": "Dossiê Histórico-Antropológico: As Doze Pombagiras | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/dossie.html#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".article-title",
-              ".article-subtitle"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Maria Padilha é uma única pessoa histórica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Pesquisas mostram que a figura de Maria Padilha no Brasil é uma colagem de três camadas: a nobre de corte castelhana do século XIV, fórmulas mágicas de conjuro ibéricas dos séculos XVI a XVIII, e elementos da ópera/romance Carmen do século XIX."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/dossie.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Dossiê Histórico-Antropológico: As Doze Pombagiras",
-              "item": "https://pombagiras.com/portal/dossie.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "A separação entre Umbanda e Quimbanda é rígida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Essa separação foi em parte herdada de intelectuais do século XX que tentavam legitimar a Umbanda perante a classe média branca cristã da época, empurrando as práticas consideradas mais densas (Exu e Pombagira) para a Quimbanda."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/dossie.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/dossie.html#webpage"
-          },
-          "headline": "Dossiê Histórico-Antropológico: As Doze Pombagiras",
-          "alternativeHeadline": "Arquétipos, Memória Oral e Disputas de Sentido nas Religiões de Matriz Africana",
-          "description": "Um mapa crítico e científico detalhando a história, relatos de terreiro e a pesquisa antropológica sobre as doze principais entidades Pombagiras por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/DOSSIE.png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/dossie.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00",
-          "articleSection": "Dossiê Antropológico",
-          "keywords": [
-            "Doze Pombagiras",
-            "Dossiê Pombagiras",
-            "Maria Padilha",
-            "Maria Mulambo",
-            "Maria Quitéria",
-            "Rosa Caveira",
-            "Maria Navalha",
-            "Antropologia afro-brasileira",
-            "Alexia Melusine",
-            "Pombagiras.com"
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/dossie.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/dossie.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "As Pombagiras nascem do mal?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A leitura antropológica mostra que as Pombagiras não nascem de uma transgressão estética ou maldade, mas do enquadramento colonial e patriarcal que criminalizava e demonizava qualquer mulher autônoma e fora dos padrões morais impostos."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Maria Padilha é uma única pessoa histórica?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Pesquisas mostram que a figura de Maria Padilha no Brasil é uma colagem de três camadas: a nobre de corte castelhana do século XIV, fórmulas mágicas de conjuro ibéricas dos séculos XVI a XVIII, e elementos da ópera/romance Carmen do século XIX."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A separação entre Umbanda e Quimbanda é rígida?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Essa separação foi em parte herdada de intelectuais do século XX que tentavam legitimar a Umbanda perante a classe média branca cristã da época, empurrando as práticas consideradas mais densas (Exu e Pombagira) para a Quimbanda."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a relevância do protagonismo negro na origem de Exu feminino?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O protagonismo de mulheres negras escravizadas e libertas na manutenção de cultos a Exu foi historicamente obscurecido. Pombagira representa também a resistência dessas mulheres contra o estigma colonial e pós-abolição."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual a relevância do protagonismo negro na origem de Exu feminino?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O protagonismo de mulheres negras escravizadas e libertas na manutenção de cultos a Exu foi historicamente obscurecido. Pombagira representa também a resistência dessas mulheres contra o estigma colonial e pós-abolição."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

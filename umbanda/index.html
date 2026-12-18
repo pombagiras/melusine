@@ -445,202 +445,247 @@
 
     <!-- Schema.org e Grafo Semântico Unificado (Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora de antropologia e ensaísta afro-brasileira.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo antropológico e teológico sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/umbanda/#webpage",
+      "url": "https://pombagiras.com/umbanda/",
+      "name": "Pombagiras na Umbanda: Quem São, Como Atuam e Fundamentos",
+      "description": "Estudo e investigação profunda sobre a presença, funções rituais, Linha de Exu, incorporação e cosmologia das Pombagiras na Umbanda.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/RACISMO/UMBANDA.png"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/umbanda/#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/umbanda/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora de antropologia e ensaísta afro-brasileira.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Umbanda",
+          "item": "https://pombagiras.com/umbanda/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/umbanda/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/umbanda/#webpage"
+      },
+      "headline": "Pombagiras na Umbanda: Quem são, como atuam e como são compreendidas nos terreiros",
+      "description": "Ensaio e investigação antropológica e espiritual sobre as Pombagiras na Umbanda, rompendo simplificações comerciais e aprofundando sua ética, Linha de Exu e atuação ritual.",
+      "inLanguage": "pt-BR",
+      "mainEntityOfPage": "https://pombagiras.com/umbanda/",
+      "image": "https://cdn.pombagiras.com/RACISMO/UMBANDA.png",
+      "datePublished": "2026-09-20T00:00:00-03:00",
+      "dateModified": "2026-09-20T00:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "keywords": [
+        "Pombagira",
+        "Umbanda",
+        "Linha de Exu",
+        "Entidades de Esquerda",
+        "Antropologia Afro-Brasileira",
+        "Maria Padilha",
+        "Rosa Caveira",
+        "Oralidade",
+        "Transe Mediúnico",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/umbanda/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quem são as Pombagiras dentro da Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na Umbanda, Pombagira é compreendida como uma entidade espiritual feminina associada à Linha de Exu e às chamadas entidades da esquerda. Manifesta-se no transe mediúnico em giras e consultas para aconselhar, proteger, desatar demandas, abrir caminhos e confrontar ilusões, expressando dimensões plurais da força feminina sem submissão aos padrões morais convencionais."
+          }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo antropológico e teológico sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "O que significa dizer que Pombagira trabalha na esquerda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dizer que é da esquerda não significa maldade, demônio ou ausência de ética. Na cosmologia umbandista, a esquerda atua sobre o que é mais denso, liminar, terreno e contraditório — intervindo justamente nas áreas da existência que a moral religiosa convencional prefere ignorar ou esconder."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/umbanda/#webpage",
-          "url": "https://pombagiras.com/umbanda/",
-          "name": "Pombagiras na Umbanda: Quem São, Como Atuam e Fundamentos",
-          "description": "Estudo e investigação profunda sobre a presença, funções rituais, Linha de Exu, incorporação e cosmologia das Pombagiras na Umbanda.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/RACISMO/UMBANDA.png"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/umbanda/#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Pombagira trabalha apenas para realizar desejos amorosos ou amarrações?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Reduzir Pombagira a uma máquina de satisfação de caprichos imediatos ou amarração amorosa é uma distorção do mercado comercial. Nos terreiros sérios, Pombagira frequentemente questiona os desejos do consulente, aponta relações destrutivas, coloca limites, ensina responsabilidade e sabe dizer 'não'."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/umbanda/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Umbanda",
-              "item": "https://pombagiras.com/umbanda/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é a relação entre Exu e Pombagira na Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Existe uma relação de complementaridade estrutural na Linha de Exu: Exu frequentemente associado ao polo masculino e Pombagira ao feminino. No entanto, sua força feminina não é menor nem secundária: ela é igualmente força de corte, guarda, trânsito e transformação na encruzilhada."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/umbanda/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/umbanda/#webpage"
-          },
-          "headline": "Pombagiras na Umbanda: Quem são, como atuam e como são compreendidas nos terreiros",
-          "description": "Ensaio e investigação antropológica e espiritual sobre as Pombagiras na Umbanda, rompendo simplificações comerciais e aprofundando sua ética, Linha de Exu e atuação ritual.",
-          "inLanguage": "pt-BR",
-          "mainEntityOfPage": "https://pombagiras.com/umbanda/",
-          "image": "https://cdn.pombagiras.com/RACISMO/UMBANDA.png",
-          "datePublished": "2026-09-20T00:00:00-03:00",
-          "dateModified": "2026-09-20T00:00:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "keywords": [
-            "Pombagira",
-            "Umbanda",
-            "Linha de Exu",
-            "Entidades de Esquerda",
-            "Antropologia Afro-Brasileira",
-            "Maria Padilha",
-            "Rosa Caveira",
-            "Oralidade",
-            "Transe Mediúnico",
-            "Alexia Melusine"
-          ]
+          "@type": "Question",
+          "name": "Pombagira é um demônio ou espírito maligno?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Essa associação é fruto direto do racismo religioso e da demonização colonial que tentou enquadrar entidades e divindades de matriz afro-brasileira nas categorias judaico-cristãs de pecado e diabo. Na Umbanda, Pombagira é reverenciada como força sagrada e guardiã da Lei Maior."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/umbanda/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Quem são as Pombagiras dentro da Umbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Na Umbanda, Pombagira é compreendida como uma entidade espiritual feminina associada à Linha de Exu e às chamadas entidades da esquerda. Manifesta-se no transe mediúnico em giras e consultas para aconselhar, proteger, desatar demandas, abrir caminhos e confrontar ilusões, expressando dimensões plurais da força feminina sem submissão aos padrões morais convencionais."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa dizer que Pombagira trabalha na esquerda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Dizer que é da esquerda não significa maldade, demônio ou ausência de ética. Na cosmologia umbandista, a esquerda atua sobre o que é mais denso, liminar, terreno e contraditório — intervindo justamente nas áreas da existência que a moral religiosa convencional prefere ignorar ou esconder."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira trabalha apenas para realizar desejos amorosos ou amarrações?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Reduzir Pombagira a uma máquina de satisfação de caprichos imediatos ou amarração amorosa é uma distorção do mercado comercial. Nos terreiros sérios, Pombagira frequentemente questiona os desejos do consulente, aponta relações destrutivas, coloca limites, ensina responsabilidade e sabe dizer 'não'."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a relação entre Exu e Pombagira na Umbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Existe uma relação de complementaridade estrutural na Linha de Exu: Exu frequentemente associado ao polo masculino e Pombagira ao feminino. No entanto, sua força feminina não é menor nem secundária: ela é igualmente força de corte, guarda, trânsito e transformação na encruzilhada."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Pombagira é um demônio ou espírito maligno?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Essa associação é fruto direto do racismo religioso e da demonização colonial que tentou enquadrar entidades e divindades de matriz afro-brasileira nas categorias judaico-cristãs de pecado e diabo. Na Umbanda, Pombagira é reverenciada como força sagrada e guardiã da Lei Maior."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Existe uma única história ou biografia universal para cada Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe biografia única. Entidades como Maria Padilha, Maria Mulambo ou Rosa Caveira variam conforme a casa, a linhagem ritual e a tradição oral viva. Tentar transformar um relato específico da internet em verdade universal desrespeita a multiplicidade dos terreiros."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significam o riso e a gargalhada da Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A gargalhada é uma sofisticada linguagem ritual. Ela quebra expectativas de submissão feminina, desconcerta hipocrisias, desmonta vaidades, atua como pedagogia do espelho e transmutação de energias pesadas, expressando autoridade e soberania no terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre ter o desejo realizado e ter o caminho reorganizado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Abrir caminho não significa entregar o que a pessoa pediu cegamente. Frequentemente o caminho é aberto porque uma relação doentia termina, uma mentira é revelada, ou uma ilusão é desfeita. A Pombagira reorganiza o caminho diante do que a alma precisa aprender, e não apenas do que o ego deseja."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Existe uma única história ou biografia universal para cada Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe biografia única. Entidades como Maria Padilha, Maria Mulambo ou Rosa Caveira variam conforme a casa, a linhagem ritual e a tradição oral viva. Tentar transformar um relato específico da internet em verdade universal desrespeita a multiplicidade dos terreiros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que significam o riso e a gargalhada da Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A gargalhada é uma sofisticada linguagem ritual. Ela quebra expectativas de submissão feminina, desconcerta hipocrisias, desmonta vaidades, atua como pedagogia do espelho e transmutação de energias pesadas, expressando autoridade e soberania no terreiro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a diferença entre ter o desejo realizado e ter o caminho reorganizado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Abrir caminho não significa entregar o que a pessoa pediu cegamente. Frequentemente o caminho é aberto porque uma relação doentia termina, uma mentira é revelada, ou uma ilusão é desfeita. A Pombagira reorganiza o caminho diante do que a alma precisa aprender, e não apenas do que o ego deseja."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 </head>
 <body>

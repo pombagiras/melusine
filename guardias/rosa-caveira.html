@@ -49,143 +49,280 @@
 
     <!-- DADOS ESTRUTURADOS DE AUTORIDADE E SEO (SCHEMA.ORG) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Rosa Caveira",
+        "Linha de Caveira",
+        "Calunga",
+        "Antropologia das religiões afro-brasileiras"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "additionalName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com",
+      "hasCredential": [
+        "Criadora do Pombagiras.com e AlexiaMelusine.com",
+        "Pesquisadora independente de narrativas afro-espirituais digitais"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "foundingDate": "2024-01-01"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/#knowledge-graph",
+      "name": "Grafo Ontológico do Ecossistema Pombagiras",
+      "description": "Base semântica e genealógica sobre entidades espirituais afro-brasileiras, falanges e linhas de trabalho.",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "creator": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/guardias/rosa-caveira.html#webpage",
+      "url": "https://pombagiras.com/guardias/rosa-caveira.html",
+      "name": "Pombagira Rosa Caveira: Justiça, Calunga e Transmutação",
+      "description": "Estudo aprofundado sobre Pombagira Rosa Caveira: história, mistérios, arquétipo, oração sagrada e regência na Umbanda e Quimbanda.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-subtitle",
+          ".featured-image-container"
+        ]
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://pombagiras.com/guardias/rosa-caveira.html#primaryimage",
+        "url": "https://cdn.pombagiras.com/fotos/pombagira_rosa_caveira.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/guardias/rosa-caveira.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": ["Alexia Melusine","Alexia Rosa de Fogo","Alexia Luz de Ferro","Alexia Tsan"],
-          "additionalName": ["Alexia Rosa de Fogo","Alexia Luz de Ferro","Alexia Tsan"],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": ["Desenvolvedora Web","Diretora de Vídeo IA","Engenheira de Prompt","Pesquisadora de Antropologia Afro-Brasileira"],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/","https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": ["Pombagiras","Umbanda","Quimbanda","Rosa Caveira","Linha de Caveira","Calunga","Antropologia das religiões afro-brasileiras"],
-          "hasCredential": ["Criadora do Pombagiras.com e AlexiaMelusine.com","Pesquisadora independente de narrativas afro-espirituais digitais"],
-          "abstract": "Este site funciona como uma enciclopédia digital estruturada sobre Pombagiras e Exus, combinando tradição oral, pesquisa antropológica e organização semântica de entidades espirituais afro-brasileiras."
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {"@id": "https://pombagiras.com/#organization"},
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guardiãs",
+          "item": "https://pombagiras.com/guardias/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {"@type": "ImageObject","url": "https://cdn.pombagiras.com/fotos/logo-192.png"},
-          "founder": {"@id": "https://pombagiras.com/#author"},
-          "email": "contato@pombagiras.com",
-          "foundingDate": "2024-01-01"
-        },
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pombagira Rosa Caveira",
+          "item": "https://pombagiras.com/guardias/rosa-caveira.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/guardias/rosa-caveira.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "headline": "Pombagira Rosa Caveira: Justiça, Calunga e Transmutação",
+      "description": "A decodificação litúrgica e arquetípica da senhora da linha de Calunga e Justiça por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/fotos/pombagira_rosa_caveira.png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/guardias/rosa-caveira.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-11-03T07:00:00-03:00",
+      "keywords": [
+        "Pombagira Rosa Caveira",
+        "Rosa Caveira",
+        "Linha de Caveira",
+        "Calunga",
+        "Justiça Espiritual",
+        "Umbanda",
+        "Quimbanda"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/guardias/rosa-caveira.html#faq",
+      "mainEntity": [
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/#knowledge-graph",
-          "name": "Grafo Ontológico do Ecossistema Pombagiras",
-          "description": "Base semântica e genealógica sobre entidades espirituais afro-brasileiras, falanges e linhas de trabalho.",
-          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-          "creator": {"@id": "https://pombagiras.com/#author"},
-          "publisher": {"@id": "https://pombagiras.com/#organization"},
-          "inLanguage": "pt-BR"
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/guardias/rosa-caveira.html#webpage",
-          "url": "https://pombagiras.com/guardias/rosa-caveira.html",
-          "name": "Pombagira Rosa Caveira: Justiça, Calunga e Transmutação",
-          "description": "Estudo aprofundado sobre Pombagira Rosa Caveira: história, mistérios, arquétipo, oração sagrada e regência na Umbanda e Quimbanda.",
-          "isPartOf": {"@id": "https://pombagiras.com/#website"},
-          "about": {"@id": "https://pombagiras.com/#organization"},
-          "speakable": {"@type": "SpeakableSpecification","cssSelector": [".article-title",".article-subtitle",".featured-image-container"]},
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "@id": "https://pombagiras.com/guardias/rosa-caveira.html#primaryimage",
-            "url": "https://cdn.pombagiras.com/fotos/pombagira_rosa_caveira.png",
-            "width": 1200,
-            "height": 630
+          "@type": "Question",
+          "name": "Qual é o arquétipo principal de Pombagira Rosa Caveira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pombagira Rosa Caveira é a senhora da justiça cármica, da transmutação espiritual e do encerramento de ciclos. Seu arquétipo une a delicadeza e a beleza da rosa à verdade inexorável da caveira, lembrando que todas as aparências mundanas são passageiras e que apenas a essência moral e espiritual permanece."
           }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/guardias/rosa-caveira.html#breadcrumb",
-          "itemListElement": [
-            {"@type": "ListItem","position": 1,"name": "Home","item": "https://pombagiras.com/"},
-            {"@type": "ListItem","position": 2,"name": "Guardiãs","item": "https://pombagiras.com/guardias/"},
-            {"@type": "ListItem","position": 3,"name": "Pombagira Rosa Caveira","item": "https://pombagiras.com/guardias/rosa-caveira.html"}
-          ]
+          "@type": "Question",
+          "name": "Qual é a função de Rosa Caveira nos trabalhos espirituais de terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ela atua principalmente na desobsessão profunda, no desmanche de magias negras e demandas complexas, no corte de cordões energéticos kármicos doentios e na proteção de pessoas injustiçadas ou perseguidas. Sua energia restabelece a ordem e a clareza onde havia confusão ou estagnação."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/guardias/rosa-caveira.html#article",
-          "isPartOf": {"@id": "https://pombagiras.com/#website"},
-          "headline": "Pombagira Rosa Caveira: Justiça, Calunga e Transmutação",
-          "description": "A decodificação litúrgica e arquetípica da senhora da linha de Calunga e Justiça por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/fotos/pombagira_rosa_caveira.png",
-          "author": {"@id": "https://pombagiras.com/#author"},
-          "publisher": {"@id": "https://pombagiras.com/#organization"},
-          "mainEntityOfPage": {"@type": "WebPage","@id": "https://pombagiras.com/guardias/rosa-caveira.html#webpage"},
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-11-03T07:00:00-03:00",
-          "keywords": ["Pombagira Rosa Caveira","Rosa Caveira","Linha de Caveira","Calunga","Justiça Espiritual","Umbanda","Quimbanda"]
+          "@type": "Question",
+          "name": "Quais são os elementos sagrados e a oferenda recomendada para Pombagira Rosa Caveira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suas cores tradicionais são o roxo profundo, preto, cinza, prata e vermelho-vinho. Suas oferendas incluem rosas pretas ou vermelhas escuras de corte firme, velas roxas e pretas, cachaça refinada curtida com arruda ou vinho tinto seco, padê de farinha com azeite de dendê ou mel e espelhos, sempre firmadas em cemitérios (calunga pequena) ou encruzilhadas fechadas com autorização e respeito litúrgico."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/guardias/rosa-caveira.html#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Qual é o arquétipo principal de Pombagira Rosa Caveira?",
-              "acceptedAnswer": {"@type": "Answer","text": "Pombagira Rosa Caveira é a senhora da justiça cármica, da transmutação espiritual e do encerramento de ciclos. Seu arquétipo une a delicadeza e a beleza da rosa à verdade inexorável da caveira, lembrando que todas as aparências mundanas são passageiras e que apenas a essência moral e espiritual permanece."}
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a função de Rosa Caveira nos trabalhos espirituais de terreiro?",
-              "acceptedAnswer": {"@type": "Answer","text": "Ela atua principalmente na desobsessão profunda, no desmanche de magias negras e demandas complexas, no corte de cordões energéticos kármicos doentios e na proteção de pessoas injustiçadas ou perseguidas. Sua energia restabelece a ordem e a clareza onde havia confusão ou estagnação."}
-            },
-            {
-              "@type": "Question",
-              "name": "Quais são os elementos sagrados e a oferenda recomendada para Pombagira Rosa Caveira?",
-              "acceptedAnswer": {"@type": "Answer","text": "Suas cores tradicionais são o roxo profundo, preto, cinza, prata e vermelho-vinho. Suas oferendas incluem rosas pretas ou vermelhas escuras de corte firme, velas roxas e pretas, cachaça refinada curtida com arruda ou vinho tinto seco, padê de farinha com azeite de dendê ou mel e espelhos, sempre firmadas em cemitérios (calunga pequena) ou encruzilhadas fechadas com autorização e respeito litúrgico."}
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a postura mediúnica e comportamental exigida por Rosa Caveira?",
-              "acceptedAnswer": {"@type": "Answer","text": "A aproximação de Rosa Caveira exige absoluta retidão moral, sinceridade de propósitos, maturidade psicológica e firmeza mediúnica. Sua manifestação é solene, elegante, desprovida de teatralidade excessiva ou vulgaridade, transmitindo autoridade serena e respeito reverencial."}
-            },
-            {
-              "@type": "Question",
-              "name": "Rosa Caveira tem ligação direta com o Orixá Omulu ou Obaluaê?",
-              "acceptedAnswer": {"@type": "Answer","text": "Na cosmologia da Umbanda, Rosa Caveira é frequentemente associada à linha das Almas e da Calunga, vibrando em afinação com os mistérios de Omulu e Obaluaê (senhores da terra, cura e passagem). Na Quimbanda tradicional, atua com cosmologia autônoma como uma poderosa comandante de falange de cemitério."}
-            },
-            {
-              "@type": "Question",
-              "name": "Como sintonizar com a proteção de Pombagira Rosa Caveira no dia a dia?",
-              "acceptedAnswer": {"@type": "Answer","text": "A sintonia é estabelecida através do autoexame honesto, abandono de ilusões e rancores do passado, e da coragem para encerrar relações ou situações que já cumpriram seu tempo. Orações em momentos de recolhimento, banhos de limpeza com arruda, guiné e casca de alho, e velas firmadas aos sábados fortalecem sua guarda invisível."}
-            }
-          ]
+          "@type": "Question",
+          "name": "Qual é a postura mediúnica e comportamental exigida por Rosa Caveira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A aproximação de Rosa Caveira exige absoluta retidão moral, sinceridade de propósitos, maturidade psicológica e firmeza mediúnica. Sua manifestação é solene, elegante, desprovida de teatralidade excessiva ou vulgaridade, transmitindo autoridade serena e respeito reverencial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rosa Caveira tem ligação direta com o Orixá Omulu ou Obaluaê?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na cosmologia da Umbanda, Rosa Caveira é frequentemente associada à linha das Almas e da Calunga, vibrando em afinação com os mistérios de Omulu e Obaluaê (senhores da terra, cura e passagem). Na Quimbanda tradicional, atua com cosmologia autônoma como uma poderosa comandante de falange de cemitério."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como sintonizar com a proteção de Pombagira Rosa Caveira no dia a dia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A sintonia é estabelecida através do autoexame honesto, abandono de ilusões e rancores do passado, e da coragem para encerrar relações ou situações que já cumpriram seu tempo. Orações em momentos de recolhimento, banhos de limpeza com arruda, guiné e casca de alho, e velas firmadas aos sábados fortalecem sua guarda invisível."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Fontes e Ícones -->

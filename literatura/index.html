@@ -65,223 +65,261 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagira na Literatura Brasileira",
+        "Literatura Afro-Brasileira",
+        "Jorge Amado e Religiosidade Afro-Brasileira",
+        "Maria Padilha na História e na Literatura",
+        "Literatura de Cordel e Tradição Oral",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Quimbanda Tradicional",
+        "Umbanda",
+        "Cosmologia Sagrada"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/literatura#webpage",
+      "url": "https://pombagiras.com/literatura",
+      "name": "Pombagira na Literatura Brasileira: Quando a Entidade Entra na Página | pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Quando uma entidade religiosa entra na página, ela deixa de ser apenas uma entidade? Ensaio antropológico, literário e espiritual sobre Pombagiras, ficção, memória e tradição por Alexia Melusine.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/literatura#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-25T08:00:00-03:00",
+      "dateModified": "2026-09-25T08:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/literatura#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": [
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Pombagira na Literatura Brasileira",
-            "Literatura Afro-Brasileira",
-            "Jorge Amado e Religiosidade Afro-Brasileira",
-            "Maria Padilha na História e na Literatura",
-            "Literatura de Cordel e Tradição Oral",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Quimbanda Tradicional",
-            "Umbanda",
-            "Cosmologia Sagrada"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portal Pombagiras.com",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Literatura",
+          "item": "https://pombagiras.com/literatura"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/literatura#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/literatura#webpage"
+      },
+      "headline": "Pombagira na literatura brasileira: Quando uma entidade religiosa entra na página, ela deixa de ser apenas uma entidade?",
+      "description": "Investigação antropológica, literária e cultural sobre a presença das Pombagiras nos romances, contos, cordéis e no imaginário ficcional brasileiro por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/RACISMO/LITERATURA.png",
+      "datePublished": "2026-09-25T08:00:00-03:00",
+      "dateModified": "2026-09-25T08:00:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/literatura#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Pombagira na literatura brasileira, Pombagiras na literatura, Maria Padilha na literatura, Jorge Amado, Tenda dos Milagres, cordel, tradição oral, ficção e religião afro-brasileira, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/literatura#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quando uma entidade religiosa entra na página literária, ela deixa de ser apenas uma entidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Quando uma entidade entra em um romance, conto ou poema, ela deixa de pertencer exclusivamente à tradição ritual e passa a habitar a estrutura estética da ficção. Pode se transformar em personagem, metáfora, representação social ou até caricatura. A literatura trabalha com linguagem e imaginação estética, enquanto a religião se baseia em experiência ritual, iniciação, pertencimento comunitário e autoridade sacerdotal."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Qual é a diferença fundamental entre a Pombagira de terreiro e a Pombagira construída por um escritor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Pombagira de terreiro está ancorada na vivência litúrgica, nos pontos cantados e riscados, na memória coletiva e na autoridade da comunidade sagrada. A Pombagira literária é uma construção narrativa subordinada às escolhas estéticas, ideológicas e históricas de quem escreve. Embora possam dialogar e influenciar uma à outra, a obra literária jamais substitui o fundamento ritual nem deve ser tratada como manual doutrinário."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/literatura#webpage",
-          "url": "https://pombagiras.com/literatura",
-          "name": "Pombagira na Literatura Brasileira: Quando a Entidade Entra na Página | pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "Quando uma entidade religiosa entra na página, ela deixa de ser apenas uma entidade? Ensaio antropológico, literário e espiritual sobre Pombagiras, ficção, memória e tradição por Alexia Melusine.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/literatura#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-25T08:00:00-03:00",
-          "dateModified": "2026-09-25T08:00:00-03:00"
+          "@type": "Question",
+          "name": "A literatura pode funcionar como um arquivo neutro das tradições afro-brasileiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não como um arquivo neutro. A literatura preserva palavras, expressões, costumes e memórias de grupos marginalizados pela historiografia oficial — como nas obras de Jorge Amado —, mas todo arquivo literário é seletivo. O escritor escolhe quem fala, o que é narrado e o que é omitido. Por isso, a literatura documenta e ficcionaliza simultaneamente."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/literatura#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Portal Pombagiras.com",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Literatura",
-              "item": "https://pombagiras.com/literatura"
-            }
-          ]
+          "@type": "Question",
+          "name": "Uma personagem sensual, transgressora ou feiticeira é automaticamente uma Pombagira na literatura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A literatura brasileira possui uma longa tradição de figuras femininas associadas à noite, ao desejo, à transgressão e ao sobrenatural. Reduzir Pombagira a qualquer mulher sensual ou transgressora é um equívoco que apaga sua complexidade religiosa e a aprisiona em estereótipos patriarcais."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/literatura#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/literatura#webpage"
-          },
-          "headline": "Pombagira na literatura brasileira: Quando uma entidade religiosa entra na página, ela deixa de ser apenas uma entidade?",
-          "description": "Investigação antropológica, literária e cultural sobre a presença das Pombagiras nos romances, contos, cordéis e no imaginário ficcional brasileiro por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/RACISMO/LITERATURA.png",
-          "datePublished": "2026-09-25T08:00:00-03:00",
-          "dateModified": "2026-09-25T08:00:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/literatura#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "Pombagira na literatura brasileira, Pombagiras na literatura, Maria Padilha na literatura, Jorge Amado, Tenda dos Milagres, cordel, tradição oral, ficção e religião afro-brasileira, Alexia Melusine"
+          "@type": "Question",
+          "name": "Qual a relação entre a figura histórica de María de Padilla e a Pombagira Maria Padilha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A nobre medieval castelhana do século XIV, as lendas ibéricas, a literatura popular e a Guardiã das religiões afro-brasileiras não são a mesma figura transplantada intacta. O que existe é um processo cultural dinâmico em que nomes circulam através dos séculos, agregando novos significados, resistências e camadas simbólicas nos terreiros do Brasil."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/literatura#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Quando uma entidade religiosa entra na página literária, ela deixa de ser apenas uma entidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. Quando uma entidade entra em um romance, conto ou poema, ela deixa de pertencer exclusivamente à tradição ritual e passa a habitar a estrutura estética da ficção. Pode se transformar em personagem, metáfora, representação social ou até caricatura. A literatura trabalha com linguagem e imaginação estética, enquanto a religião se baseia em experiência ritual, iniciação, pertencimento comunitário e autoridade sacerdotal."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença fundamental entre a Pombagira de terreiro e a Pombagira construída por um escritor?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A Pombagira de terreiro está ancorada na vivência litúrgica, nos pontos cantados e riscados, na memória coletiva e na autoridade da comunidade sagrada. A Pombagira literária é uma construção narrativa subordinada às escolhas estéticas, ideológicas e históricas de quem escreve. Embora possam dialogar e influenciar uma à outra, a obra literária jamais substitui o fundamento ritual nem deve ser tratada como manual doutrinário."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A literatura pode funcionar como um arquivo neutro das tradições afro-brasileiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não como um arquivo neutro. A literatura preserva palavras, expressões, costumes e memórias de grupos marginalizados pela historiografia oficial — como nas obras de Jorge Amado —, mas todo arquivo literário é seletivo. O escritor escolhe quem fala, o que é narrado e o que é omitido. Por isso, a literatura documenta e ficcionaliza simultaneamente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma personagem sensual, transgressora ou feiticeira é automaticamente uma Pombagira na literatura?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. A literatura brasileira possui uma longa tradição de figuras femininas associadas à noite, ao desejo, à transgressão e ao sobrenatural. Reduzir Pombagira a qualquer mulher sensual ou transgressora é um equívoco que apaga sua complexidade religiosa e a aprisiona em estereótipos patriarcais."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a relação entre a figura histórica de María de Padilla e a Pombagira Maria Padilha?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A nobre medieval castelhana do século XIV, as lendas ibéricas, a literatura popular e a Guardiã das religiões afro-brasileiras não são a mesma figura transplantada intacta. O que existe é um processo cultural dinâmico em que nomes circulam através dos séculos, agregando novos significados, resistências e camadas simbólicas nos terreiros do Brasil."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que é o movimento de mão dupla entre literatura e religião?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É a circulação em que a religião fornece símbolos e narrativas para a literatura; as obras literárias ganham notoriedade e moldam o imaginário social; e, posteriormente, esse imaginário ficcional retorna e passa a influenciar as expectativas e percepções das pessoas reais sobre as próprias práticas religiosas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O escritor tem o direito de inventar uma Pombagira em sua obra ficcional?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. A liberdade artística permite criar entidades e narrativas inteiramente fictícias. O erro ético e metodológico surge quando essa ficção literária passa a ser posteriormente propagada ou comercializada na internet como se fosse um fundamento sagrado ancestral documentado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quem possui autoridade legítima para definir o que é uma Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A autoridade é contextual e diferenciada: o escritor responde por sua personagem; o pesquisador acadêmico responde pelo rigor de suas fontes etnográficas; e o sacerdote e a comunidade tradicional possuem legitimidade sobre os fundamentos e a vivência de seu terreiro. Nenhum desses campos deve anular ou usurpar o outro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como analisar criticamente a figura de Pombagira em um livro ou texto?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Deve-se investigar quem é o autor, qual sua fonte declarada (pesquisa, oralidade, vivência ou ficção pura), se a personagem possui nome canônico, qual sua função narrativa (protagonista, guia ou caricatura), como seu corpo, classe social e raça são representados, e qual tratamento é dado à religiosidade de matriz afro-brasileira."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a palavra escrita frequentemente parece ter mais autoridade do que a tradição oral?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Isso reflete um viés cultural ocidental que valoriza o registro gráfico e impresso em detrimento da oralidade. Contudo, nas matrizes afro-brasileiras, a tradição viva, transmitida pela voz, pelo corpo e pela convivência de gerações, possui plena legitimidade teológica e cultural que não depende da chancela de um livro impresso."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O que é o movimento de mão dupla entre literatura e religião?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a circulação em que a religião fornece símbolos e narrativas para a literatura; as obras literárias ganham notoriedade e moldam o imaginário social; e, posteriormente, esse imaginário ficcional retorna e passa a influenciar as expectativas e percepções das pessoas reais sobre as próprias práticas religiosas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O escritor tem o direito de inventar uma Pombagira em sua obra ficcional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A liberdade artística permite criar entidades e narrativas inteiramente fictícias. O erro ético e metodológico surge quando essa ficção literária passa a ser posteriormente propagada ou comercializada na internet como se fosse um fundamento sagrado ancestral documentado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem possui autoridade legítima para definir o que é uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A autoridade é contextual e diferenciada: o escritor responde por sua personagem; o pesquisador acadêmico responde pelo rigor de suas fontes etnográficas; e o sacerdote e a comunidade tradicional possuem legitimidade sobre os fundamentos e a vivência de seu terreiro. Nenhum desses campos deve anular ou usurpar o outro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como analisar criticamente a figura de Pombagira em um livro ou texto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deve-se investigar quem é o autor, qual sua fonte declarada (pesquisa, oralidade, vivência ou ficção pura), se a personagem possui nome canônico, qual sua função narrativa (protagonista, guia ou caricatura), como seu corpo, classe social e raça são representados, e qual tratamento é dado à religiosidade de matriz afro-brasileira."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que a palavra escrita frequentemente parece ter mais autoridade do que a tradição oral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Isso reflete um viés cultural ocidental que valoriza o registro gráfico e impresso em detrimento da oralidade. Contudo, nas matrizes afro-brasileiras, a tradição viva, transmitida pela voz, pelo corpo e pela convivência de gerações, possui plena legitimidade teológica e cultural que não depende da chancela de um livro impresso."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

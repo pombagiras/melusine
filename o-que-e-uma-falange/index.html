@@ -69,263 +69,306 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Falanges Espirituais",
+        "Pombagiras",
+        "Exus",
+        "Umbanda",
+        "Quimbanda",
+        "Linhas de Trabalho",
+        "Organização Espiritual",
+        "Tradição Oral",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Diversidade Religiosa"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage",
+      "url": "https://pombagiras.com/o-que-e-uma-falange/",
+      "name": "O que é uma falange na Umbanda e na Quimbanda? Significados, organização e diferenças entre tradições.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "O que significa falange no universo das Pombagiras e dos Exus? Entenda como diferentes casas compreendem esse conceito, suas formas de organização espiritual, linhas de trabalho e transmissão de conhecimentos, sem transformar interpretações particulares em regras universais.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/o-que-e-uma-falange/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-11-20T10:00:00-03:00",
+      "dateModified": "2026-11-20T10:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/o-que-e-uma-falange/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://alexiamelusine.com/#person",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com/",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "Falanges Espirituais",
-                "Pombagiras",
-                "Exus",
-                "Umbanda",
-                "Quimbanda",
-                "Linhas de Trabalho",
-                "Organização Espiritual",
-                "Tradição Oral",
-                "Antropologia das Religiões Afro-Brasileiras",
-                "Diversidade Religiosa"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://alexiamelusine.com/#person"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage",
-            "url": "https://pombagiras.com/o-que-e-uma-falange/",
-            "name": "O que é uma falange na Umbanda e na Quimbanda? Significados, organização e diferenças entre tradições.",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "O que significa falange no universo das Pombagiras e dos Exus? Entenda como diferentes casas compreendem esse conceito, suas formas de organização espiritual, linhas de trabalho e transmissão de conhecimentos, sem transformar interpretações particulares em regras universais.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/o-que-e-uma-falange/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-11-20T10:00:00-03:00",
-            "dateModified": "2026-11-20T10:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/o-que-e-uma-falange/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "O que significa uma falange? Entre organização espiritual, linha de trabalho e diferentes formas de compreender as entidades",
-                    "item": "https://pombagiras.com/o-que-e-uma-falange/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/o-que-e-uma-falange/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage"
-            },
-            "headline": "O que significa uma falange? Entre organização espiritual, linha de trabalho e diferentes formas de compreender as entidades",
-            "alternativeHeadline": "O que é uma falange na Umbanda e na Quimbanda? Significados, organização e diferenças entre tradições.",
-            "description": "O que significa falange no universo das Pombagiras e dos Exus? Entenda como diferentes casas compreendem esse conceito, suas formas de organização espiritual, linhas de trabalho e transmissão de conhecimentos, sem transformar interpretações particulares em regras universais.",
-            "articleSection": "Estudos, organização espiritual e diversidade das tradições",
-            "image": "https://pombagiras.com/o-que-e-uma-falange/capa.jpg",
-            "datePublished": "2026-11-20T10:00:00-03:00",
-            "dateModified": "2026-11-20T10:00:00-03:00",
-            "wordCount": 6634,
-            "author": {
-                "@id": "https://alexiamelusine.com/#person"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "falange, o que é uma falange, falange pombagira, falange exu, falange umbanda, falange quimbanda, linha de trabalho, organização espiritual, povo legião, falange maria padilha"
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://pombagiras.com/o-que-e-uma-falange/#faq",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage"
-            },
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "1. O que significa falange na Umbanda?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Em determinadas tradições da Umbanda, falange é uma categoria utilizada para designar um conjunto de entidades relacionadas por uma identificação, linha de trabalho ou organização espiritual. O significado pode variar conforme a vertente e a casa religiosa."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "2. O que significa falange na Quimbanda?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Na Quimbanda, o termo pode aparecer associado a agrupamentos de entidades, estruturas espirituais e organizações relacionadas a determinados campos de trabalho. Entretanto, as diferentes tradições de Quimbanda não utilizam necessariamente o mesmo sistema de classificação."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "3. Toda Pombagira pertence a uma falange?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não existe uma regra universal aplicável a todas as tradições. Algumas casas organizam suas Pombagiras por falanges, enquanto outras utilizam diferentes formas de identificação e organização espiritual."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "4. Uma falange é uma entidade ou um grupo de entidades?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Em muitas explicações religiosas, falange representa um agrupamento de entidades. Entretanto, existem interpretações que enfatizam sua dimensão organizacional ou seu papel dentro de uma estrutura espiritual."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "5. Maria Padilha é uma entidade ou uma falange?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Depende da tradição. Em determinadas casas, Maria Padilha é reconhecida como uma entidade específica. Em outras, a denominação pode identificar uma falange ou um conjunto de entidades relacionadas a esse nome."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "6. Todas as entidades de uma mesma falange são iguais?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não necessariamente. Mesmo quando uma tradição reconhece uma identificação coletiva, podem existir diferenças de personalidade, manifestação, história e características entre as entidades."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "7. Toda falange possui uma entidade-chefe?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Algumas tradições reconhecem lideranças espirituais dentro das falanges. Outras apresentam estruturas diferentes ou não utilizam uma hierarquia formal. Não existe um modelo obrigatório para todas as casas."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "8. Qual é a diferença entre linha e falange?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Em determinadas classificações, linha representa uma estrutura mais abrangente, enquanto falange identifica um agrupamento dentro dela. Porém, essa distinção não é utilizada da mesma maneira por todas as comunidades."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "9. Qual é a diferença entre povo e falange?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Em algumas tradições, povo representa uma coletividade espiritual mais ampla, enquanto falange designa um agrupamento específico. A relação entre os dois conceitos varia conforme o sistema religioso."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "10. Por que existem diferentes listas de falanges na internet?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Porque diferentes autores, casas e tradições utilizam classificações próprias. Algumas listas documentam sistemas específicos, enquanto outras misturam conceitos, interpretações pessoais e informações de diferentes origens."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "11. Uma casa que não trabalha com falanges está sem organização espiritual?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. Uma comunidade pode possuir seus próprios fundamentos e formas de organização sem utilizar a palavra falange. A ausência de uma nomenclatura específica não significa ausência de estrutura religiosa."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "12. Uma entidade pode pertencer a uma falange e ter identidade própria?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim, em sistemas que reconhecem simultaneamente a dimensão coletiva e a individualidade das entidades. A maneira como essa relação é compreendida depende da tradição."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "13. É possível uma mesma Pombagira ser compreendida de maneiras diferentes em diferentes casas?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim. As comunidades podem apresentar interpretações distintas sobre nomes, identidades, relações e classificações espirituais. É importante identificar o contexto de cada explicação."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "14. Existe uma classificação definitiva de todas as falanges?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não existe uma classificação universal reconhecida por todas as tradições de Umbanda e Quimbanda. As listas precisam ser contextualizadas conforme sua origem e seus fundamentos."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "15. Como saber se uma classificação de falanges é confiável?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "É importante investigar sua procedência, identificar a tradição que a utiliza, verificar quem transmite o conhecimento e distinguir fundamentos comunitários de interpretações pessoais. Uma classificação não deve ser apresentada como universal sem evidências de que seja reconhecida por diferentes comunidades."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "O que significa uma falange? Entre organização espiritual, linha de trabalho e diferentes formas de compreender as entidades",
+          "item": "https://pombagiras.com/o-que-e-uma-falange/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/o-que-e-uma-falange/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage"
+      },
+      "headline": "O que significa uma falange? Entre organização espiritual, linha de trabalho e diferentes formas de compreender as entidades",
+      "alternativeHeadline": "O que é uma falange na Umbanda e na Quimbanda? Significados, organização e diferenças entre tradições.",
+      "description": "O que significa falange no universo das Pombagiras e dos Exus? Entenda como diferentes casas compreendem esse conceito, suas formas de organização espiritual, linhas de trabalho e transmissão de conhecimentos, sem transformar interpretações particulares em regras universais.",
+      "articleSection": "Estudos, organização espiritual e diversidade das tradições",
+      "image": "https://pombagiras.com/o-que-e-uma-falange/capa.jpg",
+      "datePublished": "2026-11-20T10:00:00-03:00",
+      "dateModified": "2026-11-20T10:00:00-03:00",
+      "wordCount": 6634,
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "falange, o que é uma falange, falange pombagira, falange exu, falange umbanda, falange quimbanda, linha de trabalho, organização espiritual, povo legião, falange maria padilha"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/o-que-e-uma-falange/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/o-que-e-uma-falange/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "1. O que significa falange na Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em determinadas tradições da Umbanda, falange é uma categoria utilizada para designar um conjunto de entidades relacionadas por uma identificação, linha de trabalho ou organização espiritual. O significado pode variar conforme a vertente e a casa religiosa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2. O que significa falange na Quimbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na Quimbanda, o termo pode aparecer associado a agrupamentos de entidades, estruturas espirituais e organizações relacionadas a determinados campos de trabalho. Entretanto, as diferentes tradições de Quimbanda não utilizam necessariamente o mesmo sistema de classificação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3. Toda Pombagira pertence a uma falange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma regra universal aplicável a todas as tradições. Algumas casas organizam suas Pombagiras por falanges, enquanto outras utilizam diferentes formas de identificação e organização espiritual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4. Uma falange é uma entidade ou um grupo de entidades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em muitas explicações religiosas, falange representa um agrupamento de entidades. Entretanto, existem interpretações que enfatizam sua dimensão organizacional ou seu papel dentro de uma estrutura espiritual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "5. Maria Padilha é uma entidade ou uma falange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende da tradição. Em determinadas casas, Maria Padilha é reconhecida como uma entidade específica. Em outras, a denominação pode identificar uma falange ou um conjunto de entidades relacionadas a esse nome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "6. Todas as entidades de uma mesma falange são iguais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Mesmo quando uma tradição reconhece uma identificação coletiva, podem existir diferenças de personalidade, manifestação, história e características entre as entidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "7. Toda falange possui uma entidade-chefe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Algumas tradições reconhecem lideranças espirituais dentro das falanges. Outras apresentam estruturas diferentes ou não utilizam uma hierarquia formal. Não existe um modelo obrigatório para todas as casas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "8. Qual é a diferença entre linha e falange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em determinadas classificações, linha representa uma estrutura mais abrangente, enquanto falange identifica um agrupamento dentro dela. Porém, essa distinção não é utilizada da mesma maneira por todas as comunidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "9. Qual é a diferença entre povo e falange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em algumas tradições, povo representa uma coletividade espiritual mais ampla, enquanto falange designa um agrupamento específico. A relação entre os dois conceitos varia conforme o sistema religioso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "10. Por que existem diferentes listas de falanges na internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque diferentes autores, casas e tradições utilizam classificações próprias. Algumas listas documentam sistemas específicos, enquanto outras misturam conceitos, interpretações pessoais e informações de diferentes origens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "11. Uma casa que não trabalha com falanges está sem organização espiritual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Uma comunidade pode possuir seus próprios fundamentos e formas de organização sem utilizar a palavra falange. A ausência de uma nomenclatura específica não significa ausência de estrutura religiosa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "12. Uma entidade pode pertencer a uma falange e ter identidade própria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, em sistemas que reconhecem simultaneamente a dimensão coletiva e a individualidade das entidades. A maneira como essa relação é compreendida depende da tradição."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "13. É possível uma mesma Pombagira ser compreendida de maneiras diferentes em diferentes casas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. As comunidades podem apresentar interpretações distintas sobre nomes, identidades, relações e classificações espirituais. É importante identificar o contexto de cada explicação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "14. Existe uma classificação definitiva de todas as falanges?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma classificação universal reconhecida por todas as tradições de Umbanda e Quimbanda. As listas precisam ser contextualizadas conforme sua origem e seus fundamentos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "15. Como saber se uma classificação de falanges é confiável?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É importante investigar sua procedência, identificar a tradição que a utiliza, verificar quem transmite o conhecimento e distinguir fundamentos comunitários de interpretações pessoais. Uma classificação não deve ser apresentada como universal sem evidências de que seja reconhecida por diferentes comunidades."
+          }
+        }
+      ]
+    }
+  ]
 }
     </script>
 

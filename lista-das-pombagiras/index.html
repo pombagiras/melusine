@@ -76,176 +76,279 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia Afro-Brasileira",
+        "Maria Padilha",
+        "Maria Mulambo",
+        "Rosa Caveira",
+        "Sete Saias",
+        "Falanges"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/lista-das-pombagiras/#webpage",
+      "url": "https://pombagiras.com/lista-das-pombagiras/",
+      "name": "Lista de Pombagiras: Nomes, Falanges, Entidades Raras e Tradições | Pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/lista-das-pombagiras/#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/lista-das-pombagiras/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": ["Alexia Rosa de Fogo", "Alexia Luz de Ferro"],
-          "url": "https://pombagiras.com/alexiamelusine/",
-          "jobTitle": ["Pesquisadora de Antropologia Afro-Brasileira", "Escritora", "Desenvolvedora Web"],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com",
-            "https://alexiamelusine.substack.com",
-            "https://github.com/pombagiras"
-          ],
-          "knowsAbout": [
-            "Pombagiras", "Umbanda", "Quimbanda", "Antropologia Afro-Brasileira",
-            "Maria Padilha", "Maria Mulambo", "Rosa Caveira", "Sete Saias", "Falanges"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": { "@id": "https://pombagiras.com/#author" },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Lista das Pombagiras",
+          "item": "https://pombagiras.com/lista-das-pombagiras/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/lista-das-pombagiras/#article",
+      "headline": "Lista de Pombagiras: Nomes, Falanges, Entidades Raras e Tradições",
+      "alternativeHeadline": "Dossiê histórico-antropológico sobre Pombagiras conhecidas, difundidas, regionais, raras e de documentação incerta",
+      "description": "Lista completa de Pombagiras: Maria Padilha, Mulambo, Quitéria, Rosa Caveira, Dama da Noite, nomes raros e de falange. O que é documentado, fundamentos e tradições afro-brasileiras por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/DONATIVOS/LISTA%20DAS%20POMBAGIRAS.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "datePublished": "2026-10-02",
+      "dateModified": "2026-11-06",
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/lista-das-pombagiras/#webpage"
+      },
+      "articleSection": "Dossiê",
+      "keywords": [
+        "Lista das Pombagiras",
+        "Maria Padilha",
+        "Maria Mulambo",
+        "Sete Saias",
+        "Pombagira Cigana",
+        "Rosa Caveira",
+        "Maria Navalha",
+        "Dama da Noite",
+        "Pombagira das Almas",
+        "Sete Encruzilhadas",
+        "Falanges",
+        "Umbanda",
+        "Quimbanda",
+        "Reginaldo Prandi",
+        "Marlyse Meyer"
+      ],
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/lista-das-pombagiras/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Existe uma lista oficial de todas as Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma lista oficial brasileira de Pombagiras. O que existe é um patrimônio religioso constituído por inúmeras entidades, falanges, nomes, títulos, territórios e formas de manifestação. Alguns nomes estão documentados há décadas em pesquisas acadêmicas, outros sobrevivem na tradição oral e outros surgem em repertórios contemporâneos cuja genealogia ainda não foi estabelecida."
+          }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": { "@id": "https://pombagiras.com/#organization" },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Quais são as Pombagiras mais documentadas historicamente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O núcleo de documentação mais forte inclui Maria Padilha, Maria Mulambo/Molambo, Sete Saias, Pombagira Cigana, das Almas, Maria Quitéria, Dama da Noite, Menina, Pombagira da Praia, Sete Encruzilhadas e Rosa Caveira. Vários já estavam registrados por Reginaldo Prandi em 1996."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/lista-das-pombagiras/#webpage",
-          "url": "https://pombagiras.com/lista-das-pombagiras/",
-          "name": "Lista de Pombagiras: Nomes, Falanges, Entidades Raras e Tradições | Pombagiras.com",
-          "isPartOf": { "@id": "https://pombagiras.com/#website" },
-          "author": { "@id": "https://pombagiras.com/#author" },
-          "breadcrumb": { "@id": "https://pombagiras.com/lista-das-pombagiras/#breadcrumb" },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "O que significa 'comprovação documental' neste dossiê?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neste dossiê, 'comprovada' significa documentalmente atestada. Quando dizemos que uma Pombagira é amplamente documentada, estamos dizendo que seu nome aparece de forma recorrente em fontes históricas, etnográficas, acadêmicas ou em literatura religiosa suficientemente antiga e independente. Isso não mede força espiritual, mas presença em registros acessíveis."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/lista-das-pombagiras/#breadcrumb",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pombagiras.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Lista das Pombagiras", "item": "https://pombagiras.com/lista-das-pombagiras/" }
-          ]
+          "@type": "Question",
+          "name": "Por que algumas Pombagiras aparecem como 'documentação insuficiente'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Isso não significa que a Pombagira 'não exista'. Significa apenas que, na pesquisa realizada até outubro de 2026, não foram encontrados materiais independentes suficientes para apresentar aquele nome como uma entidade tradicionalmente difundida no Brasil. Raridade documental não é o mesmo que raridade espiritual."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/lista-das-pombagiras/#article",
-          "headline": "Lista de Pombagiras: Nomes, Falanges, Entidades Raras e Tradições",
-          "alternativeHeadline": "Dossiê histórico-antropológico sobre Pombagiras conhecidas, difundidas, regionais, raras e de documentação incerta",
-          "description": "Lista completa de Pombagiras: Maria Padilha, Mulambo, Quitéria, Rosa Caveira, Dama da Noite, nomes raros e de falange. O que é documentado, fundamentos e tradições afro-brasileiras por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/DONATIVOS/LISTA%20DAS%20POMBAGIRAS.png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": { "@id": "https://pombagiras.com/#author" },
-          "publisher": { "@id": "https://pombagiras.com/#organization" },
-          "datePublished": "2026-10-02",
-          "dateModified": "2026-11-06",
-          "mainEntityOfPage": { "@id": "https://pombagiras.com/lista-das-pombagiras/#webpage" },
-          "articleSection": "Dossiê",
-          "keywords": ["Lista das Pombagiras", "Maria Padilha", "Maria Mulambo", "Sete Saias", "Pombagira Cigana", "Rosa Caveira", "Maria Navalha", "Dama da Noite", "Pombagira das Almas", "Sete Encruzilhadas", "Falanges", "Umbanda", "Quimbanda", "Reginaldo Prandi", "Marlyse Meyer"],
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual a importância da lista de Reginaldo Prandi de 1996?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A lista de Prandi funciona como um marco comparativo histórico fundamental. Registra como conhecidas em 1996: Pombagira Rainha, Maria Padilha, Sete Saias, Maria Molambo, da Calunga, Cigana, do Cruzeiro, Cigana dos Sete Cruzeiros, das Almas, Maria Quitéria, Dama da Noite, Menina, Mirongueira e Menina da Praia. Permite distinguir o que é anterior e o que surgiu posteriormente."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/lista-das-pombagiras/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Existe uma lista oficial de todas as Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe uma lista oficial brasileira de Pombagiras. O que existe é um patrimônio religioso constituído por inúmeras entidades, falanges, nomes, títulos, territórios e formas de manifestação. Alguns nomes estão documentados há décadas em pesquisas acadêmicas, outros sobrevivem na tradição oral e outros surgem em repertórios contemporâneos cuja genealogia ainda não foi estabelecida."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quais são as Pombagiras mais documentadas historicamente?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O núcleo de documentação mais forte inclui Maria Padilha, Maria Mulambo/Molambo, Sete Saias, Pombagira Cigana, das Almas, Maria Quitéria, Dama da Noite, Menina, Pombagira da Praia, Sete Encruzilhadas e Rosa Caveira. Vários já estavam registrados por Reginaldo Prandi em 1996."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa 'comprovação documental' neste dossiê?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Neste dossiê, 'comprovada' significa documentalmente atestada. Quando dizemos que uma Pombagira é amplamente documentada, estamos dizendo que seu nome aparece de forma recorrente em fontes históricas, etnográficas, acadêmicas ou em literatura religiosa suficientemente antiga e independente. Isso não mede força espiritual, mas presença em registros acessíveis."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que algumas Pombagiras aparecem como 'documentação insuficiente'?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Isso não significa que a Pombagira 'não exista'. Significa apenas que, na pesquisa realizada até outubro de 2026, não foram encontrados materiais independentes suficientes para apresentar aquele nome como uma entidade tradicionalmente difundida no Brasil. Raridade documental não é o mesmo que raridade espiritual."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a importância da lista de Reginaldo Prandi de 1996?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A lista de Prandi funciona como um marco comparativo histórico fundamental. Registra como conhecidas em 1996: Pombagira Rainha, Maria Padilha, Sete Saias, Maria Molambo, da Calunga, Cigana, do Cruzeiro, Cigana dos Sete Cruzeiros, das Almas, Maria Quitéria, Dama da Noite, Menina, Mirongueira e Menina da Praia. Permite distinguir o que é anterior e o que surgiu posteriormente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O nome da Pombagira é uma certidão de nascimento?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. Os nomes podem funcionar como nome ritual, nome de falange, título, território, qualidade, epíteto, símbolo ou combinação desses elementos. 'Rainha', 'Baronesa', 'Dama', 'Menina', 'Cigana', 'da Praia', 'da Calunga' muitas vezes descrevem posição, lugar ou modo de apresentação, não biografia."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como entender as Pombagiras compostas como Maria Padilha da Figueira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Muitos nomes aparecem como combinações: Maria Padilha da Figueira, Maria Mulambo da Estrada, Sete Saias da Calunga. O segundo componente pode ser um território, uma linha, uma falange, uma qualidade, um caminho, um ponto de força ou uma identidade ritual diferenciada. Somente o contexto da casa permite decidir."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Uma Pombagira rara significa que poucos médiuns a incorporam?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não há dados nacionais para afirmar isso. Rara na bibliografia significa pouco documentada em fontes acadêmicas, não significa 'pouco incorporada'. Uma Pombagira pode ser muito conhecida dentro de um terreiro e completamente ausente da literatura publicada. Tradição oral não funciona com as mesmas métricas que publicações acadêmicas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A mesma Pombagira pode se manifestar de formas diferentes?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim. A etnografia publicada em 2025 registra diferentes Pombagiras ocupando o mesmo corpo mediúnico com ritmos, gestos e composições distintas. A própria pesquisa de campo não sustenta a ideia de que cada médium tenha uma Pombagira fixa e que o nome dela seja uma identidade biográfica única."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que duas casas podem discordar sobre a mesma Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Uma casa pode dizer que Maria Padilha é chefe de falange; outra, que é entidade individual. Uma pode classificar Maria Navalha como Pombagira; outra, como Malandra. Isso não é erro — é justamente o material que o pesquisador precisa estudar. As manifestações variam entre entidades, médiuns e casas."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O nome da Pombagira é uma certidão de nascimento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Os nomes podem funcionar como nome ritual, nome de falange, título, território, qualidade, epíteto, símbolo ou combinação desses elementos. 'Rainha', 'Baronesa', 'Dama', 'Menina', 'Cigana', 'da Praia', 'da Calunga' muitas vezes descrevem posição, lugar ou modo de apresentação, não biografia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como entender as Pombagiras compostas como Maria Padilha da Figueira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muitos nomes aparecem como combinações: Maria Padilha da Figueira, Maria Mulambo da Estrada, Sete Saias da Calunga. O segundo componente pode ser um território, uma linha, uma falange, uma qualidade, um caminho, um ponto de força ou uma identidade ritual diferenciada. Somente o contexto da casa permite decidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uma Pombagira rara significa que poucos médiuns a incorporam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não há dados nacionais para afirmar isso. Rara na bibliografia significa pouco documentada em fontes acadêmicas, não significa 'pouco incorporada'. Uma Pombagira pode ser muito conhecida dentro de um terreiro e completamente ausente da literatura publicada. Tradição oral não funciona com as mesmas métricas que publicações acadêmicas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A mesma Pombagira pode se manifestar de formas diferentes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A etnografia publicada em 2025 registra diferentes Pombagiras ocupando o mesmo corpo mediúnico com ritmos, gestos e composições distintas. A própria pesquisa de campo não sustenta a ideia de que cada médium tenha uma Pombagira fixa e que o nome dela seja uma identidade biográfica única."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que duas casas podem discordar sobre a mesma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uma casa pode dizer que Maria Padilha é chefe de falange; outra, que é entidade individual. Uma pode classificar Maria Navalha como Pombagira; outra, como Malandra. Isso não é erro — é justamente o material que o pesquisador precisa estudar. As manifestações variam entre entidades, médiuns e casas."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->

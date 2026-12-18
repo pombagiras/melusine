@@ -60,203 +60,250 @@
 
     <!-- DADOS ESTRUTURADOS DE ÚLTIMA GERAÇÃO (JSON-LD - KNOWLEDGE GRAPH INTEGRADO) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com/",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/racismo-religioso#webpage",
+      "url": "https://pombagiras.com/racismo-religioso",
+      "name": "O Racismo Religioso e a Construção do Medo | Pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/racismo-religioso#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/racismo-religioso#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "url": "https://pombagiras.com/alexiamelusine/",
-          "jobTitle": [
-            "Pesquisadora de Religiões Afro-Brasileiras",
-            "Ensaísta e Curadora Digital",
-            "Desenvolvedora Web"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com",
-            "https://alexiamelusine.substack.com",
-            "https://medium.com/@alexiamelusine",
-            "https://github.com/pombagiras"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cosmovisões & Filosofia",
+          "item": "https://pombagiras.com/#cosmovisoes"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Racismo Religioso e a Construção do Medo",
+          "item": "https://pombagiras.com/racismo-religioso"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/racismo-religioso#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/racismo-religioso#webpage"
+      },
+      "headline": "O racismo religioso e a construção do medo: Como discursos racistas, coloniais e moralistas ajudaram a transformar Pombagiras em símbolos do mal",
+      "description": "Investigação histórica, antropológica e jurídica sobre como a criminalização policial, a moral patriarcal e o racismo epistêmico estigmatizaram as Pombagiras no Brasil.",
+      "image": [
+        "https://cdn.pombagiras.com/RACISMO/RACISMO%20(1).png",
+        "https://cdn.pombagiras.com/RACISMO/RACISMO%20(2).png"
+      ],
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "datePublished": "2026-09-08T00:00:00-03:00",
+      "dateModified": "2026-09-08T00:00:00-03:00",
+      "mainEntityOfPage": "https://pombagiras.com/racismo-religioso",
+      "inLanguage": "pt-BR",
+      "articleSection": "Cosmovisões e Análise Crítica",
+      "keywords": [
+        "Racismo Religioso",
+        "Pombagira",
+        "Exu",
+        "Acervo Nosso Sagrado",
+        "Intolerância Religiosa",
+        "Lei 14.532/2023",
+        "Racismo Epistêmico",
+        "Márcia Contins",
+        "Umbanda",
+        "Quimbanda",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/racismo-religioso#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Pombagira é um demônio ou representa o mal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Do ponto de vista histórico, antropológico e das tradições de terreiro, Pombagira não nasceu dentro da categoria cristã de demônio. Ela é compreendida como entidade espiritual, falange, guardiã ou força feminina ancestral. A associação ao demônio resulta de um processo colonial de tradução forçada que classificou práticas fora do cristianismo como malignas."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual é a diferença entre intolerância religiosa e racismo religioso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A intolerância religiosa costuma ser definida como discordância ou hostilidade entre crenças distintas. Já o conceito de racismo religioso, cunhado e defendido por comunidades de terreiro e pesquisadores, demonstra que a violência contra religiões de matriz africana atinge a sua herança étnico-racial, seus territórios, corpos, ancestralidade negra e suas formas de conhecimento, integrando uma estrutura histórica de subalternização."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/racismo-religioso#webpage",
-          "url": "https://pombagiras.com/racismo-religioso",
-          "name": "O Racismo Religioso e a Construção do Medo | Pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/racismo-religioso#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "O que foi o Acervo 'Nosso Sagrado' e por que ele é um marco histórico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entre 1890 e 1946, ações policiais no Rio de Janeiro confiscaram centenas de objetos sagrados de terreiros de Candomblé e Umbanda sob a acusação de curandeirismo e magia, exibindo-os pejorativamente no chamado 'Museu da Magia Negra'. Em 2023, o IPHAN reconheceu oficialmente a necessidade de reparação histórica e adotou o nome 'Acervo Nosso Sagrado', consagrando essas peças como patrimônio cultural e religioso brasileiro."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/racismo-religioso#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Cosmovisões & Filosofia",
-              "item": "https://pombagiras.com/#cosmovisoes"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Racismo Religioso e a Construção do Medo",
-              "item": "https://pombagiras.com/racismo-religioso"
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que a sexualidade e autonomia feminina da Pombagira incomodam a moral tradicional?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Historicamente, sociedades patriarcais estabeleceram códigos para policiar e controlar o corpo feminino (docilidade, submissão e recato). A Pombagira transgride frontalmente esses limites: circula pela noite, fala abertamente sobre desejo, ri, bebe, dança, confronta e reivindica soberania sobre si. Essa recusa de submissão foi estigmatizada externamente como pecado e perigo."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/racismo-religioso#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/racismo-religioso#webpage"
-          },
-          "headline": "O racismo religioso e a construção do medo: Como discursos racistas, coloniais e moralistas ajudaram a transformar Pombagiras em símbolos do mal",
-          "description": "Investigação histórica, antropológica e jurídica sobre como a criminalização policial, a moral patriarcal e o racismo epistêmico estigmatizaram as Pombagiras no Brasil.",
-          "image": [
-            "https://cdn.pombagiras.com/RACISMO/RACISMO%20(1).png",
-            "https://cdn.pombagiras.com/RACISMO/RACISMO%20(2).png"
-          ],
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "datePublished": "2026-09-08T00:00:00-03:00",
-          "dateModified": "2026-09-08T00:00:00-03:00",
-          "mainEntityOfPage": "https://pombagiras.com/racismo-religioso",
-          "inLanguage": "pt-BR",
-          "articleSection": "Cosmovisões e Análise Crítica",
-          "keywords": [
-            "Racismo Religioso",
-            "Pombagira",
-            "Exu",
-            "Acervo Nosso Sagrado",
-            "Intolerância Religiosa",
-            "Lei 14.532/2023",
-            "Racismo Epistêmico",
-            "Márcia Contins",
-            "Umbanda",
-            "Quimbanda",
-            "Alexia Melusine"
-          ]
+          "@type": "Question",
+          "name": "Qual a relação entre a demonização de Exu e o estigma contra a Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Durante os processos coloniais, a divindade iorubá Exu — associada ao movimento, comunicação e encruzilhadas — foi equivocadamente igualada ao Diabo cristão. Por pertencer a esse mesmo campo cosmológico, a Pombagira herdou essa representação demonizada, intensificada pelo preconceito contra a liberdade feminina e racializada."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/racismo-religioso#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Pombagira é um demônio ou representa o mal?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Do ponto de vista histórico, antropológico e das tradições de terreiro, Pombagira não nasceu dentro da categoria cristã de demônio. Ela é compreendida como entidade espiritual, falange, guardiã ou força feminina ancestral. A associação ao demônio resulta de um processo colonial de tradução forçada que classificou práticas fora do cristianismo como malignas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre intolerância religiosa e racismo religioso?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A intolerância religiosa costuma ser definida como discordância ou hostilidade entre crenças distintas. Já o conceito de racismo religioso, cunhado e defendido por comunidades de terreiro e pesquisadores, demonstra que a violência contra religiões de matriz africana atinge a sua herança étnico-racial, seus territórios, corpos, ancestralidade negra e suas formas de conhecimento, integrando uma estrutura histórica de subalternização."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que foi o Acervo 'Nosso Sagrado' e por que ele é um marco histórico?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Entre 1890 e 1946, ações policiais no Rio de Janeiro confiscaram centenas de objetos sagrados de terreiros de Candomblé e Umbanda sob a acusação de curandeirismo e magia, exibindo-os pejorativamente no chamado 'Museu da Magia Negra'. Em 2023, o IPHAN reconheceu oficialmente a necessidade de reparação histórica e adotou o nome 'Acervo Nosso Sagrado', consagrando essas peças como patrimônio cultural e religioso brasileiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a sexualidade e autonomia feminina da Pombagira incomodam a moral tradicional?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Historicamente, sociedades patriarcais estabeleceram códigos para policiar e controlar o corpo feminino (docilidade, submissão e recato). A Pombagira transgride frontalmente esses limites: circula pela noite, fala abertamente sobre desejo, ri, bebe, dança, confronta e reivindica soberania sobre si. Essa recusa de submissão foi estigmatizada externamente como pecado e perigo."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a relação entre a demonização de Exu e o estigma contra a Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Durante os processos coloniais, a divindade iorubá Exu — associada ao movimento, comunicação e encruzilhadas — foi equivocadamente igualada ao Diabo cristão. Por pertencer a esse mesmo campo cosmológico, a Pombagira herdou essa representação demonizada, intensificada pelo preconceito contra a liberdade feminina e racializada."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que diz a legislação brasileira atual sobre racismo religioso?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A Lei nº 14.532/2023 alterou a Lei nº 7.716/1989, tipificando expressamente o racismo religioso e equiparando a injúria racial ao crime de racismo, tornando-o imprescritível e inafiançável, prevendo punições severas para ataques, constrangimentos e violações contra comunidades tradicionais e terreiros."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que é racismo epistêmico no contexto das religiões afro-brasileiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É a desqualificação sistemática da capacidade dos povos de terreiro de produzirem conhecimento, teologia e explicações legítimas sobre sua própria fé. Opera quando forças externas retiram do praticante o direito de conceituar seus ritos, rotulando o sagrado como superstição, charlatanismo ou caso de polícia."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que esta análise afirma e o que ela não afirma sobre as tradições?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A análise afirma o direito de cada tradição ser compreendida em seus próprios termos e combate a caricaturação colonial. Ela não homogeneíza as casas nem afirma que existe uma única teologia universal para Pombagira, reconhecendo a diversidade das práticas e evitando tanto a demonização quanto a idealização simplista."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O que diz a legislação brasileira atual sobre racismo religioso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Lei nº 14.532/2023 alterou a Lei nº 7.716/1989, tipificando expressamente o racismo religioso e equiparando a injúria racial ao crime de racismo, tornando-o imprescritível e inafiançável, prevendo punições severas para ataques, constrangimentos e violações contra comunidades tradicionais e terreiros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é racismo epistêmico no contexto das religiões afro-brasileiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a desqualificação sistemática da capacidade dos povos de terreiro de produzirem conhecimento, teologia e explicações legítimas sobre sua própria fé. Opera quando forças externas retiram do praticante o direito de conceituar seus ritos, rotulando o sagrado como superstição, charlatanismo ou caso de polícia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que esta análise afirma e o que ela não afirma sobre as tradições?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A análise afirma o direito de cada tradição ser compreendida em seus próprios termos e combate a caricaturação colonial. Ela não homogeneíza as casas nem afirma que existe uma única teologia universal para Pombagira, reconhecendo a diversidade das práticas e evitando tanto a demonização quanto a idealização simplista."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- ESTILOS VISUAIS DE ALTA PRECISÃO (FIDELIDADE RIGOROSA AO DESIGN SYSTEM) -->

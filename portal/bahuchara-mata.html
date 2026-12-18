@@ -66,225 +66,269 @@
 
     <!-- Schema.org e SEO de Autoridade (Unified Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das religiões afro-brasileiras",
+        "Bahuchara Mata",
+        "Hijras",
+        "Diversidade de Gênero na Tradição Espiritual",
+        "Espiritualidade dos Limiares"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras. +200 páginas de conteúdo sagrado.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "foundingDate": "2024-01-01"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage",
+      "url": "https://pombagiras.com/portal/bahuchara-mata.html",
+      "name": "Bahuchara Mata: A Deusa que Vive Entre os Mundos | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/bahuchara-mata.html#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-subtitle"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/bahuchara-mata.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia das religiões afro-brasileiras",
-            "Bahuchara Mata",
-            "Hijras",
-            "Diversidade de Gênero na Tradição Espiritual",
-            "Espiritualidade dos Limiares"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras. +200 páginas de conteúdo sagrado.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com",
-          "foundingDate": "2024-01-01"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bahuchara Mata: A Deusa que Vive Entre os Mundos",
+          "item": "https://pombagiras.com/portal/bahuchara-mata.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/bahuchara-mata.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage"
+      },
+      "headline": "Bahuchara Mata: A Deusa que Vive Entre os Mundos",
+      "alternativeHeadline": "Uma análise teológica e filosófica sobre a deusa dos limiares que habita os espaços intermediários",
+      "description": "Um estudo teológico e filosófico sobre Bahuchara Mata, a deusa dos limiares associada aos Hijras, o medo humano do indefinido e o poder sagrado da transformação por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/Bahuchara%20Mata.png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00",
+      "articleSection": "Ensaio Teológico",
+      "keywords": [
+        "Bahuchara Mata",
+        "deusa hindu",
+        "Hijras",
+        "terceiro gênero",
+        "espiritualidade dos limiares",
+        "liminaridade",
+        "Alexia Melusine",
+        "Pombagiras.com"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/bahuchara-mata.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que acontece quando uma divindade se recusa a caber em uma categoria?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bahuchara Mata desafia as certezas mais profundas da humanidade ao viver como uma deusa dos limiares, dos espaços intermediários e das identidades que não se encaixam em categorias rígidas como homem e mulher, sagrado e profano."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage",
-          "url": "https://pombagiras.com/portal/bahuchara-mata.html",
-          "name": "Bahuchara Mata: A Deusa que Vive Entre os Mundos | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/bahuchara-mata.html#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".article-title",
-              ".article-subtitle"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Quem é a guardiã das fronteiras invisíveis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bahuchara Mata, frequentemente associada aos Hijras da Índia, governa as transformações, as passagens e tudo aquilo que desafia definições fáceis. Seu domínio espiritual começa exatamente onde as certezas terminam."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/bahuchara-mata.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Bahuchara Mata: A Deusa que Vive Entre os Mundos",
-              "item": "https://pombagiras.com/portal/bahuchara-mata.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que a sociedade tem medo do indefinido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As sociedades temem o indefinido porque ele não pode ser catalogado. Historicamente, a resposta social para quem desafia as estruturas tem sido a marginalização e a exclusão, enquanto Bahuchara Mata sagra o próprio limiar."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/bahuchara-mata.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage"
-          },
-          "headline": "Bahuchara Mata: A Deusa que Vive Entre os Mundos",
-          "alternativeHeadline": "Uma análise teológica e filosófica sobre a deusa dos limiares que habita os espaços intermediários",
-          "description": "Um estudo teológico e filosófico sobre Bahuchara Mata, a deusa dos limiares associada aos Hijras, o medo humano do indefinido e o poder sagrado da transformação por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/Bahuchara%20Mata.png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00",
-          "articleSection": "Ensaio Teológico",
-          "keywords": [
-            "Bahuchara Mata",
-            "deusa hindu",
-            "Hijras",
-            "terceiro gênero",
-            "espiritualidade dos limiares",
-            "liminaridade",
-            "Alexia Melusine",
-            "Pombagiras.com"
-          ]
+          "@type": "Question",
+          "name": "Qual a diferença entre liberdade e transformação sob a ótica de Bahuchara Mata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Liberdade é fazer o que se deseja, enquanto transformação é tornar-se algo novo. Bahuchara Mata simboliza a travessia, a metamorfose e o abandono de uma identidade antiga para que outra possa nascer."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/bahuchara-mata.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/bahuchara-mata.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que acontece quando uma divindade se recusa a caber em uma categoria?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Bahuchara Mata desafia as certezas mais profundas da humanidade ao viver como uma deusa dos limiares, dos espaços intermediários e das identidades que não se encaixam em categorias rígidas como homem e mulher, sagrado e profano."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quem é a guardiã das fronteiras invisíveis?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Bahuchara Mata, frequentemente associada aos Hijras da Índia, governa as transformações, as passagens e tudo aquilo que desafia definições fáceis. Seu domínio espiritual começa exatamente onde as certezas terminam."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a sociedade tem medo do indefinido?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As sociedades temem o indefinido porque ele não pode ser catalogado. Historicamente, a resposta social para quem desafia as estruturas tem sido a marginalização e a exclusão, enquanto Bahuchara Mata sagra o próprio limiar."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a diferença entre liberdade e transformação sob a ótica de Bahuchara Mata?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Liberdade é fazer o que se deseja, enquanto transformação é tornar-se algo novo. Bahuchara Mata simboliza a travessia, a metamorfose e o abandono de uma identidade antiga para que outra possa nascer."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que figuras como Bahuchara Mata surgem em diferentes culturas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque a complexidade da existência humana sempre superou as tentativas sociais de organizá-la. As identidades consideradas novas frequentemente são apenas identidades antigas que a sociedade está disposta a enxergar novamente."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a pergunta existencial profunda que a deusa nos faz?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ela nos confronta com uma questão universal: quem seríamos se removêssemos todos os rótulos sociais recebidos (gênero, profissão, papel familiar), apontando para o espaço entre o nome e a essência profunda."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que é a espiritualidade dos limiares?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É a espiritualidade dos caminhos inacabados e das perguntas sem resposta. Ao invés de oferecer certezas, sugere que a jornada consiste em aprender a transitar por categorias sem se tornar prisioneiro delas."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que figuras como Bahuchara Mata surgem em diferentes culturas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque a complexidade da existência humana sempre superou as tentativas sociais de organizá-la. As identidades consideradas novas frequentemente são apenas identidades antigas que a sociedade está disposta a enxergar novamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a pergunta existencial profunda que a deusa nos faz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ela nos confronta com uma questão universal: quem seríamos se removêssemos todos os rótulos sociais recebidos (gênero, profissão, papel familiar), apontando para o espaço entre o nome e a essência profunda."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é a espiritualidade dos limiares?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a espiritualidade dos caminhos inacabados e das perguntas sem resposta. Ao invés de oferecer certezas, sugere que a jornada consiste em aprender a transitar por categorias sem se tornar prisioneiro delas."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

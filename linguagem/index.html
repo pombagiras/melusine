@@ -64,234 +64,270 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das religiões afro-brasileiras",
+        "Oralidade e Tradição Oral",
+        "Metáforas e Linguagem Ritual",
+        "Linguagem Corporal na Mediunidade",
+        "Desmistificação Religiosa",
+        "Pontos Cantados e Rituais"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/linguagem#webpage",
+      "url": "https://pombagiras.com/linguagem",
+      "name": "A Linguagem das Pombagiras: Metáforas, Oralidade e Corpo | POMBAGIRAS.COM",
+      "description": "Expressões, metáforas, provérbios, linguagem corporal e a oralidade como patrimônio vivo das Pombagiras na Umbanda e Quimbanda por Alexia Melusine.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/linguagem#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-title",
+          ".speakable-description"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/linguagem#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Antropologia das religiões afro-brasileiras",
-            "Oralidade e Tradição Oral",
-            "Metáforas e Linguagem Ritual",
-            "Linguagem Corporal na Mediunidade",
-            "Desmistificação Religiosa",
-            "Pontos Cantados e Rituais"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
-        },
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Linguagem das Pombagiras",
+          "item": "https://pombagiras.com/linguagem"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/linguagem#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/linguagem#webpage"
+      },
+      "headline": "A Linguagem das Pombagiras: Expressões, Metáforas, Provérbios e a Oralidade como Patrimônio",
+      "description": "Uma análise aprofundada sobre a comunicação, as metáforas, os provérbios, o silêncio e a expressão corporal das Pombagiras por Alexia Melusine.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/RISO/LINGUAGEM%20(2).png",
+        "width": 1200,
+        "height": 630
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/linguagem#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-14T09:00:00-03:00",
+      "dateModified": "2026-09-14T09:00:00-03:00",
+      "keywords": "Pombagira, Linguagem, Oralidade, Metáforas, Provérbios, Expressão Corporal, Silêncio Ritual, Umbanda, Quimbanda, Sagrado Feminino, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/linguagem#faq",
+      "mainEntity": [
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "Question",
+          "name": "Existe um dicionário ou vocabulário universal das Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. As religiões afro-brasileiras são plurais e vivas. As expressões, pontos cantados, saudações e modos de falar variam conforme o terreiro, a tradição, a linhagem ritual e a experiência mediúnica. Reduzir a comunicação da Pombagira a um dicionário engessado empobrece a riqueza de sua tradição oral."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/linguagem#webpage",
-          "url": "https://pombagiras.com/linguagem",
-          "name": "A Linguagem das Pombagiras: Metáforas, Oralidade e Corpo | POMBAGIRAS.COM",
-          "description": "Expressões, metáforas, provérbios, linguagem corporal e a oralidade como patrimônio vivo das Pombagiras na Umbanda e Quimbanda por Alexia Melusine.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/linguagem#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".speakable-title",
-              ".speakable-description"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual é o papel da linguagem corporal e do olhar na manifestação da Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A comunicação da Pombagira não se restringe às palavras faladas: o corpo, o olhar, a pausa, o andar, a dança e os gestos participam ativamente da mensagem ritual. O olhar fixo ou o desvio consciente desestabilizam o interlocutor, funcionando como espelho e afirmação de soberania e presença."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/linguagem#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Linguagem das Pombagiras",
-              "item": "https://pombagiras.com/linguagem"
-            }
-          ]
+          "@type": "Question",
+          "name": "Por que as Pombagiras frequentemente recorrem a metáforas e enigmas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As metáforas e imagens poéticas (como a encruzilhada, a navalha, a rosa e o espelho) funcionam como uma pedagogia indireta. Em vez de entregar uma resposta pronta que aliena a responsabilidade do consulente, a Pombagira oferece uma reflexão profunda, obrigando a pessoa a se enxergar e tomar suas próprias decisões."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/linguagem#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/linguagem#webpage"
-          },
-          "headline": "A Linguagem das Pombagiras: Expressões, Metáforas, Provérbios e a Oralidade como Patrimônio",
-          "description": "Uma análise aprofundada sobre a comunicação, as metáforas, os provérbios, o silêncio e a expressão corporal das Pombagiras por Alexia Melusine.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/RISO/LINGUAGEM%20(2).png",
-            "width": 1200,
-            "height": 630
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/linguagem#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-14T09:00:00-03:00",
-          "dateModified": "2026-09-14T09:00:00-03:00",
-          "keywords": "Pombagira, Linguagem, Oralidade, Metáforas, Provérbios, Expressão Corporal, Silêncio Ritual, Umbanda, Quimbanda, Sagrado Feminino, Alexia Melusine"
+          "@type": "Question",
+          "name": "O que significa o conceito da 'navalha da palavra'?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a capacidade de uma fala precisa e desprovida de rodeios que corta fantasias, desculpas e autoengano. Uma advertência espiritual autêntica de Pombagira não visa humilhar, mas libertar o indivíduo das mentiras que conta para si mesmo, devolvendo a responsabilidade sobre suas escolhas."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/linguagem#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Existe um dicionário ou vocabulário universal das Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. As religiões afro-brasileiras são plurais e vivas. As expressões, pontos cantados, saudações e modos de falar variam conforme o terreiro, a tradição, a linhagem ritual e a experiência mediúnica. Reduzir a comunicação da Pombagira a um dicionário engessado empobrece a riqueza de sua tradição oral."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o papel da linguagem corporal e do olhar na manifestação da Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A comunicação da Pombagira não se restringe às palavras faladas: o corpo, o olhar, a pausa, o andar, a dança e os gestos participam ativamente da mensagem ritual. O olhar fixo ou o desvio consciente desestabilizam o interlocutor, funcionando como espelho e afirmação de soberania e presença."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que as Pombagiras frequentemente recorrem a metáforas e enigmas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "As metáforas e imagens poéticas (como a encruzilhada, a navalha, a rosa e o espelho) funcionam como uma pedagogia indireta. Em vez de entregar uma resposta pronta que aliena a responsabilidade do consulente, a Pombagira oferece uma reflexão profunda, obrigando a pessoa a se enxergar e tomar suas próprias decisões."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa o conceito da 'navalha da palavra'?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É a capacidade de uma fala precisa e desprovida de rodeios que corta fantasias, desculpas e autoengano. Uma advertência espiritual autêntica de Pombagira não visa humilhar, mas libertar o indivíduo das mentiras que conta para si mesmo, devolvendo a responsabilidade sobre suas escolhas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A repetição de expressões e pontos cantados é uma limitação da oralidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pelo contrário. Nas tradições orais, a repetição é uma técnica ancestral de preservação, memória e fixação de axé. É através da reiteração rítmica de pontos e saudações que ensinamentos centenários sobrevivem sem a necessidade de compêndios escritos formais."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como o silêncio atua como linguagem na presença da Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O silêncio comunica tanto quanto ou mais do que as palavras. Quando a entidade silencia após uma pergunta, ela devolve o peso da resposta para quem perguntou, cortando a terceirização de decisões e ensinando que nem todo mistério ou resposta deve ser consumido de forma imediata."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a oralidade das Pombagiras deve ser reconhecida como patrimônio vivo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque guarda a memória histórica, cultural e linguística de comunidades afro-brasileiras que resistiram a séculos de estigmatização e perseguição. Preservar as narrativas orais, cantos e expressões sem transformá-las em caricaturas da internet é um dever de respeito à diversidade e à ancestralidade."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "A repetição de expressões e pontos cantados é uma limitação da oralidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pelo contrário. Nas tradições orais, a repetição é uma técnica ancestral de preservação, memória e fixação de axé. É através da reiteração rítmica de pontos e saudações que ensinamentos centenários sobrevivem sem a necessidade de compêndios escritos formais."
+          }
         },
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/#knowledge-graph",
-          "name": "Pombagiras Knowledge Graph",
-          "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "keywords": [
-            "Pombagira",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Oralidade",
-            "Linguagem Ritual",
-            "Metáforas e Provérbios",
-            "Arquétipos Espirituais",
-            "Antropologia Afro-Brasileira"
-          ]
+          "@type": "Question",
+          "name": "Como o silêncio atua como linguagem na presença da Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O silêncio comunica tanto quanto ou mais do que as palavras. Quando a entidade silencia após uma pergunta, ela devolve o peso da resposta para quem perguntou, cortando a terceirização de decisões e ensinando que nem todo mistério ou resposta deve ser consumido de forma imediata."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que a oralidade das Pombagiras deve ser reconhecida como patrimônio vivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque guarda a memória histórica, cultural e linguística de comunidades afro-brasileiras que resistiram a séculos de estigmatização e perseguição. Preservar as narrativas orais, cantos e expressões sem transformá-las em caricaturas da internet é um dever de respeito à diversidade e à ancestralidade."
+          }
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/#knowledge-graph",
+      "name": "Pombagiras Knowledge Graph",
+      "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "keywords": [
+        "Pombagira",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Oralidade",
+        "Linguagem Ritual",
+        "Metáforas e Provérbios",
+        "Arquétipos Espirituais",
+        "Antropologia Afro-Brasileira"
+      ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS Mobile-First Padronizado -->

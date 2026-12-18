@@ -64,353 +64,401 @@
     
     <!-- Structured Data (JSON-LD) Unified Knowledge Graph -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine é pesquisadora, ensaísta, curadora cultural e fundadora do ecossistema Pombagiras.com."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "description": "Maior repositório e ecossistema digital independente dedicado à desmistificação, antropologia, liturgia e preservação cultural das Pombagiras e Exus."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pontos/#webpage",
+      "url": "https://pombagiras.com/pontos/",
+      "name": "Pontos Cantados de Pombagira | Louvações e Músicas Sagradas",
+      "description": "Ouça a coleção oficial de pontos cantados e curimbas rituais de Pombagiras e Exus no Pombagiras.com - Playlist contínua com curadoria e áudio de alta qualidade.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-11T08:00:00-03:00",
+      "dateModified": "2026-09-11T08:00:00-03:00",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pontos/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pontos/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine é pesquisadora, ensaísta, curadora cultural e fundadora do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "description": "Maior repositório e ecossistema digital independente dedicado à desmistificação, antropologia, liturgia e preservação cultural das Pombagiras e Exus."
-        },
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pontos Cantados",
+          "item": "https://pombagiras.com/pontos/"
+        }
+      ]
+    },
+    {
+      "@type": "MusicPlaylist",
+      "@id": "https://pombagiras.com/pontos/#playlist",
+      "name": "Pontos Cantados de Pombagira — Almas de Pombagira",
+      "numTracks": 15,
+      "creator": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "description": "Ouça a coleção oficial de pontos cantados e curimbas rituais de Pombagiras e Exus no Pombagiras.com - Playlist contínua com curadoria e áudio de alta qualidade.",
+      "url": "https://pombagiras.com/pontos/"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://pombagiras.com/pontos/#itemlist",
+      "name": "Catálogo de Pontos Cantados de Pombagira",
+      "numberOfItems": 15,
+      "itemListElement": [
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/pontos/#webpage",
-          "url": "https://pombagiras.com/pontos/",
-          "name": "Pontos Cantados de Pombagira | Louvações e Músicas Sagradas",
-          "description": "Ouça a coleção oficial de pontos cantados e curimbas rituais de Pombagiras e Exus no Pombagiras.com - Playlist contínua com curadoria e áudio de alta qualidade.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-11T08:00:00-03:00",
-          "dateModified": "2026-09-11T08:00:00-03:00",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/pontos/#breadcrumb"
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Louvação e Firmeza Sagrada",
+            "description": "Evocação e louvação cerimonial dedicada às falanges e rainhas das Almas. Vibração de cura, abertura e proteção espiritual.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/eDouWBmWQsw/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/eDouWBmWQsw",
+            "uploadDate": "2026-01-15T12:00:00-03:00"
           }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/pontos/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Pontos Cantados",
-              "item": "https://pombagiras.com/pontos/"
-            }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Evocação nos Caminhos da Noite",
+            "description": "Cântico sagrado para firmar a corrente dos caminhos noturnos, transmutando densidades e abrindo passagens de força.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/0Z4JR8caiSY/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/0Z4JR8caiSY",
+            "uploadDate": "2026-01-20T12:00:00-03:00"
+          }
         },
         {
-          "@type": "MusicPlaylist",
-          "@id": "https://pombagiras.com/pontos/#playlist",
-          "name": "Pontos Cantados de Pombagira — Almas de Pombagira",
-          "numTracks": 15,
-          "creator": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "description": "Ouça a coleção oficial de pontos cantados e curimbas rituais de Pombagiras e Exus no Pombagiras.com - Playlist contínua com curadoria e áudio de alta qualidade.",
-          "url": "https://pombagiras.com/pontos/"
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Ponto de Força e Proteção das Guardiãs",
+            "description": "Ponto cantado de firmeza de terreiro e sustentação áurica sob o amparo protetor das Guardiãs ancestrais.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ZVBjZtpzm7U/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/ZVBjZtpzm7U",
+            "uploadDate": "2026-01-25T12:00:00-03:00"
+          }
         },
         {
-          "@type": "ItemList",
-          "@id": "https://pombagiras.com/pontos/#itemlist",
-          "name": "Catálogo de Pontos Cantados de Pombagira",
-          "numberOfItems": 15,
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Louvação e Firmeza Sagrada",
-                "description": "Evocação e louvação cerimonial dedicada às falanges e rainhas das Almas. Vibração de cura, abertura e proteção espiritual.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/eDouWBmWQsw/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/eDouWBmWQsw",
-                "uploadDate": "2026-01-15T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Evocação nos Caminhos da Noite",
-                "description": "Cântico sagrado para firmar a corrente dos caminhos noturnos, transmutando densidades e abrindo passagens de força.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/0Z4JR8caiSY/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/0Z4JR8caiSY",
-                "uploadDate": "2026-01-20T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Ponto de Força e Proteção das Guardiãs",
-                "description": "Ponto cantado de firmeza de terreiro e sustentação áurica sob o amparo protetor das Guardiãs ancestrais.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/ZVBjZtpzm7U/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/ZVBjZtpzm7U",
-                "uploadDate": "2026-01-25T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Mistério das Encruzilhadas e Fogo",
-                "description": "Harmonia mística nos mistérios do fogo ritual e das encruzilhadas abertas, onde a justiça e a coragem se manifestam.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/MaJ6sw0JF_Q/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/MaJ6sw0JF_Q",
-                "uploadDate": "2026-02-01T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 5,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Ritual Sonoro: 40 Minutos de Pontos Cantados de Pombagira",
-                "description": "Sessão imersiva contínua de 40 minutos de curimbas e louvações sagradas para meditação, firmeza e conexão espiritual.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/MEkVcbQ3G8s/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/MEkVcbQ3G8s",
-                "uploadDate": "2026-02-05T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 6,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Cântico Ancestral e Firmeza de Lebara",
-                "description": "Louvação tradicional de reverência às Lebaras, honrando a sabedoria das mulheres que caminham nas sombras e na luz.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/VrnxN78yHAU/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/VrnxN78yHAU",
-                "uploadDate": "2026-02-10T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 7,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Saudação às Guardiãs e Rainhas da Noite",
-                "description": "Toque rítmico e reverente saudando as Rainhas da Noite, suas capas, gargalhadas e poder de ordenação cósmica.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/6Mk3h4woem4/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/6Mk3h4woem4",
-                "uploadDate": "2026-02-15T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 8,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Fogo, Rosas e Encruza",
-                "description": "Ponto entoado com o pulsar dos atabaques sobre as oferendas de rosas vermelhas e o mistério transformador do fogo sagrado.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/tI7LKxSm0Ag/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/tI7LKxSm0Ag",
-                "uploadDate": "2026-02-20T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 9,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Gira e Louvação Sagrada",
-                "description": "Cântico de gira para elevação de frequência, movimentação de energias estagnadas e ancoragem das falanges amigas.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/9C5zbr-NxpY/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/9C5zbr-NxpY",
-                "uploadDate": "2026-02-25T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 10,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Ponto de Chamada e Assentamento",
-                "description": "Ponto litúrgico de invocação de força nas tronqueiras e firmezas das senhoras guardiãs de luz e mistério.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/_QmcmgEhq7g/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/_QmcmgEhq7g",
-                "uploadDate": "2026-03-01T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 11,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Vozes da Noite e Ancestralidade",
-                "description": "A vibração melódica que resgata a memória ancestral feminina e desfaz todo o preconceito em torno das Pombagiras.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/-YzOfAuRhKM/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/-YzOfAuRhKM",
-                "uploadDate": "2026-03-05T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 12,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Quem escuta com respeito, reconhece um ponto — Almas de Pombagira",
-                "description": "Ponto reflexivo e poderoso: a diferença entre o som profano e o sagrado está no coração de quem ouve e reverencia.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/ZFtCte0AHkQ/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/ZFtCte0AHkQ",
-                "uploadDate": "2026-03-08T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 13,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Rosas queimam, corujas anunciam — Almas de Pombagira",
-                "description": "Cântico profundo das Almas: a anunciação dos mistérios noturnos, o aroma das rosas e a presença viva da guardiã.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/mXFADUxkbhU/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/mXFADUxkbhU",
-                "uploadDate": "2026-03-10T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 14,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | No cruzamento, a tempestade não é cenário é manifestação",
-                "description": "No cruzamento sagrado, relâmpagos e fogo revelam o que não permanece oculto: a tempestade como manifestação viva da força das Guardiãs.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/hZKpyN2zt5Y/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/hZKpyN2zt5Y",
-                "uploadDate": "2026-03-15T12:00:00-03:00"
-              }
-            },
-            {
-              "@type": "ListItem",
-              "position": 15,
-              "item": {
-                "@type": "VideoObject",
-                "name": "Almas de Pombagira | Música lenta, fria e profundamente melancólica",
-                "description": "Cântico denso de limiar e atmosfera noturna: a voz como presença sagrada entre chamas e caminhos ancestrais.",
-                "thumbnailUrl": "https://i.ytimg.com/vi/VMPgE82iRs0/hqdefault.jpg",
-                "embedUrl": "https://www.youtube.com/embed/VMPgE82iRs0",
-                "uploadDate": "2026-03-20T12:00:00-03:00"
-              }
-            }
-          ]
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Mistério das Encruzilhadas e Fogo",
+            "description": "Harmonia mística nos mistérios do fogo ritual e das encruzilhadas abertas, onde a justiça e a coragem se manifestam.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/MaJ6sw0JF_Q/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/MaJ6sw0JF_Q",
+            "uploadDate": "2026-02-01T12:00:00-03:00"
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/pontos/#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/pontos/#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que são os pontos cantados e qual o seu papel litúrgico?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Os pontos cantados são fórmulas verbo-sonoras sagradas nas tradições afro-brasileiras (como Umbanda e Quimbanda). Eles funcionam como mantras e chaves vibratórias que movimentam o axé, afinam a frequência do ambiente ritual e estabelecem a sintonia entre a comunidade e as falanges espirituais de Pombagiras e Exus."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que os atabaques e a curimba são fundamentais nos pontos?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O toque dos atabaques (Rum, Rumpi e Lé) e o ofício da curimba conduzem o ritmo cardíaco e vibracional da gira. Os toques como Ijexá, Barravento, Congo de Ouro e Nagô ativam campos eletromagnéticos que facilitam a incorporação mediúnica, sustentam a proteção energética e direcionam a força elemental das entidades."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a diferença entre ponto de chamada, de firmeza e de subida?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O ponto de chamada evoca a aproximação e presença da entidade no espaço sagrado. O ponto de firmeza ancora a energia de proteção, segurança e cura durante os trabalhos espirituais. Já o ponto de subida (ou despedida) desacelera suavemente a vibração, agradece os ensinamentos prestados e permite o retorno harmônico dos médiuns ao seu estado de vigília ordinário."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quem é responsável pela curadoria e execução das faixas desta playlist?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A curadoria, interpretação e registro fonográfico de todas as 15 faixas são assinados pelo projeto 'Almas de Pombagira', liderado pela pesquisadora, ensaísta e curadora cultural Alexia Melusine, assegurando autenticidade ancestral, dignidade e respeito litúrgico."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "É permitido escutar pontos cantados fora do terreiro ou em casa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim, desde que ouvidos com respeito, serenidade e intenção elevada. Os pontos cantados trazem harmonização, fortalecimento psíquico, alívio de angústias e conexão com a força feminina ancestral. Não devem ser usados para vulgarização ou em ambientes de discórdia."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como funciona o Modo de Playlist Contínua no Pombagiras.com?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ao clicar em 'Iniciar Modo Playlist Contínua', uma interface imersiva é aberta com um canvas dinâmico de partículas de brasas sagradas. O reprodutor utiliza a API oficial do YouTube para reproduzir as 15 faixas em sequência automática ininterrupta, permitindo também o avanço manual, pausa e seleção direta de qualquer ponto da fila."
-              }
-            }
-          ]
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Ritual Sonoro: 40 Minutos de Pontos Cantados de Pombagira",
+            "description": "Sessão imersiva contínua de 40 minutos de curimbas e louvações sagradas para meditação, firmeza e conexão espiritual.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/MEkVcbQ3G8s/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/MEkVcbQ3G8s",
+            "uploadDate": "2026-02-05T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Cântico Ancestral e Firmeza de Lebara",
+            "description": "Louvação tradicional de reverência às Lebaras, honrando a sabedoria das mulheres que caminham nas sombras e na luz.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/VrnxN78yHAU/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/VrnxN78yHAU",
+            "uploadDate": "2026-02-10T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Saudação às Guardiãs e Rainhas da Noite",
+            "description": "Toque rítmico e reverente saudando as Rainhas da Noite, suas capas, gargalhadas e poder de ordenação cósmica.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/6Mk3h4woem4/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/6Mk3h4woem4",
+            "uploadDate": "2026-02-15T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Fogo, Rosas e Encruza",
+            "description": "Ponto entoado com o pulsar dos atabaques sobre as oferendas de rosas vermelhas e o mistério transformador do fogo sagrado.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/tI7LKxSm0Ag/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/tI7LKxSm0Ag",
+            "uploadDate": "2026-02-20T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Gira e Louvação Sagrada",
+            "description": "Cântico de gira para elevação de frequência, movimentação de energias estagnadas e ancoragem das falanges amigas.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/9C5zbr-NxpY/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/9C5zbr-NxpY",
+            "uploadDate": "2026-02-25T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Ponto de Chamada e Assentamento",
+            "description": "Ponto litúrgico de invocação de força nas tronqueiras e firmezas das senhoras guardiãs de luz e mistério.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/_QmcmgEhq7g/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/_QmcmgEhq7g",
+            "uploadDate": "2026-03-01T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Vozes da Noite e Ancestralidade",
+            "description": "A vibração melódica que resgata a memória ancestral feminina e desfaz todo o preconceito em torno das Pombagiras.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/-YzOfAuRhKM/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/-YzOfAuRhKM",
+            "uploadDate": "2026-03-05T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Quem escuta com respeito, reconhece um ponto — Almas de Pombagira",
+            "description": "Ponto reflexivo e poderoso: a diferença entre o som profano e o sagrado está no coração de quem ouve e reverencia.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/ZFtCte0AHkQ/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/ZFtCte0AHkQ",
+            "uploadDate": "2026-03-08T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Rosas queimam, corujas anunciam — Almas de Pombagira",
+            "description": "Cântico profundo das Almas: a anunciação dos mistérios noturnos, o aroma das rosas e a presença viva da guardiã.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/mXFADUxkbhU/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/mXFADUxkbhU",
+            "uploadDate": "2026-03-10T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | No cruzamento, a tempestade não é cenário é manifestação",
+            "description": "No cruzamento sagrado, relâmpagos e fogo revelam o que não permanece oculto: a tempestade como manifestação viva da força das Guardiãs.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/hZKpyN2zt5Y/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/hZKpyN2zt5Y",
+            "uploadDate": "2026-03-15T12:00:00-03:00"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "VideoObject",
+            "name": "Almas de Pombagira | Música lenta, fria e profundamente melancólica",
+            "description": "Cântico denso de limiar e atmosfera noturna: a voz como presença sagrada entre chamas e caminhos ancestrais.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/VMPgE82iRs0/hqdefault.jpg",
+            "embedUrl": "https://www.youtube.com/embed/VMPgE82iRs0",
+            "uploadDate": "2026-03-20T12:00:00-03:00"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/pontos/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pontos/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que são os pontos cantados e qual o seu papel litúrgico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os pontos cantados são fórmulas verbo-sonoras sagradas nas tradições afro-brasileiras (como Umbanda e Quimbanda). Eles funcionam como mantras e chaves vibratórias que movimentam o axé, afinam a frequência do ambiente ritual e estabelecem a sintonia entre a comunidade e as falanges espirituais de Pombagiras e Exus."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que os atabaques e a curimba são fundamentais nos pontos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O toque dos atabaques (Rum, Rumpi e Lé) e o ofício da curimba conduzem o ritmo cardíaco e vibracional da gira. Os toques como Ijexá, Barravento, Congo de Ouro e Nagô ativam campos eletromagnéticos que facilitam a incorporação mediúnica, sustentam a proteção energética e direcionam a força elemental das entidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre ponto de chamada, de firmeza e de subida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O ponto de chamada evoca a aproximação e presença da entidade no espaço sagrado. O ponto de firmeza ancora a energia de proteção, segurança e cura durante os trabalhos espirituais. Já o ponto de subida (ou despedida) desacelera suavemente a vibração, agradece os ensinamentos prestados e permite o retorno harmônico dos médiuns ao seu estado de vigília ordinário."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quem é responsável pela curadoria e execução das faixas desta playlist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A curadoria, interpretação e registro fonográfico de todas as 15 faixas são assinados pelo projeto 'Almas de Pombagira', liderado pela pesquisadora, ensaísta e curadora cultural Alexia Melusine, assegurando autenticidade ancestral, dignidade e respeito litúrgico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É permitido escutar pontos cantados fora do terreiro ou em casa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, desde que ouvidos com respeito, serenidade e intenção elevada. Os pontos cantados trazem harmonização, fortalecimento psíquico, alívio de angústias e conexão com a força feminina ancestral. Não devem ser usados para vulgarização ou em ambientes de discórdia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o Modo de Playlist Contínua no Pombagiras.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ao clicar em 'Iniciar Modo Playlist Contínua', uma interface imersiva é aberta com um canvas dinâmico de partículas de brasas sagradas. O reprodutor utiliza a API oficial do YouTube para reproduzir as 15 faixas em sequência automática ininterrupta, permitindo também o avanço manual, pausa e seleção direta de qualquer ponto da fila."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 </head>
 <body>

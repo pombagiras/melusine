@@ -67,175 +67,219 @@
 
     <!-- Schema.org e SEO de Autoridade Avançado (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "História das Religiões Afro-Brasileiras",
+        "Antropologia do Atlântico Negro",
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Tradições Bantu",
+        "Inquisição Ibérica"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage",
+      "url": "https://pombagiras.com/portal/pombagiras-na-historia.html",
+      "name": "Onde as Pombagiras Aparecem na História? | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Engenheira de Prompt",
-            "Pesquisadora de Antropologia Afro-Brasileira"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.instagram.com/alexiamelusine/"
-          ],
-          "knowsAbout": [
-            "História das Religiões Afro-Brasileiras",
-            "Antropologia do Atlântico Negro",
-            "Pombagiras",
-            "Umbanda",
-            "Quimbanda",
-            "Tradições Bantu",
-            "Inquisição Ibérica"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Enciclopédia digital e acervo filosófico sobre as Guardiãs e Tradições Afro-Brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portal",
+          "item": "https://pombagiras.com/portal/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "email": "contato@pombagiras.com"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pombagiras na História",
+          "item": "https://pombagiras.com/portal/pombagiras-na-historia.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage"
+      },
+      "headline": "Onde as Pombagiras Aparecem na História? Uma Jornada Pelos Lugares Que os Livros Quase Nunca Mostram",
+      "description": "Uma jornada visceral e documentada pelos caminhos, rotas atlânticas e zonas boêmias que revelam o surgimento histórico das Pombagiras. Por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/fotos/pombagiras-na-historia.png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-06-03T14:00:00-03:00",
+      "dateModified": "2026-10-01T18:00:00-03:00"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Por que as Pombagiras quase não aparecem nos livros tradicionais de história?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque a historiografia hegemônica registrou majoritariamente os feitos das elites políticas, coloniais e patriarcais; as Pombagiras emergem da história oral das margens, dos portos, das periferias urbanas e da resistência das comunidades de terreiro."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage",
-          "url": "https://pombagiras.com/portal/pombagiras-na-historia.html",
-          "name": "Onde as Pombagiras Aparecem na História? | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Quais são as matrizes formadoras do arquétipo histórico das Pombagiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O entrecruzamento transatlântico das cosmologias bantu e congo-angola (Mpambu Njila), tradições de curandeiras e benzedeiras da Península Ibérica perseguidas pela Inquisição, memórias do povo cigano e o cotidiano das mulheres marginalizadas no Brasil."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Portal",
-              "item": "https://pombagiras.com/portal/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Pombagiras na História",
-              "item": "https://pombagiras.com/portal/pombagiras-na-historia.html"
-            }
-          ]
+          "@type": "Question",
+          "name": "A Pombagira surgiu imediatamente com o nascimento da Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Nas primeiras décadas da Umbanda, no início do século XX, o culto enfatizava Caboclos e Pretos-Velhos; as Pombagiras e Exus ganharam consolidação litúrgica, protagonismo e expansão ao longo do desenvolvimento do século XX."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage"
-          },
-          "headline": "Onde as Pombagiras Aparecem na História? Uma Jornada Pelos Lugares Que os Livros Quase Nunca Mostram",
-          "description": "Uma jornada visceral e documentada pelos caminhos, rotas atlânticas e zonas boêmias que revelam o surgimento histórico das Pombagiras. Por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/fotos/pombagiras-na-historia.png",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-06-03T14:00:00-03:00",
-          "dateModified": "2026-10-01T18:00:00-03:00"
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#faq",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/portal/pombagiras-na-historia.html#webpage"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Por que as Pombagiras quase não aparecem nos livros tradicionais de história?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque a historiografia hegemônica registrou majoritariamente os feitos das elites políticas, coloniais e patriarcais; as Pombagiras emergem da história oral das margens, dos portos, das periferias urbanas e da resistência das comunidades de terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quais são as matrizes formadoras do arquétipo histórico das Pombagiras?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O entrecruzamento transatlântico das cosmologias bantu e congo-angola (Mpambu Njila), tradições de curandeiras e benzedeiras da Península Ibérica perseguidas pela Inquisição, memórias do povo cigano e o cotidiano das mulheres marginalizadas no Brasil."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A Pombagira surgiu imediatamente com o nascimento da Umbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Nas primeiras décadas da Umbanda, no início do século XX, o culto enfatizava Caboclos e Pretos-Velhos; as Pombagiras e Exus ganharam consolidação litúrgica, protagonismo e expansão ao longo do desenvolvimento do século XX."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "A figura da Pombagira é uma glorificação da prostituição?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Trata-se de uma simplificação moralista; historicamente, ela acolhe e ressignifica a memória de mulheres que resistiram à exclusão e à miséria, transformando a marginalidade em soberania, proteção e dignidade espiritual."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "A figura da Pombagira é uma glorificação da prostituição?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Trata-se de uma simplificação moralista; historicamente, ela acolhe e ressignifica a memória de mulheres que resistiram à exclusão e à miséria, transformando a marginalidade em soberania, proteção e dignidade espiritual."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS (Design System Premium Glassmorphic) -->

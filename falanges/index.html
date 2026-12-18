@@ -53,163 +53,217 @@
 
     <!-- Knowledge Graph & Unified Structured Data (JSON-LD) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#alexia-melusine",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#alexia-melusine"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/falanges/#webpage",
+      "url": "https://pombagiras.com/falanges/",
+      "name": "Falanges de Pombagira: Nomes, Funções e Hierarquia na Umbanda | Pombagiras.com",
+      "description": "Descubra a complexa arquitetura espiritual das Falanges de Pombagira na Umbanda: nomes, funções, hierarquias e papéis espirituais em um guia completo por Alexia Melusine.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#alexia-melusine"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/falanges/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/falanges/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#alexia-melusine",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "jobTitle": "Escritora & Pesquisadora",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#alexia-melusine"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Falanges de Pombagira",
+          "item": "https://pombagiras.com/falanges/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/falanges/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "headline": "Falanges de Pombagira: nomes, funções, hierarquias e a complexa arquitetura espiritual da Umbanda",
+      "description": "Descubra a complexa arquitetura espiritual das Falanges de Pombagira na Umbanda: nomes, funções, hierarquias e papéis espirituais em um guia completo por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/fotos/FALANGES.png",
+      "url": "https://pombagiras.com/falanges/",
+      "author": {
+        "@id": "https://pombagiras.com/#alexia-melusine"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/falanges/#webpage"
+      },
+      "datePublished": "2026-09-04T00:00:00-03:00",
+      "dateModified": "2026-09-04T00:00:00-03:00",
+      "inLanguage": "pt-BR",
+      "articleSection": "Antropologia & Falanges Espirituais",
+      "keywords": [
+        "Falanges de Pombagira",
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Maria Padilha",
+        "Maria Mulambo",
+        "Sete Saias",
+        "Rosa Caveira",
+        "Hierarquia Espiritual",
+        "Pontos Cantados",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/falanges/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é uma falange de Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em sentido amplo, falange é uma forma de organização coletiva das entidades espirituais. Funciona como uma família ritual de espíritos que compartilham atributos, campos de atuação, símbolos, modos de manifestação ou vínculos ancestrais, não como uma equipe de indivíduos idênticos."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Toda Maria Padilha ou Maria Mulambo é a mesma entidade?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. No universo afro-brasileiro, o mesmo nome pode designar diferentes manifestações e espíritos dentro de uma estrutura espiritual maior. Duas médiuns incorporadas com Maria Padilha em terreiros distintos podem expressar histórias, comportamentos, pontos cantados e campos de atuação próprios."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/falanges/#webpage",
-          "url": "https://pombagiras.com/falanges/",
-          "name": "Falanges de Pombagira: Nomes, Funções e Hierarquia na Umbanda | Pombagiras.com",
-          "description": "Descubra a complexa arquitetura espiritual das Falanges de Pombagira na Umbanda: nomes, funções, hierarquias e papéis espirituais em um guia completo por Alexia Melusine.",
-          "inLanguage": "pt-BR",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#alexia-melusine"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/falanges/#breadcrumb"
+          "@type": "Question",
+          "name": "Existe uma lista universal ou catálogo fechado de falanges na Umbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe uma taxonomia única aceita por todas as casas. As classificações variam entre regiões, linhagens sacerdotais e terreiros específicos. As falanges são sistemas vivos que acolhem novos nomes, reorganizam hierarquias e refletem a dinamicidade histórica da fé."
           }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/falanges/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Falanges de Pombagira",
-              "item": "https://pombagiras.com/falanges/"
-            }
-          ]
+          "@type": "Question",
+          "name": "Falange, linha e legião significam a mesma coisa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. Embora usados por vezes como sinônimos na linguagem popular, 'linha' costuma designar uma grande divisão cósmica, 'falange' um agrupamento de afinidade ou especialização ritual, e 'legião' uma divisão ampla. Seu significado exato depende da teologia do terreiro consultado."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/falanges/#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "headline": "Falanges de Pombagira: nomes, funções, hierarquias e a complexa arquitetura espiritual da Umbanda",
-          "description": "Descubra a complexa arquitetura espiritual das Falanges de Pombagira na Umbanda: nomes, funções, hierarquias e papéis espirituais em um guia completo por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/fotos/FALANGES.png",
-          "url": "https://pombagiras.com/falanges/",
-          "author": {
-            "@id": "https://pombagiras.com/#alexia-melusine"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/falanges/#webpage"
-          },
-          "datePublished": "2026-09-04T00:00:00-03:00",
-          "dateModified": "2026-09-04T00:00:00-03:00",
-          "inLanguage": "pt-BR",
-          "articleSection": "Antropologia & Falanges Espirituais",
-          "keywords": [
-            "Falanges de Pombagira",
-            "Pombagiras",
-            "Umbanda",
-            "Quimbanda",
-            "Maria Padilha",
-            "Maria Mulambo",
-            "Sete Saias",
-            "Rosa Caveira",
-            "Hierarquia Espiritual",
-            "Pontos Cantados",
-            "Alexia Melusine"
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/falanges/#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que é uma falange de Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Em sentido amplo, falange é uma forma de organização coletiva das entidades espirituais. Funciona como uma família ritual de espíritos que compartilham atributos, campos de atuação, símbolos, modos de manifestação ou vínculos ancestrais, não como uma equipe de indivíduos idênticos."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Toda Maria Padilha ou Maria Mulambo é a mesma entidade?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. No universo afro-brasileiro, o mesmo nome pode designar diferentes manifestações e espíritos dentro de uma estrutura espiritual maior. Duas médiuns incorporadas com Maria Padilha em terreiros distintos podem expressar histórias, comportamentos, pontos cantados e campos de atuação próprios."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Existe uma lista universal ou catálogo fechado de falanges na Umbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não existe uma taxonomia única aceita por todas as casas. As classificações variam entre regiões, linhagens sacerdotais e terreiros específicos. As falanges são sistemas vivos que acolhem novos nomes, reorganizam hierarquias e refletem a dinamicidade histórica da fé."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Falange, linha e legião significam a mesma coisa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não necessariamente. Embora usados por vezes como sinônimos na linguagem popular, 'linha' costuma designar uma grande divisão cósmica, 'falange' um agrupamento de afinidade ou especialização ritual, e 'legião' uma divisão ampla. Seu significado exato depende da teologia do terreiro consultado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como os pontos cantados e a performance corporal registram a falange?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Os pontos cantados operam como documentos e arquivos orais vivos, preservando funções, histórias e hierarquias. O corpo do médium — pela dança, voz, riso, olhar, vestimenta e manipulação de objetos — é também um arquivo vivo que atualiza a presença e o poder arquetípico da entidade."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Como os pontos cantados e a performance corporal registram a falange?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os pontos cantados operam como documentos e arquivos orais vivos, preservando funções, histórias e hierarquias. O corpo do médium — pela dança, voz, riso, olhar, vestimenta e manipulação de objetos — é também um arquivo vivo que atualiza a presença e o poder arquetípico da entidade."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>

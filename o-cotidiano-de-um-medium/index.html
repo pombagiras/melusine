@@ -70,131 +70,174 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "O Cotidiano de um Médium",
+        "Mediunidade",
+        "Vida Cotidiana do Médium",
+        "Fé e Trabalho",
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Antropologia das Religiões Afro-Brasileiras"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#webpage",
+      "url": "https://pombagiras.com/o-cotidiano-de-um-medium/",
+      "name": "O cotidiano de um médium: entre a fé, o trabalho e a vida comum",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-03T10:00:00-03:00",
+      "dateModified": "2026-12-03T10:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://alexiamelusine.com/#person",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "O Cotidiano de um Médium",
-                "Mediunidade",
-                "Vida Cotidiana do Médium",
-                "Fé e Trabalho",
-                "Pombagiras",
-                "Umbanda",
-                "Quimbanda",
-                "Antropologia das Religiões Afro-Brasileiras"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://alexiamelusine.com/#person"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#webpage",
-            "url": "https://pombagiras.com/o-cotidiano-de-um-medium/",
-            "name": "O cotidiano de um médium: entre a fé, o trabalho e a vida comum",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-12-03T10:00:00-03:00",
-            "dateModified": "2026-12-03T10:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "O cotidiano de um médium: entre a fé, o trabalho e a vida comum",
-                    "item": "https://pombagiras.com/o-cotidiano-de-um-medium/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#webpage"
-            },
-            "headline": "O cotidiano de um médium: entre a fé, o trabalho e a vida comum",
-            "alternativeHeadline": "Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.",
-            "description": "Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.",
-            "articleSection": "Estudos, mediunidade e vida cotidiana",
-            "image": "https://pombagiras.com/o-cotidiano-de-um-medium/capa.jpg",
-            "datePublished": "2026-12-03T10:00:00-03:00",
-            "dateModified": "2026-12-03T10:00:00-03:00",
-            "author": {
-                "@id": "https://alexiamelusine.com/#person"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "o cotidiano de um médium, mediunidade, vida cotidiana do médium, fé e trabalho, Pombagiras, Umbanda, Quimbanda, limites pessoais, responsabilidade mediúnica, descanso e saúde"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "O cotidiano de um médium: entre a fé, o trabalho e a vida comum",
+          "item": "https://pombagiras.com/o-cotidiano-de-um-medium/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#webpage"
+      },
+      "headline": "O cotidiano de um médium: entre a fé, o trabalho e a vida comum",
+      "alternativeHeadline": "Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.",
+      "description": "Como é a vida cotidiana de uma pessoa médium? Uma reflexão sobre fé, mediunidade, trabalho, família, responsabilidades e limites pessoais.",
+      "articleSection": "Estudos, mediunidade e vida cotidiana",
+      "image": "https://pombagiras.com/o-cotidiano-de-um-medium/capa.jpg",
+      "datePublished": "2026-12-03T10:00:00-03:00",
+      "dateModified": "2026-12-03T10:00:00-03:00",
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/o-cotidiano-de-um-medium/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "o cotidiano de um médium, mediunidade, vida cotidiana do médium, fé e trabalho, Pombagiras, Umbanda, Quimbanda, limites pessoais, responsabilidade mediúnica, descanso e saúde"
+    }
+  ]
 }
     </script>
 

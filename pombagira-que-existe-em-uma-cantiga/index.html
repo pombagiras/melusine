@@ -70,203 +70,246 @@
     <!-- Schema.org Knowledge Graph Avançado (AEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://alexiamelusine.com/#person",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pontos Cantados de Pombagira",
+        "Memória Oral Afro-Brasileira",
+        "Patrimônio Cultural Imaterial",
+        "Cantigas Raras na Umbanda e Quimbanda",
+        "Documentação Etnográfica",
+        "Pombagiras",
+        "Antropologia Afro-Brasileira"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage",
+      "url": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/",
+      "name": "A Pombagira que existe em uma cantiga, mas não aparece em outras fontes",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Existem Pombagiras em pontos cantados que não aparecem em livros nem em páginas digitais. O valor histórico e comunitário das cantigas e da memória oral.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-15T10:00:00-03:00",
+      "dateModified": "2026-12-15T10:00:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "Person",
-            "@id": "https://alexiamelusine.com/#person",
-            "name": "Alexia Melusine",
-            "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-            "alternateName": [
-                "Alexia Rosa de Fogo",
-                "Alexia Luz de Ferro",
-                "Alexia Tsan"
-            ],
-            "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora independente, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-            "url": "https://alexiamelusine.com/",
-            "email": "contato@pombagiras.com",
-            "jobTitle": "Pesquisadora independente de antropologia afro-brasileira, desenvolvedora web, diretora de vídeo por IA e ensaísta. Curadora editorial do ecossistema Pombagiras.com.",
-            "sameAs": [
-                "https://www.wikidata.org/wiki/Q139714039",
-                "https://pombagiras.com/",
-                "https://pombagiras.com/alexiamelusine/",
-                "https://alexiamelusine.com",
-                "https://github.com/pombagiras",
-                "https://github.com/alexialuzdeferro",
-                "https://www.instagram.com/almasdepombagira/",
-                "https://www.instagram.com/alexiamelusine/",
-                "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-                "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-                "https://www.youtube.com/@almasdepombagira",
-                "https://t.me/pomba_giras",
-                "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-            ],
-            "knowsAbout": [
-                "Pontos Cantados de Pombagira",
-                "Memória Oral Afro-Brasileira",
-                "Patrimônio Cultural Imaterial",
-                "Cantigas Raras na Umbanda e Quimbanda",
-                "Documentação Etnográfica",
-                "Pombagiras",
-                "Antropologia Afro-Brasileira"
-            ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-            "@type": "Organization",
-            "@id": "https://pombagiras.com/#organization",
-            "name": "Pombagiras.com",
-            "url": "https://pombagiras.com/",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-            },
-            "founder": {
-                "@id": "https://alexiamelusine.com/#person"
-            }
-        },
-        {
-            "@type": "WebSite",
-            "@id": "https://pombagiras.com/#website",
-            "url": "https://pombagiras.com/",
-            "name": "Pombagiras.com",
-            "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            }
-        },
-        {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage",
-            "url": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/",
-            "name": "A Pombagira que existe em uma cantiga, mas não aparece em outras fontes",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/#website"
-            },
-            "description": "Existem Pombagiras em pontos cantados que não aparecem em livros nem em páginas digitais. O valor histórico e comunitário das cantigas e da memória oral.",
-            "breadcrumb": {
-                "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#breadcrumb"
-            },
-            "inLanguage": "pt-BR",
-            "datePublished": "2026-12-15T10:00:00-03:00",
-            "dateModified": "2026-12-15T10:00:00-03:00"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Início",
-                    "item": "https://pombagiras.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "A Pombagira que existe em uma cantiga, mas não aparece em outras fontes",
-                    "item": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/"
-                }
-            ]
-        },
-        {
-            "@type": "Article",
-            "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#article",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage"
-            },
-            "headline": "A Pombagira que existe em uma cantiga, mas não aparece em outras fontes",
-            "alternativeHeadline": "Existem Pombagiras em pontos cantados que não aparecem em livros nem em páginas digitais. O valor histórico e comunitário das cantigas e da memória oral.",
-            "description": "Existem Pombagiras em pontos cantados que não aparecem em livros nem em páginas digitais. O valor histórico e comunitário das cantigas e da memória oral.",
-            "articleSection": "Estudos, cantigas e memória oral",
-            "image": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/capa.jpg",
-            "datePublished": "2026-12-15T10:00:00-03:00",
-            "dateModified": "2026-12-15T10:00:00-03:00",
-            "author": {
-                "@id": "https://alexiamelusine.com/#person"
-            },
-            "publisher": {
-                "@id": "https://pombagiras.com/#organization"
-            },
-            "mainEntityOfPage": {
-                "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage"
-            },
-            "inLanguage": "pt-BR",
-            "keywords": "Pombagira que existe em uma cantiga, pontos cantados de Pombagira, memória oral na Umbanda, pontos cantados raros, patrimônio cultural imaterial, cantigas afro-brasileiras, tradição oral, Pombagiras"
-        },
-        {
-            "@type": "FAQPage",
-            "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#faq",
-            "isPartOf": {
-                "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage"
-            },
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "Uma Pombagira mencionada em apenas uma cantiga pode ser considerada uma entidade desconhecida?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "A pesquisa pode identificar uma referência pouco documentada, mas não deve concluir automaticamente que se trata de uma entidade desconhecida. É necessário investigar a procedência da cantiga, sua transmissão e o significado atribuído à personagem pela comunidade que a preserva."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Se uma Pombagira não aparece nos livros, isso significa que ela não existe?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. A ausência de uma referência em determinada bibliografia significa apenas que ela não foi localizada naquele conjunto de fontes. A documentação escrita não representa a totalidade das tradições religiosas."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Os pontos cantados podem ser considerados fontes históricas?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Sim, podem ser fontes documentais para pesquisas sobre memória, linguagem, musicalidade, práticas religiosas e identidade comunitária. Entretanto, precisam ser contextualizados e analisados criticamente, sem tratar automaticamente seu conteúdo simbólico como relato histórico literal."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Uma cantiga pode preservar o nome de uma Pombagira que deixou de ser cultuada?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "É uma possibilidade investigativa. Uma composição pode preservar referências que já não possuem a mesma circulação comunitária. Entretanto, para afirmar que determinada personagem deixou de ser cultuada, seria necessário investigar sua trajetória e procurar testemunhos ou outros registros."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Duas cantigas com nomes semelhantes representam a mesma Pombagira?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não necessariamente. A semelhança pode resultar de variação oral, aproximação linguística ou coincidência. A identificação precisa considerar a tradição, a procedência e a interpretação das comunidades envolvidas."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "É correto publicar na internet uma cantiga aprendida dentro de um terreiro?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Depende. É necessário considerar a autorização de quem detém ou compartilha o registro, os direitos envolvidos e as orientações da comunidade. Nem todo conhecimento religioso é destinado à divulgação pública."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Como preservar uma cantiga antiga quando ninguém conhece sua origem?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "É possível registrar a versão conhecida, identificar quem a transmite, documentar o contexto e informar expressamente que sua origem permanece desconhecida. A ausência de autoria identificada não elimina seu valor documental."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "O Pombagiras.com pretende criar uma lista de todas as Pombagiras existentes?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Não. A proposta é documentar referências, tradições, denominações e manifestações culturais, sem estabelecer uma relação definitiva ou universal das Pombagiras. A diversidade religiosa não deve ser reduzida a um catálogo fechado."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "A Pombagira que existe em uma cantiga, mas não aparece em outras fontes",
+          "item": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/"
         }
-    ]
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage"
+      },
+      "headline": "A Pombagira que existe em uma cantiga, mas não aparece em outras fontes",
+      "alternativeHeadline": "Existem Pombagiras em pontos cantados que não aparecem em livros nem em páginas digitais. O valor histórico e comunitário das cantigas e da memória oral.",
+      "description": "Existem Pombagiras em pontos cantados que não aparecem em livros nem em páginas digitais. O valor histórico e comunitário das cantigas e da memória oral.",
+      "articleSection": "Estudos, cantigas e memória oral",
+      "image": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/capa.jpg",
+      "datePublished": "2026-12-15T10:00:00-03:00",
+      "dateModified": "2026-12-15T10:00:00-03:00",
+      "author": {
+        "@id": "https://alexiamelusine.com/#person"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Pombagira que existe em uma cantiga, pontos cantados de Pombagira, memória oral na Umbanda, pontos cantados raros, patrimônio cultural imaterial, cantigas afro-brasileiras, tradição oral, Pombagiras"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#faq",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/pombagira-que-existe-em-uma-cantiga/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Uma Pombagira mencionada em apenas uma cantiga pode ser considerada uma entidade desconhecida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A pesquisa pode identificar uma referência pouco documentada, mas não deve concluir automaticamente que se trata de uma entidade desconhecida. É necessário investigar a procedência da cantiga, sua transmissão e o significado atribuído à personagem pela comunidade que a preserva."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Se uma Pombagira não aparece nos livros, isso significa que ela não existe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A ausência de uma referência em determinada bibliografia significa apenas que ela não foi localizada naquele conjunto de fontes. A documentação escrita não representa a totalidade das tradições religiosas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os pontos cantados podem ser considerados fontes históricas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, podem ser fontes documentais para pesquisas sobre memória, linguagem, musicalidade, práticas religiosas e identidade comunitária. Entretanto, precisam ser contextualizados e analisados criticamente, sem tratar automaticamente seu conteúdo simbólico como relato histórico literal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Uma cantiga pode preservar o nome de uma Pombagira que deixou de ser cultuada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É uma possibilidade investigativa. Uma composição pode preservar referências que já não possuem a mesma circulação comunitária. Entretanto, para afirmar que determinada personagem deixou de ser cultuada, seria necessário investigar sua trajetória e procurar testemunhos ou outros registros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Duas cantigas com nomes semelhantes representam a mesma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não necessariamente. A semelhança pode resultar de variação oral, aproximação linguística ou coincidência. A identificação precisa considerar a tradição, a procedência e a interpretação das comunidades envolvidas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É correto publicar na internet uma cantiga aprendida dentro de um terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende. É necessário considerar a autorização de quem detém ou compartilha o registro, os direitos envolvidos e as orientações da comunidade. Nem todo conhecimento religioso é destinado à divulgação pública."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como preservar uma cantiga antiga quando ninguém conhece sua origem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É possível registrar a versão conhecida, identificar quem a transmite, documentar o contexto e informar expressamente que sua origem permanece desconhecida. A ausência de autoria identificada não elimina seu valor documental."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Pombagiras.com pretende criar uma lista de todas as Pombagiras existentes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A proposta é documentar referências, tradições, denominações e manifestações culturais, sem estabelecer uma relação definitiva ou universal das Pombagiras. A diversidade religiosa não deve ser reduzida a um catálogo fechado."
+          }
+        }
+      ]
+    }
+  ]
 }
     </script>
 

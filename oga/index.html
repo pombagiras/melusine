@@ -69,221 +69,257 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Knowledge Graph Integrado) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Ogãs e Curimba Litúrgica",
+        "Pontos Cantados e Memória Musical",
+        "Oralidade e Tradição Corporal",
+        "Epistemologia de Terreiro",
+        "Arquitetura de Conhecimento Ancestral"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia das religiões afro-brasileiras e ensaísta."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com/",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/oga#webpage",
+      "url": "https://pombagiras.com/oga",
+      "name": "Os Ogãs, Curimbeiros e a Memória Musical das Pombagiras | POMBAGIRAS.COM",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/oga#breadcrumb"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/oga#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora independente de antropologia das religiões afro-brasileiras e ensaísta.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Ogãs e Curimba Litúrgica",
-            "Pontos Cantados e Memória Musical",
-            "Oralidade e Tradição Corporal",
-            "Epistemologia de Terreiro",
-            "Arquitetura de Conhecimento Ancestral"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ogã",
+          "item": "https://pombagiras.com/oga"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/oga#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/oga#webpage"
+      },
+      "headline": "Os Ogãs, Curimbeiros e a Memória Musical das Pombagiras",
+      "description": "Quando a música não está escrita, mas guardada no corpo. Uma investigação profunda sobre a tradição oral dos toques, o silêncio, a transmissão comunitária e os pontos de Pombagira.",
+      "image": [
+        "https://cdn.pombagiras.com/RACISMO/Og%C3%A3%20(1).png",
+        "https://cdn.pombagiras.com/RACISMO/Og%C3%A3%20(2).png"
+      ],
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "datePublished": "2026-09-18T00:00:00-03:00",
+      "dateModified": "2026-09-18T00:00:00-03:00",
+      "mainEntityOfPage": "https://pombagiras.com/oga",
+      "inLanguage": "pt-BR",
+      "articleSection": "Cosmovisões e Memória Musical",
+      "keywords": [
+        "Ogã",
+        "Curimbeiro",
+        "Pontos Cantados",
+        "Atabaque",
+        "Pombagira",
+        "Memória Musical",
+        "Tradição Oral",
+        "Umbanda",
+        "Candomblé",
+        "Quimbanda",
+        "Alexia Melusine"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/oga#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O termo Ogã tem o mesmo significado na Umbanda, Candomblé e Quimbanda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Embora seja utilizado em diversas tradições de matriz africana, 'ogã' não significa exatamente a mesma coisa em todas elas. Na Umbanda, costuma designar quem é responsável pela sustentação musical e rítmica da gira (atabaques, pontos e condução dos cantos). No Candomblé, é uma categoria sacerdotal muito mais ampla e tradicionalmente estruturada, com graus iniciáticos e funções comunitárias que ultrapassam em muito a função musical. Na Quimbanda, existe grande diversidade histórica e regional: algumas casas adotam o termo para funções musicais ou de sustentação, enquanto outras empregam nomenclaturas e estruturas organizacionais próprias."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Qual é a diferença entre Ogã e Curimbeiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Na Umbanda, 'curimbeiro' (ou tocador de curimba) refere-se especificamente à pessoa consagrada para a execução dos atabaques e a entoação dos pontos cantados durante o ritual. Já 'ogã' pode ser empregado ora como sinônimo popular de curimbeiro na Umbanda, ora como cargo sacerdotal formal de proteção e autoridade em nações de Candomblé, onde muitos ogãs exercem funções cívicas, financeiras ou litúrgicas sem necessariamente tocarem atabaques."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/oga#webpage",
-          "url": "https://pombagiras.com/oga",
-          "name": "Os Ogãs, Curimbeiros e a Memória Musical das Pombagiras | POMBAGIRAS.COM",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/oga#breadcrumb"
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "O que é o Ogã e qual a sua verdadeira função no terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reduzir o ogã a 'tocador de atabaque' é uma simplificação funcional excessiva. Em muitas comunidades de terreiro, quem toca participa de uma sofisticada tecnologia de memória. O ogã precisa reconhecer ritmos, chamadas, respostas, modulações de andamento, sinais de transe e dinâmicas sutis da cerimônia. Mais do que emitir som, ele sustenta o campo vibratório e atua como articulador da relação viva entre instrumento, canto, corpo, comunidade e as entidades."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/oga#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Ogã",
-              "item": "https://pombagiras.com/oga"
-            }
-          ]
+          "@type": "Question",
+          "name": "O que significa 'saber' um ponto cantado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saber um ponto vai muito além de decorar uma letra. Envolve pelo menos cinco níveis de conhecimento: memória textual (saber as palavras), memória melódica (saber como cantar e modular a voz), memória rítmica (saber acompanhar no couro), memória ritual (saber a circunstância e o momento exato em que deve ser entoado) e memória contextual (saber de onde aquela cantiga veio dentro da história daquela comunidade)."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/oga#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/oga#webpage"
-          },
-          "headline": "Os Ogãs, Curimbeiros e a Memória Musical das Pombagiras",
-          "description": "Quando a música não está escrita, mas guardada no corpo. Uma investigação profunda sobre a tradição oral dos toques, o silêncio, a transmissão comunitária e os pontos de Pombagira.",
-          "image": [
-            "https://cdn.pombagiras.com/RACISMO/Og%C3%A3%20(1).png",
-            "https://cdn.pombagiras.com/RACISMO/Og%C3%A3%20(2).png"
-          ],
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "datePublished": "2026-09-18T00:00:00-03:00",
-          "dateModified": "2026-09-18T00:00:00-03:00",
-          "mainEntityOfPage": "https://pombagiras.com/oga",
-          "inLanguage": "pt-BR",
-          "articleSection": "Cosmovisões e Memória Musical",
-          "keywords": [
-            "Ogã",
-            "Curimbeiro",
-            "Pontos Cantados",
-            "Atabaque",
-            "Pombagira",
-            "Memória Musical",
-            "Tradição Oral",
-            "Umbanda",
-            "Candomblé",
-            "Quimbanda",
-            "Alexia Melusine"
-          ]
+          "@type": "Question",
+          "name": "Por que o silêncio também faz parte da música ritual de terreiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A competência ritual não se resume a produzir som contínuo. O músico experiente reconhece a densidade das pausas e sabe quando sustentar, quando diminuir o volume e quando parar. Há momentos em que continuar tocando interrompe o diálogo da entidade, desrespeita uma transição ou perturba uma concentração ritual. O silêncio é parte viva da estrutura litúrgica."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/oga#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O termo Ogã tem o mesmo significado na Umbanda, Candomblé e Quimbanda?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Embora seja utilizado em diversas tradições de matriz africana, 'ogã' não significa exatamente a mesma coisa em todas elas. Na Umbanda, costuma designar quem é responsável pela sustentação musical e rítmica da gira (atabaques, pontos e condução dos cantos). No Candomblé, é uma categoria sacerdotal muito mais ampla e tradicionalmente estruturada, com graus iniciáticos e funções comunitárias que ultrapassam em muito a função musical. Na Quimbanda, existe grande diversidade histórica e regional: algumas casas adotam o termo para funções musicais ou de sustentação, enquanto outras empregam nomenclaturas e estruturas organizacionais próprias."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre Ogã e Curimbeiro?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Na Umbanda, 'curimbeiro' (ou tocador de curimba) refere-se especificamente à pessoa consagrada para a execução dos atabaques e a entoação dos pontos cantados durante o ritual. Já 'ogã' pode ser empregado ora como sinônimo popular de curimbeiro na Umbanda, ora como cargo sacerdotal formal de proteção e autoridade em nações de Candomblé, onde muitos ogãs exercem funções cívicas, financeiras ou litúrgicas sem necessariamente tocarem atabaques."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que é o Ogã e qual a sua verdadeira função no terreiro?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Reduzir o ogã a 'tocador de atabaque' é uma simplificação funcional excessiva. Em muitas comunidades de terreiro, quem toca participa de uma sofisticada tecnologia de memória. O ogã precisa reconhecer ritmos, chamadas, respostas, modulações de andamento, sinais de transe e dinâmicas sutis da cerimônia. Mais do que emitir som, ele sustenta o campo vibratório e atua como articulador da relação viva entre instrumento, canto, corpo, comunidade e as entidades."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa 'saber' um ponto cantado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Saber um ponto vai muito além de decorar uma letra. Envolve pelo menos cinco níveis de conhecimento: memória textual (saber as palavras), memória melódica (saber como cantar e modular a voz), memória rítmica (saber acompanhar no couro), memória ritual (saber a circunstância e o momento exato em que deve ser entoado) e memória contextual (saber de onde aquela cantiga veio dentro da história daquela comunidade)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o silêncio também faz parte da música ritual de terreiro?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A competência ritual não se resume a produzir som contínuo. O músico experiente reconhece a densidade das pausas e sabe quando sustentar, quando diminuir o volume e quando parar. Há momentos em que continuar tocando interrompe o diálogo da entidade, desrespeita uma transição ou perturba uma concentração ritual. O silêncio é parte viva da estrutura litúrgica."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como os pontos de Pombagira sobrevivem sem partituras ou registros escritos?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sobrevivem por meio de memória procedural e aprendizagem corporal. O aprendiz passa longos períodos ouvindo, observando, repetindo e sendo corrigido. Com o tempo, a resposta deixa de ser uma decisão intelectual e torna-se competência incorporada nas mãos, nos braços, na audição e na respiração, transmitida coletivamente de geração em geração."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é o perigo da internet na divulgação dos pontos de Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A internet gera o paradoxo de aumentar o acesso enquanto diminui o contexto. Um ponto cantado pode viralizar em redes sociais sem que ninguém saiba de qual comunidade surgiu, quem o compôs ou ensinou, se era um ponto antigo ou recente, ou em qual momento da cerimônia era permitido entoá-lo, transformando memória sagrada em mero consumo descartável desprovido de raiz."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que acontece quando a cadeia de transmissão de um ogã é interrompida?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O esquecimento quase nunca acontece de forma dramática, mas em etapas sutis: primeiro esquece-se quem ensinou, depois perde-se uma palavra, simplifica-se a melodia e, finalmente, com a partida do último detentor daquele toque, a cantiga desaparece em silêncio. Por isso, preservar não é congelar em museu, mas registrar as linhagens de transmissão e o contexto comunitário onde a música tem sentido."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Como os pontos de Pombagira sobrevivem sem partituras ou registros escritos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sobrevivem por meio de memória procedural e aprendizagem corporal. O aprendiz passa longos períodos ouvindo, observando, repetindo e sendo corrigido. Com o tempo, a resposta deixa de ser uma decisão intelectual e torna-se competência incorporada nas mãos, nos braços, na audição e na respiração, transmitida coletivamente de geração em geração."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o perigo da internet na divulgação dos pontos de Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A internet gera o paradoxo de aumentar o acesso enquanto diminui o contexto. Um ponto cantado pode viralizar em redes sociais sem que ninguém saiba de qual comunidade surgiu, quem o compôs ou ensinou, se era um ponto antigo ou recente, ou em qual momento da cerimônia era permitido entoá-lo, transformando memória sagrada em mero consumo descartável desprovido de raiz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que acontece quando a cadeia de transmissão de um ogã é interrompida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O esquecimento quase nunca acontece de forma dramática, mas em etapas sutis: primeiro esquece-se quem ensinou, depois perde-se uma palavra, simplifica-se a melodia e, finalmente, com a partida do último detentor daquele toque, a cantiga desaparece em silêncio. Por isso, preservar não é congelar em museu, mas registrar as linhagens de transmissão e o contexto comunitário onde a música tem sentido."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- ESTILOS VISUAIS DE ALTA PRECISÃO (FIDELIDADE RIGOROSA AO DESIGN SYSTEM) -->

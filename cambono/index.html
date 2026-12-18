@@ -68,235 +68,271 @@
 
     <!-- Schema.org e SEO de Autoridade / AI GEO (Unified Knowledge Graph) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Cambonagem e Mediação Ritual",
+        "Oralidade e Memória Ancestral",
+        "Epistemologia de Terreiro",
+        "Desmistificação Religiosa",
+        "Arquitetura de Conhecimento Ancestral"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/cambono#webpage",
+      "url": "https://pombagiras.com/cambono",
+      "name": "O Aprendizado dos Cambonos: O Conhecimento Invisível do Terreiro | POMBAGIRAS.COM",
+      "description": "O que o cambono sabe que não está nos livros? Um estudo antropológico e espiritual sobre a cambonagem na Umbanda, Quimbanda e Candomblé, a escuta, a ética do serviço e o convívio com as Pombagiras por Alexia Melusine.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/cambono#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-title",
+          ".speakable-description"
+        ]
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/cambono#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Melusine",
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — pesquisadora e ensaísta afro-brasileira.",
-          "url": "https://alexiamelusine.com/",
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://alexiamelusine.com/pride/",
-            "https://alexiamelusine.com/oficial/",
-            "https://alexiamelusine.com/card/",
-            "https://alexiamelusine.com/limbosonoro/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://x.com/PambuNjila"
-          ],
-          "jobTitle": [
-            "Desenvolvedora Web",
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Diretora de Vídeo IA",
-            "Autora"
-          ],
-          "knowsAbout": [
-            "Pombagiras",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Cambonagem e Mediação Ritual",
-            "Oralidade e Memória Ancestral",
-            "Epistemologia de Terreiro",
-            "Desmistificação Religiosa",
-            "Arquitetura de Conhecimento Ancestral"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "inLanguage": "pt-BR"
-        },
+          "@type": "ListItem",
+          "position": 2,
+          "name": "O Aprendizado dos Cambonos",
+          "item": "https://pombagiras.com/cambono"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/cambono#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/cambono#webpage"
+      },
+      "headline": "O Aprendizado dos Cambonos: O Conhecimento que Quase Nunca Aparece",
+      "description": "Uma análise etnográfica e teológica profunda sobre o trabalho dos cambonos na Umbanda, Quimbanda e Candomblé: o aprendizado silencioso, a pedagogia da repetição, a ética da discrição e o convívio íntimo com as manifestações de Pombagiras.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/RISO/Cambono.png",
+        "width": 1200,
+        "height": 675
+      },
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/cambono#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-17T12:00:00-03:00",
+      "dateModified": "2026-09-17T12:00:00-03:00",
+      "keywords": "Cambono, Cambonagem, Umbanda, Quimbanda, Candomblé, Pombagira, Tradição Oral, Pedagogia Ritual, Ética de Terreiro, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/cambono#faq",
+      "mainEntity": [
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "Question",
+          "name": "O cambono existe na Umbanda, Quimbanda e Candomblé?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O termo e a função específica de cambono são estruturais e amplamente consagrados na Umbanda e na Quimbanda, onde atuam como mediadores diretos, auxiliares rituais, guardiões da segurança e intérpretes das entidades incorporadas. No Candomblé tradicional, embora a palavra 'cambono' possa ser ouvida em algumas casas por influência regional ou sincretismo, as funções de auxílio às divindades e condução ritual recaem sobre postos e sacerdócios sem transe próprios (cargos de ogãs e equedes/ekedis), guardando lógicas iniciáticas distintas, mas com idêntico zelo e responsabilidade pelo sagrado."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/cambono#webpage",
-          "url": "https://pombagiras.com/cambono",
-          "name": "O Aprendizado dos Cambonos: O Conhecimento Invisível do Terreiro | POMBAGIRAS.COM",
-          "description": "O que o cambono sabe que não está nos livros? Um estudo antropológico e espiritual sobre a cambonagem na Umbanda, Quimbanda e Candomblé, a escuta, a ética do serviço e o convívio com as Pombagiras por Alexia Melusine.",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/cambono#breadcrumb"
-          },
-          "speakable": {
-            "@type": "SpeakableSpecification",
-            "cssSelector": [
-              ".speakable-title",
-              ".speakable-description"
-            ]
-          },
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "O que precisa para virar cambono?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para se tornar cambono não basta disposição física: é indispensável preparo ético, espiritual e ritual outorgado pela liderança do terreiro (babalorixá, ialorixá ou sacerdote dirigente). O processo exige tempo de frequência e observação na assistência, disciplina, respeito à hierarquia da casa, juramento tácito de sigilo sobre as confidências dos consulentes, preceitos com banhos de firmeza e, fundamentalmente, a capacidade de aprender pelo silêncio, pela humildade e pela escuta atenta no desenrolar da gira."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/cambono#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "O Aprendizado dos Cambonos",
-              "item": "https://pombagiras.com/cambono"
-            }
-          ]
+          "@type": "Question",
+          "name": "Quem pode ser cambono?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em tese, qualquer filho ou filha de fé comprometido com a corrente e devidamente autorizado pelos dirigentes espirituais pode cambonar. Há médiuns que exercem a cambonagem como etapa preparatória fundamental para o desenvolvimento da incorporação, médiuns cuja mediunidade é de sustentação, intuição ou transporte (não de transe com atendimento), e membros experientes da casa designados pela confiança e destreza litúrgica que acumularam ao longo dos anos."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/cambono#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/cambono#webpage"
-          },
-          "headline": "O Aprendizado dos Cambonos: O Conhecimento que Quase Nunca Aparece",
-          "description": "Uma análise etnográfica e teológica profunda sobre o trabalho dos cambonos na Umbanda, Quimbanda e Candomblé: o aprendizado silencioso, a pedagogia da repetição, a ética da discrição e o convívio íntimo com as manifestações de Pombagiras.",
-          "image": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/RISO/Cambono.png",
-            "width": 1200,
-            "height": 675
-          },
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@type": "WebPage",
-            "@id": "https://pombagiras.com/cambono#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-17T12:00:00-03:00",
-          "dateModified": "2026-09-17T12:00:00-03:00",
-          "keywords": "Cambono, Cambonagem, Umbanda, Quimbanda, Candomblé, Pombagira, Tradição Oral, Pedagogia Ritual, Ética de Terreiro, Alexia Melusine"
+          "@type": "Question",
+          "name": "Qual é a verdadeira função do cambono além de simplesmente auxiliar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O cambono não é um mero ajudante operacional. Ele atua como ponte e mediador entre o mundo espiritual e o material: traduz mensagens das entidades para o consulente, garante a segurança física do médium, zela pela privacidade das orientações espirituais, antecipa necessidades rituais pelo reconhecimento de gestos e ritmos, e funciona como uma testemunha participante da transmissão da tradição oral."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/cambono#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O cambono existe na Umbanda, Quimbanda e Candomblé?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O termo e a função específica de cambono são estruturais e amplamente consagrados na Umbanda e na Quimbanda, onde atuam como mediadores diretos, auxiliares rituais, guardiões da segurança e intérpretes das entidades incorporadas. No Candomblé tradicional, embora a palavra 'cambono' possa ser ouvida em algumas casas por influência regional ou sincretismo, as funções de auxílio às divindades e condução ritual recaem sobre postos e sacerdócios sem transe próprios (cargos de ogãs e equedes/ekedis), guardando lógicas iniciáticas distintas, mas com idêntico zelo e responsabilidade pelo sagrado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que precisa para virar cambono?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Para se tornar cambono não basta disposição física: é indispensável preparo ético, espiritual e ritual outorgado pela liderança do terreiro (babalorixá, ialorixá ou sacerdote dirigente). O processo exige tempo de frequência e observação na assistência, disciplina, respeito à hierarquia da casa, juramento tácito de sigilo sobre as confidências dos consulentes, preceitos com banhos de firmeza e, fundamentalmente, a capacidade de aprender pelo silêncio, pela humildade e pela escuta atenta no desenrolar da gira."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quem pode ser cambono?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Em tese, qualquer filho ou filha de fé comprometido com a corrente e devidamente autorizado pelos dirigentes espirituais pode cambonar. Há médiuns que exercem a cambonagem como etapa preparatória fundamental para o desenvolvimento da incorporação, médiuns cuja mediunidade é de sustentação, intuição ou transporte (não de transe com atendimento), e membros experientes da casa designados pela confiança e destreza litúrgica que acumularam ao longo dos anos."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a verdadeira função do cambono além de simplesmente auxiliar?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O cambono não é um mero ajudante operacional. Ele atua como ponte e mediador entre o mundo espiritual e o material: traduz mensagens das entidades para o consulente, garante a segurança física do médium, zela pela privacidade das orientações espirituais, antecipa necessidades rituais pelo reconhecimento de gestos e ritmos, e funciona como uma testemunha participante da transmissão da tradição oral."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que o cambono aprende ao trabalhar ao lado de uma Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ao acompanhar uma Pombagira em situação real de atendimento, o cambono aprende a enxergar a entidade além dos estereótipos populares: compreende sua pedagogia de desestabilização de ilusões, a maneira como ela confronta o autoengano, a distinção entre capricho e necessidade real do consulente, os momentos de silêncio e o respeito rigoroso aos fundamentos práticos daquela casa religiosa."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o sigilo e a discrição são fundamentais na cambonagem?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque o cambono presencia momentos de extrema fragilidade, dor e confissão íntima durante as consultas. Ter acesso a essas histórias exige uma ética irrepreensível: ter acesso à informação jamais confere o direito de divulgá-la. O silêncio do cambono protege a dignidade dos consulentes e preserva a seriedade do terreiro."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como a cambonagem atua como arquivo vivo da tradição oral?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Como a tradição de terreiro se transmite predominantemente pelo convívio e pela prática, o cambono experiente acumula em sua memória corporal e narrativa informações que não existem em livros: sequências de pontos, modos de agir de entidades antigas, transformações de fundamentos ao longo das décadas e os saberes de sacerdotes que já faleceram, tornando-se uma memória viva insubstituível."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O que o cambono aprende ao trabalhar ao lado de uma Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ao acompanhar uma Pombagira em situação real de atendimento, o cambono aprende a enxergar a entidade além dos estereótipos populares: compreende sua pedagogia de desestabilização de ilusões, a maneira como ela confronta o autoengano, a distinção entre capricho e necessidade real do consulente, os momentos de silêncio e o respeito rigoroso aos fundamentos práticos daquela casa religiosa."
+          }
         },
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/#knowledge-graph",
-          "name": "Pombagiras Knowledge Graph",
-          "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
-          "about": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "keywords": [
-            "Pombagira",
-            "Exu",
-            "Umbanda",
-            "Quimbanda",
-            "Candomblé",
-            "Cambono",
-            "Cambonagem",
-            "Oralidade",
-            "Arquétipos Espirituais",
-            "Antropologia Afro-Brasileira"
-          ]
+          "@type": "Question",
+          "name": "Por que o sigilo e a discrição são fundamentais na cambonagem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque o cambono presencia momentos de extrema fragilidade, dor e confissão íntima durante as consultas. Ter acesso a essas histórias exige uma ética irrepreensível: ter acesso à informação jamais confere o direito de divulgá-la. O silêncio do cambono protege a dignidade dos consulentes e preserva a seriedade do terreiro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a cambonagem atua como arquivo vivo da tradição oral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Como a tradição de terreiro se transmite predominantemente pelo convívio e pela prática, o cambono experiente acumula em sua memória corporal e narrativa informações que não existem em livros: sequências de pontos, modos de agir de entidades antigas, transformações de fundamentos ao longo das décadas e os saberes de sacerdotes que já faleceram, tornando-se uma memória viva insubstituível."
+          }
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/#knowledge-graph",
+      "name": "Pombagiras Knowledge Graph",
+      "description": "Base estruturada de entidades, arquétipos e narrativas sobre Pombagiras e Exus na tradição afro-brasileira.",
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "keywords": [
+        "Pombagira",
+        "Exu",
+        "Umbanda",
+        "Quimbanda",
+        "Candomblé",
+        "Cambono",
+        "Cambonagem",
+        "Oralidade",
+        "Arquétipos Espirituais",
+        "Antropologia Afro-Brasileira"
+      ]
     }
+  ]
+}
     </script>
 
     <!-- Critical CSS Personalizado & Mobile-First Fiel ao Sistema Pombagiras -->

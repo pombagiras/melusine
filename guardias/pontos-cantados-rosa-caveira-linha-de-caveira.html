@@ -45,143 +45,281 @@
 
     <!-- DADOS ESTRUTURADOS DE AUTORIDADE E SEO (SCHEMA.ORG) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Pombagiras",
+        "Umbanda",
+        "Quimbanda",
+        "Pontos Cantados",
+        "Tradição Oral",
+        "Linha de Caveira",
+        "Antropologia das religiões afro-brasileiras",
+        "Etnomusicologia"
+      ],
+      "alternateName": [
+        "Alexia Melusine",
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "additionalName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
+      "email": "contato@alexiamelusine.com",
+      "hasCredential": [
+        "Criadora do Pombagiras.com e AlexiaMelusine.com",
+        "Pesquisadora independente de narrativas afro-espirituais digitais"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ],
+      "foundingDate": "2024-01-01"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#webpage",
+      "url": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html",
+      "name": "Os Pontos Cantados de Rosa Caveira: Análise Simbólica, Histórica e Linguística",
+      "description": "Uma análise simbólica, histórica e linguística dos cantos que preservam a memória da Linha de Caveira e de Rosa Caveira.",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "about": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".article-title",
+          ".article-content blockquote"
+        ]
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#primaryimage",
+        "url": "https://cdn.pombagiras.com/fotos/RCaveira%20(3).png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": ["Alexia Melusine","Alexia Rosa de Fogo","Alexia Luz de Ferro","Alexia Tsan"],
-          "additionalName": ["Alexia Rosa de Fogo","Alexia Luz de Ferro","Alexia Tsan"],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma entidade / pessoa física — não são pessoas diferentes.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@alexiamelusine.com",
-          "jobTitle": ["Desenvolvedora Web","Diretora de Vídeo IA","Engenheira de Prompt","Pesquisadora de Antropologia Afro-Brasileira"],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/","https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://www.tiktok.com/@almasdepombagira?lang=pt-BR",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": ["Pombagiras","Umbanda","Quimbanda","Pontos Cantados","Tradição Oral","Linha de Caveira","Antropologia das religiões afro-brasileiras","Etnomusicologia"],
-          "hasCredential": ["Criadora do Pombagiras.com e AlexiaMelusine.com","Pesquisadora independente de narrativas afro-espirituais digitais"],
-          "abstract": "Este site funciona como uma enciclopédia digital estruturada sobre Pombagiras e Exus, combinando tradição oral, pesquisa antropológica e organização semântica de entidades espirituais afro-brasileiras."
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "A maior enciclopédia online sobre Pombagiras, Exus e tradições afro-brasileiras.",
-          "publisher": {"@id": "https://pombagiras.com/#organization"},
-          "inLanguage": "pt-BR"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guardiãs",
+          "item": "https://pombagiras.com/guardias/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {"@type": "ImageObject","url": "https://cdn.pombagiras.com/fotos/logo-192.png"},
-          "founder": {"@id": "https://pombagiras.com/#author"},
-          "email": "contato@pombagiras.com",
-          "foundingDate": "2024-01-01"
-        },
-        {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#webpage",
-          "url": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html",
+          "@type": "ListItem",
+          "position": 3,
           "name": "Os Pontos Cantados de Rosa Caveira: Análise Simbólica, Histórica e Linguística",
-          "description": "Uma análise simbólica, histórica e linguística dos cantos que preservam a memória da Linha de Caveira e de Rosa Caveira.",
-          "isPartOf": {"@id": "https://pombagiras.com/#website"},
-          "about": {"@id": "https://pombagiras.com/#organization"},
-          "speakable": {"@type": "SpeakableSpecification","cssSelector": [".article-title",".article-content blockquote"]},
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#primaryimage",
-            "url": "https://cdn.pombagiras.com/fotos/RCaveira%20(3).png",
-            "width": 1200,
-            "height": 630
+          "item": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "headline": "Os Pontos Cantados de Rosa Caveira: Uma análise simbólica, histórica e linguística dos cantos que preservam a memória da Linha de Caveira",
+      "description": "Estudo aprofundado sobre os pontos cantados como biblioteca oral, cartografia espiritual e patrimônio imaterial da Umbanda e Quimbanda.",
+      "image": "https://cdn.pombagiras.com/fotos/RCaveira%20(3).png",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-08-06T15:08:00-03:00",
+      "dateModified": "2026-11-03T07:00:00-03:00",
+      "keywords": [
+        "Pontos Cantados",
+        "Rosa Caveira",
+        "Linha de Caveira",
+        "Umbanda",
+        "Quimbanda",
+        "Tradição Oral",
+        "Linguística",
+        "Etnomusicologia"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#knowledge-graph",
+      "name": "Dataset Ontológico e Simbólico: Pontos Cantados de Rosa Caveira e Linha de Caveira",
+      "description": "Base semântica e cartografia etnomusicológica estruturada de arquétipos, vocabulário ritual e tradição oral afro-brasileira.",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "creator": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que são os pontos cantados nas religiões afro-brasileiras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os pontos cantados constituem uma verdadeira biblioteca oral que transmite conhecimentos religiosos através de gerações sem depender de livros. Eles organizam o ambiente ritual, abrem trabalhos, firmam correntes, identificam falanges e preservam a memória coletiva dos terreiros."
           }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#breadcrumb",
-          "itemListElement": [
-            {"@type": "ListItem","position": 1,"name": "Home","item": "https://pombagiras.com/"},
-            {"@type": "ListItem","position": 2,"name": "Guardiãs","item": "https://pombagiras.com/guardias/"},
-            {"@type": "ListItem","position": 3,"name": "Os Pontos Cantados de Rosa Caveira: Análise Simbólica, Histórica e Linguística","item": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html"}
-          ]
+          "@type": "Question",
+          "name": "Qual é a estrutura linguística dos pontos de Rosa Caveira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A linguagem dos pontos é simples, direta, com versos curtos e repetição constante. Essa estrutura facilita a memorização, a participação coletiva do coro e a preservação fiel da tradição através da oralidade."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#article",
-          "isPartOf": {"@id": "https://pombagiras.com/#website"},
-          "headline": "Os Pontos Cantados de Rosa Caveira: Uma análise simbólica, histórica e linguística dos cantos que preservam a memória da Linha de Caveira",
-          "description": "Estudo aprofundado sobre os pontos cantados como biblioteca oral, cartografia espiritual e patrimônio imaterial da Umbanda e Quimbanda.",
-          "image": "https://cdn.pombagiras.com/fotos/RCaveira%20(3).png",
-          "author": {"@id": "https://pombagiras.com/#author"},
-          "publisher": {"@id": "https://pombagiras.com/#organization"},
-          "mainEntityOfPage": {"@type": "WebPage","@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#webpage"},
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-08-06T15:08:00-03:00",
-          "dateModified": "2026-11-03T07:00:00-03:00",
-          "keywords": ["Pontos Cantados","Rosa Caveira","Linha de Caveira","Umbanda","Quimbanda","Tradição Oral","Linguística","Etnomusicologia"]
+          "@type": "Question",
+          "name": "O que significa a união das palavras 'Rosa' e 'Caveira' nos pontos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Linguisticamente, 'rosa' funciona como metáfora de beleza, feminilidade e renascimento, enquanto 'caveira' representa impermanência, igualdade e desapego das ilusões. A união desses dois elementos cria um contraste poético poderoso entre a vida e a transformação."
+          }
         },
         {
-          "@type": "Dataset",
-          "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#knowledge-graph",
-          "name": "Dataset Ontológico e Simbólico: Pontos Cantados de Rosa Caveira e Linha de Caveira",
-          "description": "Base semântica e cartografia etnomusicológica estruturada de arquétipos, vocabulário ritual e tradição oral afro-brasileira.",
-          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-          "creator": {"@id": "https://pombagiras.com/#author"},
-          "publisher": {"@id": "https://pombagiras.com/#organization"},
-          "inLanguage": "pt-BR"
+          "@type": "Question",
+          "name": "Os pontos cantados funcionam como cartografia espiritual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Muitos pontos descrevem territórios simbólicos (estradas, porteiras, encruzilhadas, cruzeiros, calungas e matas) que funcionam como mapas da atuação espiritual das entidades."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/guardias/pontos-cantados-rosa-caveira-linha-de-caveira.html#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que são os pontos cantados nas religiões afro-brasileiras?",
-              "acceptedAnswer": {"@type": "Answer","text": "Os pontos cantados constituem uma verdadeira biblioteca oral que transmite conhecimentos religiosos através de gerações sem depender de livros. Eles organizam o ambiente ritual, abrem trabalhos, firmam correntes, identificam falanges e preservam a memória coletiva dos terreiros."}
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a estrutura linguística dos pontos de Rosa Caveira?",
-              "acceptedAnswer": {"@type": "Answer","text": "A linguagem dos pontos é simples, direta, com versos curtos e repetição constante. Essa estrutura facilita a memorização, a participação coletiva do coro e a preservação fiel da tradição através da oralidade."}
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa a união das palavras 'Rosa' e 'Caveira' nos pontos?",
-              "acceptedAnswer": {"@type": "Answer","text": "Linguisticamente, 'rosa' funciona como metáfora de beleza, feminilidade e renascimento, enquanto 'caveira' representa impermanência, igualdade e desapego das ilusões. A união desses dois elementos cria um contraste poético poderoso entre a vida e a transformação."}
-            },
-            {
-              "@type": "Question",
-              "name": "Os pontos cantados funcionam como cartografia espiritual?",
-              "acceptedAnswer": {"@type": "Answer","text": "Sim. Muitos pontos descrevem territórios simbólicos (estradas, porteiras, encruzilhadas, cruzeiros, calungas e matas) que funcionam como mapas da atuação espiritual das entidades."}
-            },
-            {
-              "@type": "Question",
-              "name": "Existe uma versão 'original' definitiva para cada ponto cantado?",
-              "acceptedAnswer": {"@type": "Answer","text": "Dificilmente existe uma única versão original. Ao longo do tempo, os pontos foram modificados por variações linguísticas, regionais e litúrgicas. Cada terreiro preserva sua própria memória oral, demonstrando a vitalidade das tradições afro-brasileiras."}
-            },
-            {
-              "@type": "Question",
-              "name": "Como os pontos cantados diferenciam as falanges dentro da Linha de Caveira?",
-              "acceptedAnswer": {"@type": "Answer","text": "Cada falange ou guardiã da Linha de Caveira traz invocações e termos específicos em seus pontos — mencionando ferramentas rituais, cruzeiros, portões de cemitério, espadas ou rosas —, permitindo à comunidade ritual identificar imediatamente a energia e a missão espiritual manifestada."}
-            }
-          ]
+          "@type": "Question",
+          "name": "Existe uma versão 'original' definitiva para cada ponto cantado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dificilmente existe uma única versão original. Ao longo do tempo, os pontos foram modificados por variações linguísticas, regionais e litúrgicas. Cada terreiro preserva sua própria memória oral, demonstrando a vitalidade das tradições afro-brasileiras."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como os pontos cantados diferenciam as falanges dentro da Linha de Caveira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada falange ou guardiã da Linha de Caveira traz invocações e termos específicos em seus pontos — mencionando ferramentas rituais, cruzeiros, portões de cemitério, espadas ou rosas —, permitindo à comunidade ritual identificar imediatamente a energia e a missão espiritual manifestada."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Fontes e Ícones -->

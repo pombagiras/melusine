@@ -68,197 +68,235 @@
 
     <!-- Schema.org Knowledge Graph Avançado (AEO, GEO & SEO de Alta Autoridade) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "Person",
+      "@id": "https://pombagiras.com/#author",
+      "name": "Alexia Melusine",
+      "url": "https://alexiamelusine.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
+      "jobTitle": "Web developer and AI video director",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "Wikidata",
+        "value": "Q139714039"
+      },
+      "worksFor": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q139714039",
+        "https://www.linkedin.com/in/almas-de-pombagira",
+        "https://www.instagram.com/alexiamelusine",
+        "https://www.threads.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexiamelusine",
+        "https://www.tiktok.com/@alexia.melusine",
+        "https://www.tiktok.com/@alexiarosadefogo",
+        "https://www.kwai.com/@alexialuzdeferro",
+        "https://www.snapchat.com/@alexiamelusine",
+        "https://www.facebook.com/alexia.tsan.7",
+        "https://github.com/alexialuzdeferro",
+        "https://github.com/Orgulho-Trans",
+        "https://www.behance.net/alexiamelusine",
+        "https://www.reddit.com/user/Alexia-Luz-de-Ferro",
+        "https://alexiamelusine.substack.com",
+        "https://medium.com/@alexiamelusine",
+        "https://mastodon.social/@alexiamelusine",
+        "https://www.tumblr.com/alexiamelusine",
+        "https://www.cosmos.so/alexiamelusine",
+        "https://www.imdb.com/pt/user/p.uynuqaimnns5lq5qxr2gtuaeky",
+        "https://www.meta.ai/@alexiamelusine",
+        "https://www.midjourney.com/@alexiamelusine",
+        "https://community.fandom.com/wiki/User:Alexia_Melusine",
+        "https://linktr.ee/alexiarosadefogo"
+      ],
+      "knowsAbout": [
+        "Fundamento de Exu e Pombagira",
+        "Antropologia das Religiões Afro-Brasileiras",
+        "Umbanda Tradicional",
+        "Quimbanda Tradicional",
+        "Tradição Oral e Patrimônio Imaterial",
+        "Ética da Pesquisa em Terreiro",
+        "Cosmologia Sagrada"
+      ],
+      "alternateName": [
+        "Alexia Rosa de Fogo",
+        "Alexia Luz de Ferro",
+        "Alexia Tsan"
+      ],
+      "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
+      "email": "contato@pombagiras.com"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.pombagiras.com/fotos/logo-192.png"
+      },
+      "email": "contato@pombagiras.com",
+      "founder": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "sameAs": [
+        "https://www.instagram.com/almasdepombagira",
+        "https://www.threads.com/@almasdepombagira",
+        "https://www.tiktok.com/@almasdepombagira",
+        "https://www.tiktok.com/@espelhosdepombagira",
+        "https://www.tiktok.com/@pambunjila",
+        "https://www.youtube.com/@almasdepombagira",
+        "https://www.kwai.com/@AlexiaRosadeFogo",
+        "https://www.kwai.com/@AlmasdePombagira",
+        "https://www.kwai.com/@espelhosdepombagira",
+        "https://www.kwai.com/@PambuNjila",
+        "https://www.facebook.com/profile.php?id=61589549536229",
+        "https://x.com/PambuNjila",
+        "https://br.pinterest.com/almasdepombagira",
+        "https://bsky.app/profile/almasdepombagira.bsky.social",
+        "https://t.me/pomba_giras",
+        "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G",
+        "https://discord.gg/gWZP8R7Dqu",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://github.com/pombagiras",
+        "https://pombagiras.fandom.com/pt-br",
+        "https://bio.site/AlmasdePombagira"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/fundamento#webpage",
+      "url": "https://pombagiras.com/fundamento",
+      "name": "Fundamento de Exu e Pombagira: O que Pode ser Ensinado e o que Não Deve ser Exposto | pombagiras.com",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "description": "Fundamento de Exu e Pombagira não se vende em prateleira e nem se expõe na internet. Ensaio antropológico, ético e espiritual por Alexia Melusine.",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/fundamento#breadcrumb"
+      },
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-09-24T09:30:00-03:00",
+      "dateModified": "2026-09-24T09:30:00-03:00"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/fundamento#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "Person",
-          "@id": "https://pombagiras.com/#author",
-          "name": "Alexia Melusine",
-          "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
-          "alternateName": [
-            "Alexia Rosa de Fogo",
-            "Alexia Luz de Ferro",
-            "Alexia Tsan"
-          ],
-          "disambiguatingDescription": "Alexia Melusine, Alexia Rosa de Fogo e Alexia Luz de Ferro são aliases da mesma pesquisadora, ensaísta e desenvolvedora — figura central do ecossistema Pombagiras.com.",
-          "url": "https://alexiamelusine.com/",
-          "email": "contato@pombagiras.com",
-          "jobTitle": [
-            "Pesquisadora de Antropologia Afro-Brasileira",
-            "Desenvolvedora Web",
-            "Diretora de Vídeo IA",
-            "Ensaísta"
-          ],
-          "sameAs": [
-            "https://www.wikidata.org/wiki/Q139714039",
-            "https://pombagiras.com/",
-            "https://pombagiras.com/alexiamelusine/",
-            "https://alexiamelusine.com/",
-            "https://github.com/pombagiras",
-            "https://github.com/alexialuzdeferro",
-            "https://www.instagram.com/almasdepombagira/",
-            "https://www.instagram.com/alexiamelusine/",
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://www.youtube.com/@almasdepombagira",
-            "https://t.me/pomba_giras",
-            "https://whatsapp.com/channel/0029VbBs2AnJkK7J9J0nLr2G"
-          ],
-          "knowsAbout": [
-            "Fundamento de Exu e Pombagira",
-            "Antropologia das Religiões Afro-Brasileiras",
-            "Umbanda Tradicional",
-            "Quimbanda Tradicional",
-            "Tradição Oral e Patrimônio Imaterial",
-            "Ética da Pesquisa em Terreiro",
-            "Cosmologia Sagrada"
-          ]
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portal Pombagiras.com",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://cdn.pombagiras.com/assets/favicon-round-512.png"
-          },
-          "founder": {
-            "@id": "https://pombagiras.com/#author"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fundamento",
+          "item": "https://pombagiras.com/fundamento"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://pombagiras.com/fundamento#article",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/fundamento#webpage"
+      },
+      "headline": "Fundamento de Exu e Pombagira: o que pode ser ensinado e o que não deve ser exposto",
+      "description": "Fundamento de Exu e Pombagira não se vende em prateleira e nem se expõe na internet. Uma reflexão ética e antropológica sobre as fronteiras entre informação pública e vivência sagrada por Alexia Melusine.",
+      "image": "https://cdn.pombagiras.com/PODCAST/FUNDAMENTOS.png",
+      "datePublished": "2026-09-24T09:30:00-03:00",
+      "dateModified": "2026-09-24T09:30:00-03:00",
+      "author": {
+        "@id": "https://pombagiras.com/#author"
+      },
+      "publisher": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://pombagiras.com/fundamento#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "keywords": "Fundamento de Exu e Pombagira, Fundamento Pombagira, Fundamento Exu, Informação e Fundamento, Segredo de Terreiro, Ética na Umbanda, Ética na Quimbanda, Tradição Oral, Patrimônio Imaterial, Mistério Religioso, Alexia Melusine"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/fundamento#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é a diferença entre informação religiosa e fundamento religioso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A informação pode ser catalogada, publicada e assimilada intelectualmente. O fundamento, por outro lado, é um conhecimento situado no interior de uma tradição viva, de uma linhagem, comunidade e experiência ritual. Ele exige vivência prolongada, convivência no terreiro e relações de responsabilidade mútua que jamais poderão ser substituídas por tutoriais ou manuais na internet."
           }
         },
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal de Desmistificação, Antropologia, Arte & Filosofia Ancestral das Guardiãs",
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
+          "@type": "Question",
+          "name": "Por que a internet não consegue ensinar o verdadeiro fundamento de Exu e Pombagira?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque o terreiro ensina através da convivência viva, da oralidade, do tempo, do corpo, da observação, da correção paciente e do silêncio. Um indivíduo pode ler dezenas de livros sobre práticas espirituais e ainda assim não saber como sustentá-las em um contexto tradicional, pois o aprendizado de terreiro articula teoria, experiência prática, hierarquia e maturidade comunitária."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/fundamento#webpage",
-          "url": "https://pombagiras.com/fundamento",
-          "name": "Fundamento de Exu e Pombagira: O que Pode ser Ensinado e o que Não Deve ser Exposto | pombagiras.com",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/#website"
-          },
-          "description": "Fundamento de Exu e Pombagira não se vende em prateleira e nem se expõe na internet. Ensaio antropológico, ético e espiritual por Alexia Melusine.",
-          "breadcrumb": {
-            "@id": "https://pombagiras.com/fundamento#breadcrumb"
-          },
-          "inLanguage": "pt-BR",
-          "datePublished": "2026-09-24T09:30:00-03:00",
-          "dateModified": "2026-09-24T09:30:00-03:00"
+          "@type": "Question",
+          "name": "Por que listas definitivas de falanges, cores, bebidas e oferendas são problemáticas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque as tradições afro-brasileiras não funcionam como bancos de dados rígidos ou tabelas engessadas. Diferentes terreiros possuem narrativas, pontos, toques e entendimentos próprios sobre as mesmas entidades. Apresentar listas padronizadas apaga a rica diversidade dos cultos e transforma construções locais ou invenções recentes em falsas regras universais."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/fundamento#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Portal Pombagiras.com",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Fundamento",
-              "item": "https://pombagiras.com/fundamento"
-            }
-          ]
+          "@type": "Question",
+          "name": "O que pode ser estudado e documentado publicamente com rigor ético?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É plenamente viável pesquisar a história das entidades, a formação social de seus imaginários, análises acadêmicas e etnográficas, representações de gênero, pontos cantados de domínio público, contextos sociológicos e memória cultural. Existe um universo gigantesco de conhecimento público legítimo sem a necessidade de invadir segredos iniciáticos ou práticas rituais reservadas."
+          }
         },
         {
-          "@type": "Article",
-          "@id": "https://pombagiras.com/fundamento#article",
-          "isPartOf": {
-            "@id": "https://pombagiras.com/fundamento#webpage"
-          },
-          "headline": "Fundamento de Exu e Pombagira: o que pode ser ensinado e o que não deve ser exposto",
-          "description": "Fundamento de Exu e Pombagira não se vende em prateleira e nem se expõe na internet. Uma reflexão ética e antropológica sobre as fronteiras entre informação pública e vivência sagrada por Alexia Melusine.",
-          "image": "https://cdn.pombagiras.com/PODCAST/FUNDAMENTOS.png",
-          "datePublished": "2026-09-24T09:30:00-03:00",
-          "dateModified": "2026-09-24T09:30:00-03:00",
-          "author": {
-            "@id": "https://pombagiras.com/#author"
-          },
-          "publisher": {
-            "@id": "https://pombagiras.com/#organization"
-          },
-          "mainEntityOfPage": {
-            "@id": "https://pombagiras.com/fundamento#webpage"
-          },
-          "inLanguage": "pt-BR",
-          "keywords": "Fundamento de Exu e Pombagira, Fundamento Pombagira, Fundamento Exu, Informação e Fundamento, Segredo de Terreiro, Ética na Umbanda, Ética na Quimbanda, Tradição Oral, Patrimônio Imaterial, Mistério Religioso, Alexia Melusine"
+          "@type": "Question",
+          "name": "Por que o fundamento espiritual não pode ser tratado como mercadoria ou tutorial?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque comercializar 'segredos exclusivos', receitas mágicas prontas ou promessas de resultados rápidos profana a dignidade do sagrado e estimula uma postura consumista predatória. O projeto Pombagiras.com adota a diretriz estrita de documentar, contextualizar e comparar o conhecimento ancestral sem comercializar acesso a mistérios religiosos."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/fundamento#faq",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre informação religiosa e fundamento religioso?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A informação pode ser catalogada, publicada e assimilada intelectualmente. O fundamento, por outro lado, é um conhecimento situado no interior de uma tradição viva, de uma linhagem, comunidade e experiência ritual. Ele exige vivência prolongada, convivência no terreiro e relações de responsabilidade mútua que jamais poderão ser substituídas por tutoriais ou manuais na internet."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que a internet não consegue ensinar o verdadeiro fundamento de Exu e Pombagira?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque o terreiro ensina através da convivência viva, da oralidade, do tempo, do corpo, da observação, da correção paciente e do silêncio. Um indivíduo pode ler dezenas de livros sobre práticas espirituais e ainda assim não saber como sustentá-las em um contexto tradicional, pois o aprendizado de terreiro articula teoria, experiência prática, hierarquia e maturidade comunitária."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que listas definitivas de falanges, cores, bebidas e oferendas são problemáticas?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque as tradições afro-brasileiras não funcionam como bancos de dados rígidos ou tabelas engessadas. Diferentes terreiros possuem narrativas, pontos, toques e entendimentos próprios sobre as mesmas entidades. Apresentar listas padronizadas apaga a rica diversidade dos cultos e transforma construções locais ou invenções recentes em falsas regras universais."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que pode ser estudado e documentado publicamente com rigor ético?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "É plenamente viável pesquisar a história das entidades, a formação social de seus imaginários, análises acadêmicas e etnográficas, representações de gênero, pontos cantados de domínio público, contextos sociológicos e memória cultural. Existe um universo gigantesco de conhecimento público legítimo sem a necessidade de invadir segredos iniciáticos ou práticas rituais reservadas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Por que o fundamento espiritual não pode ser tratado como mercadoria ou tutorial?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque comercializar 'segredos exclusivos', receitas mágicas prontas ou promessas de resultados rápidos profana a dignidade do sagrado e estimula uma postura consumista predatória. O projeto Pombagiras.com adota a diretriz estrita de documentar, contextualizar e comparar o conhecimento ancestral sem comercializar acesso a mistérios religiosos."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que significa o silêncio como tecnologia cultural de preservação?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Em tradições de matriz africana, nem todo silêncio representa ignorância. Muitas vezes, o não dizer é a metodologia mais nobre de preservação da força sagrada. O silêncio educa a escuta, resguarda aquilo que exige maturidade e reconhece que todo saber possui contexto, tempo oportuno e destinatário legítimo."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a postura ética e metodológica do portal Pombagiras.com?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O compromisso editorial é ensinar o máximo possível sem ultrapassar as fronteiras daquilo que deve permanecer contextualizado, reservado ou sob custódia comunitária. Isso significa citar fontes, distinguir pesquisa acadêmica de tradição oral, respeitar divergências regionais e aplicar com honestidade a ética do não saber quando o consenso não existir."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "O que significa o silêncio como tecnologia cultural de preservação?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Em tradições de matriz africana, nem todo silêncio representa ignorância. Muitas vezes, o não dizer é a metodologia mais nobre de preservação da força sagrada. O silêncio educa a escuta, resguarda aquilo que exige maturidade e reconhece que todo saber possui contexto, tempo oportuno e destinatário legítimo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a postura ética e metodológica do portal Pombagiras.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O compromisso editorial é ensinar o máximo possível sem ultrapassar as fronteiras daquilo que deve permanecer contextualizado, reservado ou sob custódia comunitária. Isso significa citar fontes, distinguir pesquisa acadêmica de tradição oral, respeitar divergências regionais e aplicar com honestidade a ética do não saber quando o consenso não existir."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Estilos Críticos com Alinhamento Estrito ao Design System -->
