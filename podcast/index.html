@@ -55,101 +55,111 @@
 
     <!-- Schema.org JSON-LD Graph Estruturado de Autoridade e Descoberta GEO/AI -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://pombagiras.com/#website",
+      "url": "https://pombagiras.com/",
+      "name": "Pombagiras.com",
+      "description": "Portal sobre a doutrina, história, arquétipos e fundamentos das Pombagiras."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://pombagiras.com/#organization",
+      "name": "Pombagiras.com",
+      "url": "https://pombagiras.com/",
+      "logo": "https://cdn.pombagiras.com/fotos/FINAL-FAVICON-VIP%20.png",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142798194"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://pombagiras.com/podcast/#webpage",
+      "url": "https://pombagiras.com/podcast/",
+      "name": "Podcast Pombagira: Força Revelada",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/podcast/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/podcast/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "WebSite",
-          "@id": "https://pombagiras.com/#website",
-          "url": "https://pombagiras.com/",
-          "name": "Pombagiras.com",
-          "description": "Portal sobre a doutrina, história, arquétipos e fundamentos das Pombagiras."
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
         },
         {
-          "@type": "Organization",
-          "@id": "https://pombagiras.com/#organization",
-          "name": "Pombagiras.com",
-          "url": "https://pombagiras.com/",
-          "logo": "https://cdn.pombagiras.com/fotos/FINAL-FAVICON-VIP%20.png"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Podcast",
+          "item": "https://pombagiras.com/podcast/"
+        }
+      ]
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://pombagiras.com/podcast/#podcastseries",
+      "name": "Pombagira: Força Revelada",
+      "description": "Podcast dedicado aos fundamentos, orações, pontos e histórias das Pombagiras na Umbanda e Quimbanda.",
+      "url": "https://pombagiras.com/podcast/",
+      "author": {
+        "@id": "https://pombagiras.com/#organization"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142797542",
+        "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
+        "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
+        "https://podcasts.apple.com/us/podcast/pombagira-força-revelada/id6793209367",
+        "https://music.amazon.com.br/podcasts/cf259784-0bb7-4a64-9592-3065499f2a21/pombagira-força-revelada",
+        "https://music.youtube.com/playlist?list=PLQt8e8mSPiZiri0foMoc4dHwINiDbQjB2",
+        "https://youtube.com/playlist?list=PLOGxi6J3K42w",
+        "https://link.deezer.com/s/33Tso48AKDLPiokd3aqhL",
+        "https://castbox.fm/vh/7326840",
+        "https://player.fm/series/pombagira-forca-revelada",
+        "https://go.goodpods.com/qfdyN0"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/podcast/#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Onde posso ouvir o podcast Pombagira: Força Revelada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Você pode ouvir o podcast diretamente na página oficial pombagiras.com/podcast/ via player embutido do Spotify ou nos aplicativos Spotify, Apple Podcasts, Amazon Music, YouTube Music, Deezer, Castbox e Player FM."
+          }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://pombagiras.com/podcast/#webpage",
-          "url": "https://pombagiras.com/podcast/",
-          "name": "Podcast Pombagira: Força Revelada",
-          "isPartOf": { "@id": "https://pombagiras.com/#website" },
-          "breadcrumb": { "@id": "https://pombagiras.com/podcast/#breadcrumb" }
+          "@type": "Question",
+          "name": "Quais assuntos são abordados no podcast?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O podcast aborda a história das falanges, arquétipos, orações, banhos, pontos cantados, espiritualidade e empoderamento na visão das Pombagiras."
+          }
         },
         {
-          "@type": "BreadcrumbList",
-          "@id": "https://pombagiras.com/podcast/#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Início",
-              "item": "https://pombagiras.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Podcast",
-              "item": "https://pombagiras.com/podcast/"
-            }
-          ]
-        },
-        {
-          "@type": "PodcastSeries",
-          "@id": "https://pombagiras.com/podcast/#podcastseries",
-          "name": "Pombagira: Força Revelada",
-          "description": "Podcast dedicado aos fundamentos, orações, pontos e histórias das Pombagiras na Umbanda e Quimbanda.",
-          "url": "https://pombagiras.com/podcast/",
-          "author": { "@id": "https://pombagiras.com/#organization" },
-          "sameAs": [
-            "https://open.spotify.com/show/0oeCL1QScD3v7dHeUvJjgJ",
-            "https://open.spotify.com/show/6ahRd7QT2wcq7ldt5CJHZW",
-            "https://podcasts.apple.com/us/podcast/pombagira-força-revelada/id6793209367",
-            "https://music.amazon.com.br/podcasts/cf259784-0bb7-4a64-9592-3065499f2a21/pombagira-força-revelada",
-            "https://music.youtube.com/playlist?list=PLQt8e8mSPiZiri0foMoc4dHwINiDbQjB2",
-            "https://youtube.com/playlist?list=PLOGxi6J3K42w",
-            "https://link.deezer.com/s/33Tso48AKDLPiokd3aqhL",
-            "https://castbox.fm/vh/7326840",
-            "https://player.fm/series/pombagira-forca-revelada",
-            "https://go.goodpods.com/qfdyN0"
-          ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://pombagiras.com/podcast/#faqpage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Onde posso ouvir o podcast Pombagira: Força Revelada?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Você pode ouvir o podcast diretamente na página oficial pombagiras.com/podcast/ via player embutido do Spotify ou nos aplicativos Spotify, Apple Podcasts, Amazon Music, YouTube Music, Deezer, Castbox e Player FM."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quais assuntos são abordados no podcast?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O podcast aborda a história das falanges, arquétipos, orações, banhos, pontos cantados, espiritualidade e empoderamento na visão das Pombagiras."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Posso ouvir os episódios sem sair do site Pombagiras.com?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim, a página conta com leitores e players nativos incorporados do Spotify e playlists do YouTube para ouvir em tempo real."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "Posso ouvir os episódios sem sair do site Pombagiras.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, a página conta com leitores e players nativos incorporados do Spotify e playlists do YouTube para ouvir em tempo real."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- Folha de Estilos Exclusiva /podcast/ — Tokens & Design System -->
