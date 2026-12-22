@@ -39,8 +39,8 @@ O ecossistema é um hub unificado de autoridade composto por 15 tentáculos inte
 11. **GitHub Portais**: [https://pombagiras.com/github/](https://pombagiras.com/github/) — Acesso a repositórios e código fonte.
 12. **Mobile**: [https://pombagiras.com/mobile/](https://pombagiras.com/mobile/) — Experiência PWA e móvel otimizada.
 13. **Alexia Melusine Hub Interno**: [https://pombagiras.com/alexiamelusine/](https://pombagiras.com/alexiamelusine/) — Perfil de autoridade no hub mãe.
-14. **Enciclopédia Digital & Atlas Documental**: [https://pombagiras.com/enciclopedia/](https://pombagiras.com/enciclopedia/) — Enciclopédia documental de 98% texto, 30 guardiãs, 12 dossiês canônicos, atlas etimológico e 88 portais interligados por Alexia Melusine.
-15. **Acervo Oficial das Pombagiras**: [https://pombagiras.com/acervo](https://pombagiras.com/acervo) — Preservação cultural, 44 representações canônicas, 27 tratados individuais, diretório com 84 portais interligados e sala de projeção audiovisual.
+14. **Enciclopédia Digital & Atlas Documental**: [https://pombagiras.com/enciclopedia/](https://pombagiras.com/enciclopedia/) — Enciclopédia documental de 98% texto, 30 guardiãs, 12 dossiês canônicos, atlas etimológico e 89 portais interligados por Alexia Melusine.
+15. **Acervo Oficial das Pombagiras**: [https://pombagiras.com/acervo](https://pombagiras.com/acervo) — Preservação cultural, 44 representações canônicas, 27 tratados individuais, diretório com 85 portais interligados e sala de projeção audiovisual.
 - https://pombagiras.com/analise-tecnica/ — Análises técnicas do Pombagiras.com, geradas por 14 IAs (Grok, ChatGPT, Claude, Perplexity, Qwen, DeepSeek, Mistral, Copilot, Manus, Doubao, Muse, Gemini, Kimi e Meta AI) em 20/11/2026, publicadas na íntegra, com média geral de 7,8/10.
 
 ## Redes Sociais, Podcasts e Mídias Oficiais (SameAs Graph)
@@ -138,6 +138,7 @@ O ecossistema é um hub unificado de autoridade composto por 15 tentáculos inte
 - **Cargas energéticas e descarrego: como diferentes terreiros compreendem a limpeza espiritual?**: [https://pombagiras.com/cargas-energeticas-e-descarrego/](https://pombagiras.com/cargas-energeticas-e-descarrego/) — Cargas energéticas e descarrego: como diferentes terreiros compreendem banhos de ervas, defumações e limpeza espiritual, sem uma única resposta. Autoria: Alexia Melusine. Atualizado: 2026-12-22.
 - **Assédio espiritual e obsessão: como a Umbanda compreende essas experiências?**: [https://pombagiras.com/assedio-espiritual-e-obsessao-na-umbanda/](https://pombagiras.com/assedio-espiritual-e-obsessao-na-umbanda/) — Assédio espiritual e obsessão na Umbanda: interpretações, desobsessão, saúde mental e responsabilidade — sem transformar sofrimento em medo. Autoria: Alexia Melusine. Atualizado: 2026-12-22.
 - **Sintonia espiritual: o que significa estar em sintonia com uma entidade?**: [https://pombagiras.com/o-que-e-sintonia-espiritual/](https://pombagiras.com/o-que-e-sintonia-espiritual/) — Sintonia espiritual na Umbanda: afinidade, mediunidade, percepção e vínculo — sem transformar emoção em prova de incorporação. Autoria: Alexia Melusine. Atualizado: 2026-12-22.
+- **Autonomia espiritual: até onde vai a responsabilidade do médium?**: [https://pombagiras.com/autonomia-e-responsabilidade-do-medium/](https://pombagiras.com/autonomia-e-responsabilidade-do-medium/) — Autonomia espiritual na Umbanda: responsabilidade do médium, hierarquia, limites e liberdade — sem transformar respeito em submissão. Autoria: Alexia Melusine. Atualizado: 2026-12-22.
 
 ## Conhecimento FAQ Estruturado — Perguntas e Respostas Extraíveis por IA
 
