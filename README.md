@@ -2,7 +2,7 @@
 ### Rosa de Fogo ∞ Luz de Ferro
 **@almasdepombagira**
 
-![Alexia Melusine](https://cdn.pombagiras.com/fotos/A.MELUSINE.png)
+![Alexia Melusine — Pesquisa, curadoria e construção de conhecimento. Rosa de Fogo, Luz de Ferro: Pombagira sob lua vermelha e escudo dourado com tridente e rosa](banner-readme-alexia-melusine-2026.jpg)
 
 ---
 
