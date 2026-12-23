@@ -10,13 +10,23 @@
     <description>Portal de Desmistificação, Antropologia, Arte &amp; Filosofia Ancestral das Guardiãs de Umbanda e Quimbanda.</description>
     <language>pt-BR</language>
     <copyright>© 2026–2027 Pombagiras.com. Todos os direitos reservados.</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:30:00 GMT</lastBuildDate>
     <atom:link href="https://pombagiras.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://cdn.pombagiras.com/assets/favicon-round-512.png</url>
       <title>Pombagiras.com</title>
       <link>https://pombagiras.com/</link>
     </image>
+    <item>
+      <title>Pombagira Rosa Negra: Soberana da Calunga</title>
+      <link>https://pombagiras.com/rosa-negra/</link>
+      <guid isPermaLink="true">https://pombagiras.com/rosa-negra/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
+      <dc:creator>Alexia Melusine</dc:creator>
+      <category>Guardiãs das Pombagiras</category>
+      <description>Estudo documental da Pombagira Rosa Negra por Alexia Melusine: a soberana cantada na calunga, os registros de Curitiba e Cuiabá, a lei de Porto Alegre e a distinção de Rosa Preta e Rosa Caveira.</description>
+      <media:content url="https://pombagiras.com/rosa-negra/rosa-negra.jpg" medium="image" />
+    </item>
     <item>
       <title>Rosa Negra: uma Pombagira entre a memória dos terreiros e os registros da tradição oral</title>
       <link>https://pombagiras.com/rosa-negra-pombagira/</link>
@@ -514,7 +524,7 @@
       <pubDate>Sun, 18 Oct 2026 03:00:00 GMT</pubDate>
       <dc:creator>Alexia Melusine</dc:creator>
       <category>Umbanda e Quimbanda</category>
-      <description>Acervo oficial de Pombagiras.com. Documentação, estudo, 44 representações iconográficas canônicas, 27 tratados individuais, diretório com 88 portais interligados e preservação cultural.</description>
+      <description>Acervo oficial de Pombagiras.com. Documentação, estudo, 44 representações iconográficas canônicas, 27 tratados individuais, diretório com 89 portais interligados e preservação cultural.</description>
       <media:content url="https://cdn.pombagiras.com/PODCAST/Acervo%20das%20Pombagiras_%20Arquivo%20em%20Chamas.png" medium="image" />
     </item>
     <item>
@@ -524,7 +534,7 @@
       <pubDate>Sat, 17 Oct 2026 13:00:00 GMT</pubDate>
       <dc:creator>Alexia Melusine</dc:creator>
       <category>Umbanda e Quimbanda</category>
-      <description>Enciclopédia digital independente sobre Pombagiras na Umbanda, Quimbanda e Jurema. 98% texto documental, antropologia, tradição oral, glossário regional, 29 guardiãs e 92 portais interligados por Alexia Melusine.</description>
+      <description>Enciclopédia digital independente sobre Pombagiras na Umbanda, Quimbanda e Jurema. 98% texto documental, antropologia, tradição oral, glossário regional, 29 guardiãs e 93 portais interligados por Alexia Melusine.</description>
       <media:content url="https://cdn.pombagiras.com/PODCAST/Enciclop%C3%A9dia%20das%20Pombagiras%20nos%20Arquivos.png" medium="image" />
     </item>
     <item>

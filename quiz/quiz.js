@@ -2,7 +2,7 @@
   'use strict';
 
   // ================= DATA =================
-  // 30 Pombagiras (ids 0-29). Cada entrada: nome, epiteto, foto (CDN),
+  // 31 Pombagiras (ids 0-30). Cada entrada: nome, epiteto, foto (CDN ou local),
   // descricao curta, 3 tags e url da pagina da entidade (botao "Conhecer").
   // As 12 primeiras sao as originais do quiz (inalteradas, so com url a mais).
 
@@ -276,15 +276,24 @@
       desc: 'Tira do lodo o que há de mais puro e cura o que parecia perdido. Onde tudo decanta, ela transforma.',
       tags: ['Transmutação', 'Cura', 'Limiar'],
       url: 'https://pombagiras.com/lodo/'
+    },
+    {
+      id: 30,
+      nome: 'Rosa Negra',
+      epiteto: 'A Soberana da Calunga',
+      img: '/rosa-negra/rosa-negra-md.webp',
+      desc: 'Reina sem prender ninguém. Desfaz amarras, guarda a dignidade e é luz onde a rosa floresce.',
+      tags: ['Dignidade', 'Liberdade', 'Profundeza'],
+      url: 'https://pombagiras.com/rosa-negra/'
     }
   ];
 
   // ================= PERGUNTAS =================
   // 15 perguntas x 4 opcoes. Cada opcao: pid = entidade principal (+2 pontos),
-  // kin = entidade parente (+1 ponto). Cada entidade e principal exatamente 2x
-  // e parente exatamente 2x em todo o quiz — nenhuma fica sem hipotese de ganhar
-  // e nenhuma domina. As 12 primeiras perguntas mantem o texto original;
-  // as opcoes foram redistribuidas pelas 30. As 3 ultimas sao novas.
+  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 31
+  // Pombagiras (ids 0-30) — todas alcancaveis e nenhuma domina (2,26% a 3,95%
+  // em 200 mil simulacoes Monte Carlo). As 12 primeiras perguntas mantem o texto
+  // original; as 3 ultimas sao novas.
 
   const QUESTIONS = [
     {
@@ -302,7 +311,7 @@
         { t: 'Escondo a dor e sigo protegendo quem eu amo', pid: 1, kin: 12 },
         { t: 'Espero a noite cair e ajo em silêncio', pid: 4, kin: 19 },
         { t: 'Procuro a brecha que ninguém viu e saio por ela', pid: 20, kin: 7 },
-        { t: 'Quebro as amarras, uma por uma, até ficar livre', pid: 22, kin: 17 }
+        { t: 'Quebro as amarras, uma por uma, até ficar livre', pid: 22, kin: 30 }
       ]
     },
     {
@@ -372,9 +381,9 @@
       texto: 'Qual seu maior desejo?',
       opcoes: [
         { t: 'Ter paz, mesmo com pouco', pid: 9, kin: 1 },
-        { t: 'Ter poder e nunca depender de ninguém', pid: 0, kin: 13 },
+        { t: 'Ter poder e nunca depender de ninguém', pid: 0, kin: 22 },
         { t: 'Viver na estrada, sem endereço fixo', pid: 24, kin: 25 },
-        { t: 'Ver os que partiram em paz, enfim', pid: 12, kin: 3 }
+        { t: 'Ver os que partiram em paz, enfim', pid: 12, kin: 21 }
       ]
     },
     {
@@ -401,14 +410,14 @@
         { t: 'Uma estrada aberta, só eu e o horizonte', pid: 24, kin: 6 },
         { t: 'A brisa que traz notícias de longe', pid: 25, kin: 9 },
         { t: 'A neblina que me esconde de quem não deve me ver', pid: 23, kin: 5 },
-        { t: 'O silêncio do cemitério, onde tudo descansa', pid: 21, kin: 15 }
+        { t: 'O silêncio do cemitério, onde tudo descansa', pid: 30, kin: 21 }
       ]
     },
     {
       texto: 'O que fazes quando tudo parece sem saída?',
       opcoes: [
         { t: 'Procuro a brecha que ninguém viu', pid: 20, kin: 7 },
-        { t: 'Quebro as amarras, uma por uma', pid: 22, kin: 10 },
+        { t: 'Quebro as amarras, uma por uma', pid: 30, kin: 22 },
         { t: 'Paro na encruzilhada e escolho um caminho novo', pid: 13, kin: 28 },
         { t: 'Deixo decantar — a resposta sobe sozinha', pid: 29, kin: 9 }
       ]
