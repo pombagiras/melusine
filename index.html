@@ -386,8 +386,8 @@
       "@type": "ItemList",
       "@id": "https://pombagiras.com/#itemlist",
       "name": "Guardiãs - Pombagiras",
-      "description": "Enciclopédia ilustrada e teológica com 32 Guardiãs da Umbanda e Quimbanda.",
-      "numberOfItems": 32,
+      "description": "Enciclopédia ilustrada e teológica com 33 Guardiãs da Umbanda e Quimbanda.",
+      "numberOfItems": 33,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -548,6 +548,11 @@
           "@type": "ListItem",
           "position": 32,
           "name": "Pombagira Madalena – A Cigana de Amarelo e Ouro"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "Pombagira Pavana – A Rainha da Casa"
         }
       ]
     },
@@ -627,7 +632,7 @@
           "name": "Como saber qual Pombagira é a minha dona de cabeça ou guia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Isso normalmente é descoberto em um terreiro sério, através do jogo de búzios ou na hora da incorporação. Mas sinais comuns incluem: sentir atração por uma cor ou elemento (ex: rosas para a Padilha, caveiras para a Rosa Caveira) ou sonhar repetidamente com uma delas. Comece pelo quiz de afinidade: 15 perguntas, 32 guardiãs, cerca de 4 minutos. O quiz mostra afinidade; a confirmação acontece na gira, com a liderança da casa."
+            "text": "Isso normalmente é descoberto em um terreiro sério, através do jogo de búzios ou na hora da incorporação. Mas sinais comuns incluem: sentir atração por uma cor ou elemento (ex: rosas para a Padilha, caveiras para a Rosa Caveira) ou sonhar repetidamente com uma delas. Comece pelo quiz de afinidade: 15 perguntas, 33 guardiãs, cerca de 4 minutos. O quiz mostra afinidade; a confirmação acontece na gira, com a liderança da casa."
           }
         },
         {
@@ -3882,6 +3887,42 @@ initLangSwitcher();
                     }
                 }
 
+                function createPavanaCard() {
+                    var el = document.createElement('a');
+                    el.className = 'carousel-item';
+                    el.href = 'https://pombagiras.com/pavana/';
+                    var displayName = 'Pombagira Pavana';
+                    var altText = 'Representação artística conceitual da ' + displayName;
+                    el.setAttribute('aria-label', displayName);
+                    el.setAttribute('title', displayName);
+                    el.innerHTML = '<picture style="width:100%;height:100%;display:block;">' +
+                        '<source type="image/webp" srcset="pavana/pavana-md.webp">' +
+                        '<img src="pavana/pavana.jpg" alt="' + altText + '" loading="lazy" decoding="async" width="200" height="200">' +
+                        '</picture>' +
+                        '<span>Pavana</span>';
+                    var dragStartPos = 0;
+                    el.addEventListener('mousedown', function(e) { dragStartPos = e.clientX; });
+                    el.addEventListener('click', function(e) {
+                        if (Math.abs(e.clientX - dragStartPos) > 6) {
+                            e.preventDefault();
+                        }
+                    });
+                    return el;
+                }
+
+                function ensurePavanaCard() {
+                    if (!track) return;
+                    if (track.querySelector('a[href$="/pavana/"]')) return;
+                    var madalenas = track.querySelectorAll('a[href$="/madalena/"]');
+                    if (madalenas.length >= 2) {
+                        var card1 = createPavanaCard();
+                        var card2 = createPavanaCard();
+                        madalenas[0].insertAdjacentElement('afterend', card1);
+                        madalenas[1].insertAdjacentElement('afterend', card2);
+                        window.dispatchEvent(new Event('resize'));
+                    }
+                }
+
                 function applySlide() {
                     if (!track) return;
                     ensureMirongueiraCard();
@@ -3889,6 +3930,7 @@ initLangSwitcher();
                     ensureLodoCard();
                     ensureRosaNegraCard();
                     ensureMadalenaCard();
+                    ensurePavanaCard();
                     var items = track.querySelectorAll('.carousel-item').length;
                     if (items >= 2) totalUnique = Math.floor(items / 2);
                     if (slideIdx < 0) slideIdx = totalUnique - 1;
@@ -3907,6 +3949,7 @@ initLangSwitcher();
                     ensureLodoCard();
                     ensureRosaNegraCard();
                     ensureMadalenaCard();
+                    ensurePavanaCard();
                     applySlide();
                 }
                 if (prevBtn) prevBtn.addEventListener('click', function() { slideIdx--; applySlide(); });
@@ -4144,7 +4187,7 @@ initLangSwitcher();
                                 <p>Isso normalmente é descobeto em um terreiro sério, através do jogo de búzios ou na hora
                                 da incorporação. Sinais comuns incluem: sentir atração por uma cor ou elemento ou sonhar
                                 com uma delas.</p>
-                                <p>Comece pelo quiz de afinidade: 15 perguntas, 32 guardiãs, cerca de 4 minutos. O quiz mostra afinidade; a confirmação acontece na gira, com a liderança da casa. → <a href="https://pombagiras.com/quiz/" style="color: var(--gold-light, #dfc07e); text-decoration: underline;">Fazer o quiz</a></p>
+                                <p>Comece pelo quiz de afinidade: 15 perguntas, 33 guardiãs, cerca de 4 minutos. O quiz mostra afinidade; a confirmação acontece na gira, com a liderança da casa. → <a href="https://pombagiras.com/quiz/" style="color: var(--gold-light, #dfc07e); text-decoration: underline;">Fazer o quiz</a></p>
                             </div>
                         </div>
                     </details>
@@ -5722,7 +5765,7 @@ initLangSwitcher();
         /* === ACERVO OFICIAL: PRESERVAÇÃO CULTURAL, MEMÓRIA E 44 ARTES === */
         {
             title: 'Acervo Oficial das Pombagiras — 44 Representações, Memória e Preservação',
-            desc: 'Acervo oficial com 44 representações iconográficas canônicas, 27 tratados individuais, diretório com 90 portais interligados, sala de projeção audiovisual e preservação cultural.',
+            desc: 'Acervo oficial com 44 representações iconográficas canônicas, 27 tratados individuais, diretório com 91 portais interligados, sala de projeção audiovisual e preservação cultural.',
             url: 'https://pombagiras.com/acervo',
             icon: 'fa-solid fa-landmark-dome',
             badge: 'badge-destaque',
@@ -5739,7 +5782,7 @@ initLangSwitcher();
         /* === PORTAL CENTRAL: ENCICLOPÉDIA DIGITAL & ATLAS DOCUMENTAL === */
         {
             title: 'Enciclopédia Digital Independente & Atlas Documental das Pombagiras',
-            desc: 'Compêndio com 98% texto documental, 32 guardiãs catalogadas, 12 dossiês canônicos, atlas etimológico, curadoria e 94 portais interligados por Alexia Melusine.',
+            desc: 'Compêndio com 98% texto documental, 33 guardiãs catalogadas, 12 dossiês canônicos, atlas etimológico, curadoria e 95 portais interligados por Alexia Melusine.',
             url: 'https://pombagiras.com/enciclopedia/',
             icon: 'fa-solid fa-book-atlas',
             badge: 'badge-destaque',
@@ -5748,7 +5791,7 @@ initLangSwitcher();
                 'enciclopedia', 'enciclopédia', 'enciclopedia digital', 'enciclopédia digital', 'atlas', 'atlas documental',
                 'texto documental', '98% texto documental', 'curadoria', 'curadoria alexia melusine', 'pombagiras.com/enciclopedia',
                 'pombagiras.com/enciclopedia/', 'enciclopedia/', 'enciclopédia/', 'palavras chaves', 'palavras chave', 'palavras-chave',
-                'termos de pesquisa', 'dossies', 'dossiês', 'atlas das guardias', 'atlas das guardiãs', '32 guardias', '32 guardiãs',
+                'termos de pesquisa', 'dossies', 'dossiês', 'atlas das guardias', 'atlas das guardiãs', '33 guardias', '33 guardiãs',
                 'glossario regional', 'glossário regional', 'tratado espiritual', 'oraculo ferro e fogo', 'oráculo ferro e fogo',
                 'quiz arquetipico', 'quiz arquetípico', 'alexia melusine', 'desmistificacao', 'desmistificação', 'genealogia bantu',
                 'mpambu nzila', 'pambunjila', 'rigor documental', 'etnografia', 'tradicao oral', 'tradição oral',
@@ -5756,14 +5799,14 @@ initLangSwitcher();
             ]
         },
         {
-            title: 'Atlas Documental das 32 Guardiãs e Falanges Canônicas',
-            desc: 'Cartografia histórica e litúrgica das 32 guardiãs de encruzilhada, cemitério, matas, cabarés e praias com fontes e genealogia bantu.',
+            title: 'Atlas Documental das 33 Guardiãs e Falanges Canônicas',
+            desc: 'Cartografia histórica e litúrgica das 33 guardiãs de encruzilhada, cemitério, matas, cabarés e praias com fontes e genealogia bantu.',
             url: 'https://pombagiras.com/enciclopedia/#guardias',
             icon: 'fa-solid fa-compass-drafting',
             badge: 'badge-ecossistema',
             badgeText: 'Atlas das Guardiãs',
             tags: [
-                'atlas', 'atlas documental', 'atlas das guardias', 'atlas das guardiãs', '32 guardias', '32 guardiãs',
+                'atlas', 'atlas documental', 'atlas das guardias', 'atlas das guardiãs', '33 guardias', '33 guardiãs',
                 'enciclopedia', 'enciclopédia', 'cartografia', 'falanges canonicas', 'falanges canônicas', 'texto documental',
                 'curadoria', 'pombagiras.com/enciclopedia', 'pombagiras.com/enciclopedia/#guardias'
             ]
@@ -6257,7 +6300,7 @@ initLangSwitcher();
         { title: 'Oráculo Digital das Pombagiras', desc: 'Tire uma carta e receba a orientação espiritual e poética das Guardiãs', url: 'oraculo/', icon: 'fa-solid fa-fire', badge: 'badge-ecossistema', badgeText: 'Oráculo', tags: ['oraculo', 'cartas', 'tiragem', 'mensagem', 'orientacao', 'conselho', 'sorte', 'previsao', 'espiritual', 'oraculo.html'] },
         { title: 'Vortex — Imersão Multimídia & Galeria', desc: 'Experiência imersiva e galeria visual de guardiãs de alta fidelidade', url: 'vortex/', icon: 'fa-solid fa-dharmachakra', badge: 'badge-ecossistema', badgeText: 'Vortex', tags: ['vortex', 'galeria', 'fotos', 'imagens', 'arte', 'imersao', 'multimidia', 'vortex.html'] },
         { title: 'Lébaras — Espaço de Culto & Tradição', desc: 'Estudos e enciclopédia das Lébaras na Quimbanda e Umbanda', url: 'lebaras/', icon: 'fa-solid fa-fire-flame-curved', badge: 'badge-ecossistema', badgeText: 'Lébaras', tags: ['lebaras', 'lebara', 'culto', 'tradicao', 'oferendas', 'quimbanda', 'lebaras.html'] },
-        { title: 'As Guardiãs — Panteão & Falanges', desc: 'Enciclopédia ilustrada e teológica com 32 Guardiãs da Umbanda e Quimbanda', url: 'guardias/', icon: 'fa-solid fa-crown', badge: 'badge-ecossistema', badgeText: 'Guardiãs', tags: ['guardias', 'as guardias', 'panteao', 'entidades', 'enciclopedia', 'maria padilha', 'rosa caveira', 'guardias.html'] },
+        { title: 'As Guardiãs — Panteão & Falanges', desc: 'Enciclopédia ilustrada e teológica com 33 Guardiãs da Umbanda e Quimbanda', url: 'guardias/', icon: 'fa-solid fa-crown', badge: 'badge-ecossistema', badgeText: 'Guardiãs', tags: ['guardias', 'as guardias', 'panteao', 'entidades', 'enciclopedia', 'maria padilha', 'rosa caveira', 'guardias.html'] },
         { title: 'Falanges de Pombagira: Nomes, Funções e Hierarquia na Umbanda', desc: 'A complexa arquitetura espiritual, nomes, funções e linhagens rituais na Umbanda por Alexia Melusine', url: 'falanges/', icon: 'fa-solid fa-sitemap', badge: 'badge-destaque', badgeText: 'Guia Especial', tags: ['falanges', 'falanges de pombagira', 'falange', 'hierarquia espiritual', 'nomes de pombagira', 'maria padilha', 'maria mulambo', 'sete saias', 'rosa caveira', 'linhas de umbanda', 'arquitetura espiritual', 'alexia melusine', 'falanges.html', 'falanges/'] },
         { title: 'Crossroads — Portal Bilíngue (ES/EN)', desc: 'Estudos traduzidos em Espanhol e Inglês para preservação global', url: 'crossroads/', icon: 'fa-solid fa-language', badge: 'badge-ecossistema', badgeText: 'Crossroads', tags: ['crossroads', 'bilingue', 'english', 'espanol', 'traducao', 'global', 'crossroads.html'] },
         { title: 'Quiz Arquetípico — Qual é a sua Pombagira?', desc: 'Descubra qual guardiã rege seus caminhos através de análise comportamental', url: 'quiz/', icon: 'fa-solid fa-star-of-life', badge: 'badge-ecossistema', badgeText: 'Quiz', tags: ['quiz', 'teste', 'qual', 'descobrir', 'minha pombagira', 'rege', 'caminhos', 'jogo', 'quiz.html'] },
@@ -6284,9 +6327,9 @@ initLangSwitcher();
         { title: 'Limbo Sonoro — Podcast & Produções de Áudio', desc: 'Episódios, ensaios narrados e produções de áudio por Alexia Melusine', url: 'https://alexiamelusine.com/limbosonoro/', icon: 'fa-solid fa-podcast', badge: 'badge-podcast', badgeText: 'Limbo Sonoro', tags: ['limbo', 'sonoro', 'limbo sonoro', 'podcast', 'audio', 'spotify', 'musica', 'episodio', 'ouvir', 'radioteatro', 'gravacoes', 'narrativa'] },
 
         /* === PODCASTS, COMUNIDADES & MÍDIAS === */
-        { title: 'Podcast Pombagira: Força Revelada — Central Oficial de Áudios', desc: 'Episódios sobre história, arquétipos das 32 guardiãs, fundamentos, orações, pontos cantados e sagrado feminino. Disponível no Spotify, Apple, Amazon, YouTube e Deezer.', url: 'https://pombagiras.com/podcast/', icon: 'fa-solid fa-podcast', badge: 'badge-podcast', badgeText: 'Podcast Oficial', tags: ['podcast', 'podcasts', 'podcast pombagira', 'pombagira forca revelada', 'forca revelada', 'pombagira: forca revelada', 'podcast oficial', 'central de audios', 'audios', 'audio', 'ouvir podcast', 'ouvir episodios', 'episodios', 'canais de distribuicao', 'disponivel em todas as plataformas', 'todas as plataformas', 'plataformas', 'onde ouvir', 'sincronize seus episodios favoritos', 'assine o feed', 'ouvir offline', 'streaming', 'feed sindicado', 'spotify', 'spotify show principal', 'spotify canal 2', 'arquivo estendido', 'apple podcasts', 'ios audio sem perdas', 'amazon music', 'echo e alexa', 'youtube music', 'youtube video', 'deezer', 'hifi', 'castbox', 'comunidade ativa', 'player fm', 'goodpods', 'top rankings', 'fundamentacao e tematicas', 'pilares dos episodios', 'desmistificacao', 'saberes ancestrais', 'pambu ia njila', 'racismo religioso', 'encruzilhadas da vida', 'arquetipos das 32 guardias', '32 guardias', 'maria padilha', 'maria mulambo', 'rosa caveira', 'cigana', 'sete saias', 'maria navalha', 'pontos cantados e rituais', 'pontos cantados', 'oracoes', 'invocacoes', 'banhos de protecao', 'canto cerimonial', 'atabaque', 'autonomia e sagrado feminino', 'sagrado feminino', 'empoderamento', 'perguntas frequentes', 'faq podcast', 'onde posso ouvir o podcast pombagira forca revelada', 'quais assuntos sao abordados no podcast', 'posso ouvir os episodios sem sair do site pombagiras com', 'player embutido', 'https://pombagiras.com/podcast/', 'podcast/', 'pombagiras.com/podcast/'] },
+        { title: 'Podcast Pombagira: Força Revelada — Central Oficial de Áudios', desc: 'Episódios sobre história, arquétipos das 33 guardiãs, fundamentos, orações, pontos cantados e sagrado feminino. Disponível no Spotify, Apple, Amazon, YouTube e Deezer.', url: 'https://pombagiras.com/podcast/', icon: 'fa-solid fa-podcast', badge: 'badge-podcast', badgeText: 'Podcast Oficial', tags: ['podcast', 'podcasts', 'podcast pombagira', 'pombagira forca revelada', 'forca revelada', 'pombagira: forca revelada', 'podcast oficial', 'central de audios', 'audios', 'audio', 'ouvir podcast', 'ouvir episodios', 'episodios', 'canais de distribuicao', 'disponivel em todas as plataformas', 'todas as plataformas', 'plataformas', 'onde ouvir', 'sincronize seus episodios favoritos', 'assine o feed', 'ouvir offline', 'streaming', 'feed sindicado', 'spotify', 'spotify show principal', 'spotify canal 2', 'arquivo estendido', 'apple podcasts', 'ios audio sem perdas', 'amazon music', 'echo e alexa', 'youtube music', 'youtube video', 'deezer', 'hifi', 'castbox', 'comunidade ativa', 'player fm', 'goodpods', 'top rankings', 'fundamentacao e tematicas', 'pilares dos episodios', 'desmistificacao', 'saberes ancestrais', 'pambu ia njila', 'racismo religioso', 'encruzilhadas da vida', 'arquetipos das 33 guardias', '33 guardias', 'maria padilha', 'maria mulambo', 'rosa caveira', 'cigana', 'sete saias', 'maria navalha', 'pontos cantados e rituais', 'pontos cantados', 'oracoes', 'invocacoes', 'banhos de protecao', 'canto cerimonial', 'atabaque', 'autonomia e sagrado feminino', 'sagrado feminino', 'empoderamento', 'perguntas frequentes', 'faq podcast', 'onde posso ouvir o podcast pombagira forca revelada', 'quais assuntos sao abordados no podcast', 'posso ouvir os episodios sem sair do site pombagiras com', 'player embutido', 'https://pombagiras.com/podcast/', 'podcast/', 'pombagiras.com/podcast/'] },
         { title: 'Onde posso ouvir o podcast Pombagira: Força Revelada?', desc: 'Ouça no player embutido do site ou no Spotify, Apple Podcasts, Amazon Music, YouTube Music, Deezer, Castbox e Player FM', url: 'https://pombagiras.com/podcast/#faq', icon: 'fa-solid fa-circle-question', badge: 'badge-podcast', badgeText: 'FAQ Podcast', tags: ['onde posso ouvir o podcast pombagira forca revelada', 'onde posso ouvir o podcast', 'onde ouvir podcast', 'onde ouvir', 'plataformas podcast', 'spotify podcast', 'apple podcast', 'amazon podcast', 'deezer podcast', 'player podcast', 'podcast/'] },
-        { title: 'Quais assuntos são abordados no podcast Pombagira: Força Revelada?', desc: 'História das falanges, arquétipos das 32 guardiãs, orações, banhos, pontos cantados, saberes ancestrais e sagrado feminino', url: 'https://pombagiras.com/podcast/#faq', icon: 'fa-solid fa-circle-question', badge: 'badge-podcast', badgeText: 'FAQ Podcast', tags: ['quais assuntos sao abordados no podcast', 'assuntos do podcast', 'temas do podcast', 'pilares dos episodios', 'conteudo do podcast', 'arquetipos', 'oracoes', 'pontos cantados', 'fundamentos', 'podcast/'] },
+        { title: 'Quais assuntos são abordados no podcast Pombagira: Força Revelada?', desc: 'História das falanges, arquétipos das 33 guardiãs, orações, banhos, pontos cantados, saberes ancestrais e sagrado feminino', url: 'https://pombagiras.com/podcast/#faq', icon: 'fa-solid fa-circle-question', badge: 'badge-podcast', badgeText: 'FAQ Podcast', tags: ['quais assuntos sao abordados no podcast', 'assuntos do podcast', 'temas do podcast', 'pilares dos episodios', 'conteudo do podcast', 'arquetipos', 'oracoes', 'pontos cantados', 'fundamentos', 'podcast/'] },
         { title: 'Posso ouvir os episódios sem sair do site Pombagiras.com?', desc: 'Sim, a página conta com leitores e players nativos incorporados do Spotify e playlists do YouTube para ouvir em tempo real', url: 'https://pombagiras.com/podcast/#ouvir-agora', icon: 'fa-solid fa-headphones', badge: 'badge-podcast', badgeText: 'Player Online', tags: ['posso ouvir os episodios sem sair do site pombagiras com', 'posso ouvir sem sair do site', 'ouvir no site', 'ouvir online', 'player embutido', 'tocar no site', 'ouvir agora', 'spotify no site', 'podcast/'] },
         { title: 'YouTube & YouTube Music — Playlists & Ensaios Visuais', desc: 'Canal oficial @almasdepombagira, documentários e playlists no YouTube Music', url: 'https://youtube.com/playlist?list=PLOGxi6J3K42w', icon: 'fa-brands fa-youtube', badge: 'badge-midia', badgeText: 'YouTube', tags: ['youtube', 'yt', 'playlist', 'youtube music', 'video', 'videos', 'almasdepombagira', 'documentarios', 'aulas', 'musica'] },
 
@@ -6403,6 +6446,7 @@ initLangSwitcher();
         { title: 'O lodo é um lugar de castigo ou de cura — e o que é a decantação?', desc: 'O lodo é lugar de cura, não de castigo: a guardiã protege os espaços, decanta o peso e devolve a água limpa.', url: 'https://pombagiras.com/lodo/#faq', icon: 'fa-solid fa-droplet', badge: 'badge-destaque', badgeText: 'FAQ Lodo', tags: ['lodo castigo ou cura', 'decantacao', 'decantação', 'lodo/'] },
         { title: 'Pombagira Rosa Negra: A Soberana da Calunga, a Rosa que Não Prende Ninguém', desc: 'Estudo documental da Pombagira Rosa Negra por Alexia Melusine: a soberana cantada na calunga, os registros de Curitiba e Cuiabá, a lei de Porto Alegre e a distinção de Rosa Preta e Rosa Caveira.', url: 'https://pombagiras.com/rosa-negra/', icon: 'fa-solid fa-crown', badge: 'badge-destaque', badgeText: 'Guardiã', tags: ['rosa negra', 'pombagira rosa negra', 'soberana da calunga', 'curitiba', 'pai maneco', 'cuiaba', 'cuiabá', 'porto alegre', 'lei 13123', '8 de marco', '8 de março', 'rosa preta', 'rosa caveira', 'calunga', 'amarracao', 'amarração', 'alexia melusine', 'rosa-negra', 'rosa-negra/', 'pombagiras.com/rosa-negra/'] },
         { title: 'Pombagira Madalena: A Cigana de Amarelo e Ouro, Memória Viva dos Terreiros', desc: 'Estudo documental da Pombagira Madalena por Alexia Melusine: a Madá de amarelo e ouro de Planaltina, a cigana cantada em Corumbá e os limites do que as fontes permitem afirmar.', url: 'https://pombagiras.com/madalena/', icon: 'fa-solid fa-sun', badge: 'badge-destaque', badgeText: 'Guardiã', tags: ['madalena', 'maria madalena', 'mada', 'madá', 'pombagira madalena', 'cigana madalena', 'cigana de amarelo e ouro', 'planaltina', 'corumba', 'corumbá', 'terreiro de dona neide', 'mae elenir', 'mãe elenir', 'unb', 'ufms', 'ufjf', 'alexia melusine', 'madalena/', 'pombagiras.com/madalena/'] },
+        { title: 'Pombagira Pavana: A Rainha da Casa, entre Rosas, Trovões e Champanhe', desc: 'Estudo documental da Pombagira Pavana por Alexia Melusine: a rainha da casa de Silsa, celebrada no Carnaval, entre rosas, trovões e champanhe, sem biografia inventada.', url: 'https://pombagiras.com/pavana/', icon: 'fa-solid fa-champagne-glasses', badge: 'badge-destaque', badgeText: 'Guardiã', tags: ['pavana', 'maria pavana', 'pombagira pavana', 'rainha da casa', 'rainha do cabare', 'rainha do cabaré', 'silsa', 'carnaval', 'hortensia caro sanchez', 'hortensia caro sánchez', 'sao paulo', 'são paulo', 'champanhe', 'rosa', 'tridente', 'alexia melusine', 'pavana/', 'pombagiras.com/pavana/'] },
 
         /* === LISTA DAS POMBAGIRAS — DOSSIÊ DOCUMENTAL === */
         { title: 'Lista das Pombagiras: Nomes, Falanges, Tradições e Registros Documentais', desc: 'Dossiê histórico-antropológico sobre Pombagiras conhecidas, difundidas, regionais, raras e de documentação incerta. O que é documentado e o que permanece sem comprovação independente.', url: 'https://pombagiras.com/lista-das-pombagiras/', icon: 'fa-solid fa-scroll', badge: 'badge-destaque', badgeText: 'Dossiê', tags: ['lista das pombagiras', 'lista de pombagiras', 'todas as pombagiras', 'nomes das pombagiras', 'falanges', 'quantas pombagiras existem', 'quais sao as pombagiras', 'dossie', 'dossiê', 'reginaldo prandi', 'marlyse meyer', 'lista completa', 'pombagiras conhecidas', 'pombagiras raras', 'pombagiras documentadas', 'lista-das-pombagiras', 'lista-das-pombagiras/', 'pombagiras.com/lista-das-pombagiras/'] },

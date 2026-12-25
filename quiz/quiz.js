@@ -2,7 +2,7 @@
   'use strict';
 
   // ================= DATA =================
-  // 32 Pombagiras (ids 0-31). Cada entrada: nome, epiteto, foto (CDN ou local),
+  // 33 Pombagiras (ids 0-32). Cada entrada: nome, epiteto, foto (CDN ou local),
   // descricao curta, 3 tags e url da pagina da entidade (botao "Conhecer").
   // As 12 primeiras sao as originais do quiz (inalteradas, so com url a mais).
 
@@ -294,13 +294,22 @@
       desc: 'Acolhe sem se curvar. Dança, canta e guarda quem procura caminho com leveza e firmeza.',
       tags: ['Acolhimento', 'Leveza', 'Liberdade'],
       url: 'https://pombagiras.com/madalena/'
+    },
+    {
+      id: 32,
+      nome: 'Pavana',
+      epiteto: 'A Rainha da Casa',
+      img: '/pavana/pavana-md.webp',
+      desc: 'Chegou no Carnaval e ficou para a vida. Defende quem a procura, sem preço e sem medo.',
+      tags: ['Defesa', 'Festa', 'Memória'],
+      url: 'https://pombagiras.com/pavana/'
     }
   ];
 
   // ================= PERGUNTAS =================
   // 15 perguntas x 4 opcoes. Cada opcao: pid = entidade principal (+2 pontos),
-  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 32
-  // Pombagiras (ids 0-31) — todas alcancaveis e nenhuma domina (2,45% a 3,94%
+  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 33
+  // Pombagiras (ids 0-32) — todas alcancaveis e nenhuma domina (2,63% a 4,16%
   // em 200 mil simulacoes Monte Carlo). As 12 primeiras perguntas mantem o texto
   // original; as 3 ultimas sao novas.
 
@@ -308,7 +317,7 @@
     {
       texto: 'Qual ambiente faz seu poder pulsar mais forte?',
       opcoes: [
-        { t: 'Um salão de luxo, tudo em veludo e ouro', pid: 0, kin: 28 },
+        { t: 'Um salão de luxo, tudo em veludo e ouro', pid: 32, kin: 0 },
         { t: 'Um cemitério ao luar, entre flores murchas', pid: 3, kin: 21 },
         { t: 'Um cruzeiro das almas, entre velas e silêncio', pid: 12, kin: 1 },
         { t: 'Uma encruzilhada de sete caminhos, onde tudo se decide', pid: 13, kin: 25 }
@@ -318,7 +327,7 @@
       texto: 'Como você resolve um problema difícil?',
       opcoes: [
         { t: 'Escondo a dor e sigo protegendo quem eu amo', pid: 1, kin: 12 },
-        { t: 'Espero a noite cair e ajo em silêncio', pid: 4, kin: 19 },
+        { t: 'Espero a noite cair e ajo em silêncio', pid: 4, kin: 0 },
         { t: 'Procuro a brecha que ninguém viu e saio por ela', pid: 20, kin: 7 },
         { t: 'Quebro as amarras, uma por uma, até ficar livre', pid: 22, kin: 30 }
       ]
@@ -346,7 +355,7 @@
       opcoes: [
         { t: 'Guardo segredo e ataco na hora certa', pid: 4, kin: 15 },
         { t: 'Corto o laço na hora, sem perdão', pid: 7, kin: 22 },
-        { t: 'Desapareço na sombra e deixo o resto comigo', pid: 19, kin: 18 },
+        { t: 'Desapareço na sombra e deixo o resto comigo', pid: 19, kin: 14 },
         { t: 'Deixo decantar — o tempo mostra quem é quem', pid: 29, kin: 1 }
       ]
     },
@@ -365,14 +374,14 @@
         { t: 'Livre, misteriosa, sempre de passagem', pid: 6, kin: 24 },
         { t: 'Simples, mas cheia de histórias', pid: 9, kin: 26 },
         { t: 'Leve como o vento, impossível de segurar', pid: 31, kin: 25 },
-        { t: 'Cheia de mistério — ninguém sabe o que ela sabe', pid: 27, kin: 4 }
+        { t: 'Cheia de mistério — ninguém sabe o que ela sabe', pid: 27, kin: 32 }
       ]
     },
     {
       texto: 'Qual seu tipo de festa ideal?',
       opcoes: [
         { t: 'Nenhuma — prefiro resolver as coisas sozinha', pid: 7, kin: 20 },
-        { t: 'Uma festa só à meia-noite, bem exclusiva', pid: 14, kin: 8 },
+        { t: 'Uma festa só à meia-noite, bem exclusiva', pid: 32, kin: 14 },
         { t: 'Uma roda simples com quem realmente importa', pid: 31, kin: 1 },
         { t: 'Uma festa cheia de risadas e travessuras', pid: 10, kin: 25 }
       ]
