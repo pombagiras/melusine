@@ -2,11 +2,11 @@
   'use strict';
 
   // ================= DATA =================
-  // 30 Pombagiras (ids 0-29), NA MESMA ORDEM do quiz e da Carta do Dia.
-  // Cada entrada: nome, epiteto, foto (CDN), descricao curta, 3 tags, url da
+  // 34 Pombagiras (ids 0-33), NA MESMA ORDEM do quiz e da Carta do Dia.
+  // Cada entrada: nome, epiteto, foto (CDN ou local), descricao curta, 3 tags, url da
   // pagina da entidade e as 3 pistas do jogo. As pistas foram retiradas dos
-  // artigos publicados de cada guardiã (verificação 09/12/2026, 30/30 artigos
-  // e 30/30 fotos com HTTP 200). Nenhuma pista contém o nome da guardiã.
+  // artigos publicados de cada guardiã (verificação 25/12/2026, 34/34 artigos
+  // e 34/34 fotos com HTTP 200). Nenhuma pista contém o nome da guardiã.
   // Epiteto, descricao e tags são os do quiz (texto aprovado).
 
   const POMBAGIRAS = [
@@ -429,6 +429,62 @@
         'Decanta o que estava impuro e devolve a água limpa.',
         'Seu momento sagrado é o sábado às 18h, dia de Nanã.'
       ]
+    },
+    {
+      id: 30,
+      nome: 'Rosa Negra',
+      epiteto: 'A Soberana da Calunga',
+      img: '/rosa-negra/rosa-negra-md.webp',
+      desc: 'Reina sem prender ninguém. Desfaz amarras, guarda a dignidade e é luz onde a rosa floresce.',
+      tags: ['Dignidade', 'Liberdade', 'Profundeza'],
+      url: 'https://pombagiras.com/rosa-negra/',
+      pistas: [
+        'Tem um dia só seu no calendário de Porto Alegre: 8 de março, por lei municipal.',
+        'A narrativa que a acompanha fala de uma mulher escravizada na Bahia que se vingou e depois passou a desfazer amarras.',
+        'Não é a Rosa Preta nem a Rosa Caveira: três nomes, três registos diferentes.'
+      ]
+    },
+    {
+      id: 31,
+      nome: 'Madalena',
+      epiteto: 'A Cigana de Amarelo e Ouro',
+      img: '/madalena/madalena-md.webp',
+      desc: 'Acolhe sem se curvar. Dança, canta e guarda quem procura caminho com leveza e firmeza.',
+      tags: ['Acolhimento', 'Leveza', 'Liberdade'],
+      url: 'https://pombagiras.com/madalena/',
+      pistas: [
+        'Em Planaltina chamam-lhe Madá, de vestido amarelo ornamentado e detalhes dourados.',
+        'Em Corumbá é saudada em festa com um ponto que diz: você é meu bem querer.',
+        'O ponto do caixão de veludo não é dela: pertence a Maria Farrapo.'
+      ]
+    },
+    {
+      id: 32,
+      nome: 'Pavana',
+      epiteto: 'A Rainha da Casa',
+      img: '/pavana/pavana-md.webp',
+      desc: 'Chegou no Carnaval e ficou para a vida. Defende quem a procura, sem preço e sem medo.',
+      tags: ['Defesa', 'Festa', 'Memória'],
+      url: 'https://pombagiras.com/pavana/',
+      pistas: [
+        'Manifestou-se pela primeira vez num baile de Carnaval, quando a sua médium tinha doze anos.',
+        'Consultava de duas em duas semanas, sem cobrar dinheiro: champanhe, cigarros e uma rosa bastavam.',
+        'Vestido e turbante vermelhos, rosa e tridente na mão, taça de champanhe rosado.'
+      ]
+    },
+    {
+      id: 33,
+      nome: 'Maléva',
+      epiteto: 'A Guardiã de Capuz',
+      img: '/maleva/maleva-md.webp',
+      desc: 'Presença discreta e firme. Guarda sem alarde, com a luz pequena de quem não se perde.',
+      tags: ['Silêncio', 'Firmeza', 'Mistério'],
+      url: 'https://pombagiras.com/maleva/',
+      pistas: [
+        'É uma das dez Pombagiras cultuadas num terreiro de Bocaiuva, no norte de Minas.',
+        'Uma fotografia de dissertação regista a sua manifestação de roupa longa e escura, com capuz.',
+        'Não tem biografia documentada — e esta enciclopédia recusa-se a inventar uma.'
+      ]
     }
   ];
 
@@ -443,17 +499,19 @@
   const EXCLUIDAS = {
     3: [21],   // Rosa Caveira -> sem Pombagira da Calunga
     26: [12],  // Cacurucaia -> sem Pombagira das Almas
-    25: [22]   // Vento -> sem Pombagira das Correntes
+    25: [22],  // Vento -> sem Pombagira das Correntes
+    30: [3],   // Rosa Negra -> sem Rosa Caveira
+    31: [9]    // Madalena -> sem Maria Farrapo
   };
 
   // ================= LÓGICA DA DATA =================
   // A guardiã do dia é determinística pela data em America/Sao_Paulo:
-  // índice = (dias desde 1970-01-01 + 7) % 30.
-  // O +7 é de propósito: a Carta do Dia usa dias % 30, e sem o desvio as
-  // duas páginas mostrariam a mesma guardiã no mesmo dia — e a Carta
+  // índice = (dias desde 1970-01-01 + 7) % POMBAGIRAS.length.
+  // O +7 é de propósito: a Carta do Dia usa dias % POMBAGIRAS.length, e sem o
+  // desvio as duas páginas mostrariam a mesma guardiã no mesmo dia — e a Carta
   // revela o nome e a foto, o que estragaria o jogo.
-  // Vetores de teste obrigatórios: 2026-11-25 -> 29 -> Pombagira do Lodo;
-  // 2026-11-26 -> 0 -> Maria Padilha.
+  // Vetores de teste (N=34): 2026-12-25 -> (20812 + 7) % 34 = 11 -> Pombagira da Figueira;
+  // 2027-01-13 -> 30 -> Rosa Negra; 2027-01-16 -> 33 -> Maléva.
 
   function dayParts() {
     const fmt = new Intl.DateTimeFormat('pt-BR', {
@@ -470,7 +528,7 @@
   }
 
   function guardianIndex(ano, mes, dia) {
-    return (dayIndex(ano, mes, dia) + 7) % 30;
+    return (dayIndex(ano, mes, dia) + 7) % POMBAGIRAS.length;
   }
 
   function todayGuardian() {
@@ -496,7 +554,7 @@
     const ids = [idx];
     let k = 1;
     while (ids.length < 4) {
-      const cand = (idx + k) % 30;
+      const cand = (idx + k) % POMBAGIRAS.length;
       if (excluidas.indexOf(cand) === -1 && ids.indexOf(cand) === -1) ids.push(cand);
       k++;
     }

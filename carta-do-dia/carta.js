@@ -2,7 +2,7 @@
   'use strict';
 
   // ================= DATA =================
-  // 30 Pombagiras (ids 0-29). Nome, epiteto, foto (CDN), descricao curta,
+  // 34 Pombagiras (ids 0-33). Nome, epiteto, foto (CDN ou local), descricao curta,
   // 3 tags e url da pagina da entidade — EXATAMENTE os mesmos do quiz.js.
   // Só se acrescenta o campo `frase`: a frase do dia aprovada pela Alexia
   // a 25/11/2026. Não reescrever descrições, não trocar fotos, não reordenar.
@@ -37,17 +37,22 @@
     { id: 26, nome: 'Pombagira Cacurucaia', epiteto: 'A Anciã do Cruzeiro', img: 'https://cdn.pombagiras.com/fotos/pombagira_cacurucaia-md.webp', desc: 'A mais velha das guardiãs, com a sabedoria de quem já viu tudo. Quem a escuta, não se perde.', tags: ['Ancestralidade', 'Sabedoria', 'Almas'], url: 'https://pombagiras.com/cacurucaia/', frase: 'Quem escuta os mais velhos, não se perde.' },
     { id: 27, nome: 'Pombagira Mirongueira', epiteto: 'A Guardiã da Mironga', img: 'https://cdn.pombagiras.com/fotos/pombagira_mirongueira-md.webp', desc: 'Desmancha o feitiço antes de ele te tocar. A magia dela é a resposta para a magia dos outros.', tags: ['Magia', 'Mironga', 'Desmanche'], url: 'https://pombagiras.com/mirongueira/', frase: 'O feitiço desmancha-se antes de te tocar.' },
     { id: 28, nome: 'Pombagira Baronesa', epiteto: 'A Guardiã da Nobreza', img: 'https://cdn.pombagiras.com/fotos/pombagira_baronesa-md.webp', desc: 'Resolve com elegância o que os outros resolvem com gritos. As portas abrem-se para ela sem ela precisar de pedir.', tags: ['Nobreza', 'Elegância', 'Diplomacia'], url: 'https://pombagiras.com/baronesa/', frase: 'Resolve com elegância o que outros resolvem com gritos.' },
-    { id: 29, nome: 'Pombagira do Lodo', epiteto: 'A Guardiã da Transmutação', img: 'https://cdn.pombagiras.com/fotos/pombagira_do_lodo-md.webp', desc: 'Tira do lodo o que há de mais puro e cura o que parecia perdido. Onde tudo decanta, ela transforma.', tags: ['Transmutação', 'Cura', 'Limiar'], url: 'https://pombagiras.com/lodo/', frase: 'Do lodo, tira-se o que há de mais puro.' }
+    { id: 29, nome: 'Pombagira do Lodo', epiteto: 'A Guardiã da Transmutação', img: 'https://cdn.pombagiras.com/fotos/pombagira_do_lodo-md.webp', desc: 'Tira do lodo o que há de mais puro e cura o que parecia perdido. Onde tudo decanta, ela transforma.', tags: ['Transmutação', 'Cura', 'Limiar'], url: 'https://pombagiras.com/lodo/', frase: 'Do lodo, tira-se o que há de mais puro.' },
+    { id: 30, nome: 'Rosa Negra', epiteto: 'A Soberana da Calunga', img: '/rosa-negra/rosa-negra-md.webp', desc: 'Reina sem prender ninguém. Desfaz amarras, guarda a dignidade e é luz onde a rosa floresce.', tags: ['Dignidade', 'Liberdade', 'Profundeza'], url: 'https://pombagiras.com/rosa-negra/', frase: 'Hoje, solta o que te prende. Ninguém reina amarrado.' },
+    { id: 31, nome: 'Madalena', epiteto: 'A Cigana de Amarelo e Ouro', img: '/madalena/madalena-md.webp', desc: 'Acolhe sem se curvar. Dança, canta e guarda quem procura caminho com leveza e firmeza.', tags: ['Acolhimento', 'Leveza', 'Liberdade'], url: 'https://pombagiras.com/madalena/', frase: 'Acolhe sem te curvares. Leveza também é firmeza.' },
+    { id: 32, nome: 'Pavana', epiteto: 'A Rainha da Casa', img: '/pavana/pavana-md.webp', desc: 'Chegou no Carnaval e ficou para a vida. Defende quem a procura, sem preço e sem medo.', tags: ['Defesa', 'Festa', 'Memória'], url: 'https://pombagiras.com/pavana/', frase: 'Defende o teu caminho sem preço e sem medo.' },
+    { id: 33, nome: 'Maléva', epiteto: 'A Guardiã de Capuz', img: '/maleva/maleva-md.webp', desc: 'Presença discreta e firme. Guarda sem alarde, com a luz pequena de quem não se perde.', tags: ['Silêncio', 'Firmeza', 'Mistério'], url: 'https://pombagiras.com/maleva/', frase: 'Presença não precisa de explicação para ser verdadeira.' }
   ];
 
   // ================= LÓGICA DA DATA =================
   // A carta é determinística pela data em America/Sao_Paulo.
-  // Índice = dias desde 1970-01-01, módulo 30.
+  // Índice = dias desde 1970-01-01, módulo POMBAGIRAS.length (34).
   // NÃO usar o dia do mês: meses com 28, 29, 30 ou 31 dias NÃO interferem,
   // porque a contagem é contínua. Não há dia vazio, salto ou repetição.
-  // Vetores de teste:
-  //   2026-11-25 -> 20782 dias -> 20782 % 30 = 22 -> Pombagira das Correntes
-  //   2026-11-26 -> 20783 dias -> 20783 % 30 = 23 -> Pombagira da Neblina
+  // Vetores de teste (N=34):
+  //   2026-12-25 -> 20812 dias -> 20812 % 34 = 4 -> Dama da Noite
+  //   2027-01-20 -> 20838 dias -> 20838 % 34 = 30 -> Rosa Negra
+  //   2027-01-23 -> 20841 dias -> 20841 % 34 = 33 -> Maléva
 
   function getTodayParts() {
     const fmt = new Intl.DateTimeFormat('en-CA', {
@@ -64,7 +69,7 @@
   function getTodayIndex() {
     const { y, m, d } = getTodayParts();
     const utcDays = Math.floor(Date.UTC(y, m - 1, d) / 86400000);
-    return utcDays % 30;
+    return utcDays % POMBAGIRAS.length;
   }
 
   function placeholderSVG(nome) {
