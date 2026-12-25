@@ -2,7 +2,7 @@
   'use strict';
 
   // ================= DATA =================
-  // 31 Pombagiras (ids 0-30). Cada entrada: nome, epiteto, foto (CDN ou local),
+  // 32 Pombagiras (ids 0-31). Cada entrada: nome, epiteto, foto (CDN ou local),
   // descricao curta, 3 tags e url da pagina da entidade (botao "Conhecer").
   // As 12 primeiras sao as originais do quiz (inalteradas, so com url a mais).
 
@@ -285,13 +285,22 @@
       desc: 'Reina sem prender ninguém. Desfaz amarras, guarda a dignidade e é luz onde a rosa floresce.',
       tags: ['Dignidade', 'Liberdade', 'Profundeza'],
       url: 'https://pombagiras.com/rosa-negra/'
+    },
+    {
+      id: 31,
+      nome: 'Madalena',
+      epiteto: 'A Cigana de Amarelo e Ouro',
+      img: '/madalena/madalena-md.webp',
+      desc: 'Acolhe sem se curvar. Dança, canta e guarda quem procura caminho com leveza e firmeza.',
+      tags: ['Acolhimento', 'Leveza', 'Liberdade'],
+      url: 'https://pombagiras.com/madalena/'
     }
   ];
 
   // ================= PERGUNTAS =================
   // 15 perguntas x 4 opcoes. Cada opcao: pid = entidade principal (+2 pontos),
-  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 31
-  // Pombagiras (ids 0-30) — todas alcancaveis e nenhuma domina (2,26% a 3,95%
+  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 32
+  // Pombagiras (ids 0-31) — todas alcancaveis e nenhuma domina (2,45% a 3,94%
   // em 200 mil simulacoes Monte Carlo). As 12 primeiras perguntas mantem o texto
   // original; as 3 ultimas sao novas.
 
@@ -301,8 +310,8 @@
       opcoes: [
         { t: 'Um salão de luxo, tudo em veludo e ouro', pid: 0, kin: 28 },
         { t: 'Um cemitério ao luar, entre flores murchas', pid: 3, kin: 21 },
-        { t: 'Um cruzeiro das almas, entre velas e silêncio', pid: 12, kin: 26 },
-        { t: 'Uma encruzilhada de sete caminhos, onde tudo se decide', pid: 13, kin: 24 }
+        { t: 'Um cruzeiro das almas, entre velas e silêncio', pid: 12, kin: 1 },
+        { t: 'Uma encruzilhada de sete caminhos, onde tudo se decide', pid: 13, kin: 25 }
       ]
     },
     {
@@ -355,7 +364,7 @@
       opcoes: [
         { t: 'Livre, misteriosa, sempre de passagem', pid: 6, kin: 24 },
         { t: 'Simples, mas cheia de histórias', pid: 9, kin: 26 },
-        { t: 'Leve como o vento, impossível de segurar', pid: 25, kin: 6 },
+        { t: 'Leve como o vento, impossível de segurar', pid: 31, kin: 25 },
         { t: 'Cheia de mistério — ninguém sabe o que ela sabe', pid: 27, kin: 4 }
       ]
     },
@@ -364,14 +373,14 @@
       opcoes: [
         { t: 'Nenhuma — prefiro resolver as coisas sozinha', pid: 7, kin: 20 },
         { t: 'Uma festa só à meia-noite, bem exclusiva', pid: 14, kin: 8 },
-        { t: 'Uma roda simples com quem realmente importa', pid: 1, kin: 29 },
+        { t: 'Uma roda simples com quem realmente importa', pid: 31, kin: 1 },
         { t: 'Uma festa cheia de risadas e travessuras', pid: 10, kin: 25 }
       ]
     },
     {
       texto: 'O que você não perdoa?',
       opcoes: [
-        { t: 'Falta de respeito com os mais fracos', pid: 8, kin: 12 },
+        { t: 'Falta de respeito com os mais fracos', pid: 8, kin: 31 },
         { t: 'Desrespeito com os antepassados', pid: 11, kin: 27 },
         { t: 'Quem tenta me expor quando eu escolhi me esconder', pid: 23, kin: 5 },
         { t: 'Quem perturba o descanso dos que já partiram', pid: 26, kin: 3 }
