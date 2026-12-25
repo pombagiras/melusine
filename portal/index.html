@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt‑BR">
+<html lang="pt-BR">
 <head>
 
     <!-- Multi-Language Canonical Linkage (SEO hreflangs) -->
@@ -16,6 +16,41 @@
     <!-- Critical CSS & Fonts at the very top of head to prevent render blocking -->
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=2.0.0">
+    <style>
+        /* Cacurucaia Full-Width Horizontal Card on Desktop/Tablet (30 cards + Cacurucaia) */
+        @media (min-width: 768px) {
+            .pombagira-card.card-cacurucaia {
+                grid-column: 1 / -1;
+                flex-direction: row;
+                align-items: stretch;
+                min-height: 300px;
+            }
+            .pombagira-card.card-cacurucaia .card-image-box {
+                width: 320px;
+                min-width: 320px;
+                height: auto;
+                min-height: 300px;
+                border-bottom: none;
+                border-right: 1px solid rgba(255, 255, 255, 0.05);
+                flex-shrink: 0;
+            }
+            .pombagira-card.card-cacurucaia .card-img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center 20%;
+            }
+            .pombagira-card.card-cacurucaia .card-info {
+                justify-content: center;
+                padding: 2rem 2.5rem;
+            }
+            .pombagira-card.card-cacurucaia .card-btn-wrapper {
+                margin-top: 1.5rem;
+                padding-top: 0;
+                max-width: 280px;
+            }
+        }
+    </style>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
@@ -1221,7 +1256,71 @@ function changeLanguage(e, lang) {
                             </div>
                         </div>
 
-                        <!-- 27. Cacurucaia – Senhora do Cruzeiro -->
+                        <!-- 27. Pombagira Rosa Negra -->
+                        <div class="pombagira-card scroll-reveal" data-category="almas">
+                            <div class="card-image-box">
+                                <div class="card-overlay"></div>
+                                <img src="/rosa-negra/rosa-negra-md.webp" alt="Pombagira Rosa Negra" class="card-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Pombagira Rosa Negra</h3>
+                                <span class="card-badge">Calunga &amp; Dignidade</span>
+                                <p class="card-text">Soberana da calunga, a rosa que não prende ninguém.</p>
+                                <div class="card-btn-wrapper">
+                                    <a href="/rosa-negra/" class="card-action-btn" aria-label="Ver Fundamentos de Pombagira Rosa Negra">Ver Fundamentos <span class="btn-arrow">→</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 28. Pombagira Madalena -->
+                        <div class="pombagira-card scroll-reveal" data-category="tradicao">
+                            <div class="card-image-box">
+                                <div class="card-overlay"></div>
+                                <img src="/madalena/madalena-md.webp" alt="Pombagira Madalena" class="card-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Pombagira Madalena</h3>
+                                <span class="card-badge">Cigana &amp; Acolhimento</span>
+                                <p class="card-text">Cigana de amarelo e ouro, acolhe sem se curvar.</p>
+                                <div class="card-btn-wrapper">
+                                    <a href="/madalena/" class="card-action-btn" aria-label="Ver Fundamentos de Pombagira Madalena">Ver Fundamentos <span class="btn-arrow">→</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 29. Pombagira Pavana -->
+                        <div class="pombagira-card scroll-reveal" data-category="encruzilhada">
+                            <div class="card-image-box">
+                                <div class="card-overlay"></div>
+                                <img src="/pavana/pavana-md.webp" alt="Pombagira Pavana" class="card-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Pombagira Pavana</h3>
+                                <span class="card-badge">Rainha da Casa &amp; Memória</span>
+                                <p class="card-text">Rainha da casa, rosa da encruzilhada à meia-noite.</p>
+                                <div class="card-btn-wrapper">
+                                    <a href="/pavana/" class="card-action-btn" aria-label="Ver Fundamentos de Pombagira Pavana">Ver Fundamentos <span class="btn-arrow">→</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 30. Pombagira Maléva -->
+                        <div class="pombagira-card scroll-reveal" data-category="almas">
+                            <div class="card-image-box">
+                                <div class="card-overlay"></div>
+                                <img src="/maleva/maleva-md.webp" alt="Pombagira Maléva" class="card-img" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Pombagira Maléva</h3>
+                                <span class="card-badge">Capuz &amp; Silêncio</span>
+                                <p class="card-text">Guardiã de capuz e silêncio, presença registada.</p>
+                                <div class="card-btn-wrapper">
+                                    <a href="/maleva/" class="card-action-btn" aria-label="Ver Fundamentos de Pombagira Maléva">Ver Fundamentos <span class="btn-arrow">→</span></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 31. Cacurucaia – Senhora do Cruzeiro -->
                         <div class="pombagira-card card-cacurucaia scroll-reveal" data-category="almas">
                             <div class="card-image-box">
                                 <div class="card-overlay"></div>
