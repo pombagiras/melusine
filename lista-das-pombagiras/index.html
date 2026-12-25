@@ -594,10 +594,15 @@
             object-fit: cover;
         }
         .entity-image--portrait {
-            aspect-ratio: 352 / 624;
-            max-width: 440px;
-            margin: 0 auto;
+            aspect-ratio: 1 / 1;
             object-fit: cover;
+            object-position: center 20%;
+        }
+        .entity-image--pos-5 {
+            object-position: center 5%;
+        }
+        .entity-image--pos-top {
+            object-position: center 0%;
         }
         article p a {
             color: var(--gold-light);
@@ -1958,7 +1963,7 @@
             <div class="entity-image-container">
                 <picture>
                     <source type="image/webp" srcset="pavana.webp">
-                    <img class="entity-image entity-image--portrait" src="pavana.jpg" alt="Pombagira Pavana — Acervo Pombagiras.com" width="352" height="624" loading="lazy" decoding="async">
+                    <img class="entity-image entity-image--portrait entity-image--pos-5" src="pavana.jpg" alt="Pombagira Pavana — Acervo Pombagiras.com" width="352" height="624" loading="lazy" decoding="async">
                 </picture>
                 <p class="image-caption">• Estudo de iconografia, memória e tradição oral • Acervo Pombagiras.com</p>
             </div>
@@ -1978,7 +1983,7 @@
             <div class="entity-image-container">
                 <picture>
                     <source type="image/webp" srcset="maleva.webp">
-                    <img class="entity-image entity-image--portrait" src="maleva.jpg" alt="Pombagira Maléva — Acervo Pombagiras.com" width="352" height="624" loading="lazy" decoding="async">
+                    <img class="entity-image entity-image--portrait entity-image--pos-top" src="maleva.jpg" alt="Pombagira Maléva — Acervo Pombagiras.com" width="352" height="624" loading="lazy" decoding="async">
                 </picture>
                 <p class="image-caption">• Estudo de iconografia, memória e tradição oral • Acervo Pombagiras.com</p>
             </div>
