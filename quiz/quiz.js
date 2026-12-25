@@ -2,7 +2,7 @@
   'use strict';
 
   // ================= DATA =================
-  // 33 Pombagiras (ids 0-32). Cada entrada: nome, epiteto, foto (CDN ou local),
+  // 34 Pombagiras (ids 0-33). Cada entrada: nome, epiteto, foto (CDN ou local),
   // descricao curta, 3 tags e url da pagina da entidade (botao "Conhecer").
   // As 12 primeiras sao as originais do quiz (inalteradas, so com url a mais).
 
@@ -303,13 +303,22 @@
       desc: 'Chegou no Carnaval e ficou para a vida. Defende quem a procura, sem preço e sem medo.',
       tags: ['Defesa', 'Festa', 'Memória'],
       url: 'https://pombagiras.com/pavana/'
+    },
+    {
+      id: 33,
+      nome: 'Maléva',
+      epiteto: 'A Guardiã de Capuz',
+      img: '/maleva/maleva-md.webp',
+      desc: 'Presença discreta e firme. Guarda sem alarde, com a luz pequena de quem não se perde.',
+      tags: ['Silêncio', 'Firmeza', 'Mistério'],
+      url: 'https://pombagiras.com/maleva/'
     }
   ];
 
   // ================= PERGUNTAS =================
   // 15 perguntas x 4 opcoes. Cada opcao: pid = entidade principal (+2 pontos),
-  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 33
-  // Pombagiras (ids 0-32) — todas alcancaveis e nenhuma domina (2,63% a 4,16%
+  // kin = entidade parente (+1 ponto). Redistribuicao equilibrada pelas 34
+  // Pombagiras (ids 0-33) — todas alcancaveis e nenhuma domina (2,63% a 3,29%
   // em 200 mil simulacoes Monte Carlo). As 12 primeiras perguntas mantem o texto
   // original; as 3 ultimas sao novas.
 
@@ -380,7 +389,7 @@
     {
       texto: 'Qual seu tipo de festa ideal?',
       opcoes: [
-        { t: 'Nenhuma — prefiro resolver as coisas sozinha', pid: 7, kin: 20 },
+        { t: 'Nenhuma — prefiro resolver as coisas sozinha', pid: 33, kin: 7 },
         { t: 'Uma festa só à meia-noite, bem exclusiva', pid: 32, kin: 14 },
         { t: 'Uma roda simples com quem realmente importa', pid: 31, kin: 1 },
         { t: 'Uma festa cheia de risadas e travessuras', pid: 10, kin: 25 }
@@ -391,7 +400,7 @@
       opcoes: [
         { t: 'Falta de respeito com os mais fracos', pid: 8, kin: 31 },
         { t: 'Desrespeito com os antepassados', pid: 11, kin: 27 },
-        { t: 'Quem tenta me expor quando eu escolhi me esconder', pid: 23, kin: 5 },
+        { t: 'Quem tenta me expor quando eu escolhi me esconder', pid: 33, kin: 23 },
         { t: 'Quem perturba o descanso dos que já partiram', pid: 26, kin: 3 }
       ]
     },
@@ -410,7 +419,7 @@
         { t: 'Encantar todo mundo com um sorriso', pid: 10, kin: 14 },
         { t: 'Dar descanso a quem carrega peso demais', pid: 21, kin: 29 },
         { t: 'Enxergar na sombra o que ninguém mais vê', pid: 19, kin: 4 },
-        { t: 'Acender em mim a chama certa na hora certa', pid: 17, kin: 2 }
+        { t: 'Acender em mim a chama certa na hora certa', pid: 17, kin: 7 }
       ]
     },
     {
@@ -437,13 +446,13 @@
         { t: 'Procuro a brecha que ninguém viu', pid: 20, kin: 7 },
         { t: 'Quebro as amarras, uma por uma', pid: 30, kin: 22 },
         { t: 'Paro na encruzilhada e escolho um caminho novo', pid: 13, kin: 28 },
-        { t: 'Deixo decantar — a resposta sobe sozinha', pid: 29, kin: 9 }
+        { t: 'Deixo decantar — a resposta sobe sozinha', pid: 29, kin: 23 }
       ]
     },
     {
       texto: 'O que os outros procuram em ti quando estão perdidos?',
       opcoes: [
-        { t: 'Uma palavra que atravessa a escuridão', pid: 15, kin: 27 },
+        { t: 'Uma palavra que atravessa a escuridão', pid: 15, kin: 33 },
         { t: 'A calma de quem já viu muita coisa', pid: 26, kin: 16 },
         { t: 'O feitiço certo para desmanchar o que prende', pid: 27, kin: 22 },
         { t: 'A elegância de quem resolve sem gritar', pid: 28, kin: 10 }
