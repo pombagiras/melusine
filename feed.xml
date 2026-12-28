@@ -10,13 +10,23 @@
     <description>Portal de Desmistificação, Antropologia, Arte &amp; Filosofia Ancestral das Guardiãs de Umbanda e Quimbanda.</description>
     <language>pt-BR</language>
     <copyright>© 2026–2027 Pombagiras.com. Todos os direitos reservados.</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 17:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:35:00 GMT</lastBuildDate>
     <atom:link href="https://pombagiras.com/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://cdn.pombagiras.com/assets/favicon-round-512.png</url>
       <title>Pombagiras.com</title>
       <link>https://pombagiras.com/</link>
     </image>
+    <item>
+      <title>Os primeiros registros documentais de Pombagira: música, imprensa e memória nas décadas de 1930 e 1940</title>
+      <link>https://pombagiras.com/primeiros-registros-documentais-pombagira/</link>
+      <guid isPermaLink="true">https://pombagiras.com/primeiros-registros-documentais-pombagira/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:35:00 GMT</pubDate>
+      <dc:creator>Alexia Melusine</dc:creator>
+      <category>História Documental</category>
+      <description>Disco de 78 rpm de 1936, rádio de 1937, notícias policiais de 1938 e Édison Carneiro (1948): os primeiros registros documentais conhecidos de Pombagira no Brasil.</description>
+      <media:content url="https://pombagiras.com/primeiros-registros-documentais-pombagira/capa.jpg" medium="image" type="image/jpeg" width="1672" height="941" />
+    </item>
     <item>
       <title>Outras Pombagiras documentadas: nomes, memórias e identidades preservadas nos terreiros</title>
       <link>https://pombagiras.com/outras-pombagiras-documentadas/</link>
@@ -564,7 +574,7 @@
       <pubDate>Sun, 18 Oct 2026 03:00:00 GMT</pubDate>
       <dc:creator>Alexia Melusine</dc:creator>
       <category>Umbanda e Quimbanda</category>
-      <description>Acervo oficial de Pombagiras.com. Documentação, estudo, 44 representações iconográficas canônicas, 27 tratados individuais, diretório com 93 portais interligados e preservação cultural.</description>
+      <description>Acervo oficial de Pombagiras.com. Documentação, estudo, 44 representações iconográficas canônicas, 27 tratados individuais, diretório com 94 portais interligados e preservação cultural.</description>
       <media:content url="https://cdn.pombagiras.com/PODCAST/Acervo%20das%20Pombagiras_%20Arquivo%20em%20Chamas.png" medium="image" />
     </item>
     <item>
@@ -574,7 +584,7 @@
       <pubDate>Sat, 17 Oct 2026 13:00:00 GMT</pubDate>
       <dc:creator>Alexia Melusine</dc:creator>
       <category>Umbanda e Quimbanda</category>
-      <description>Enciclopédia digital independente sobre Pombagiras na Umbanda, Quimbanda e Jurema. 98% texto documental, antropologia, tradição oral, glossário regional, 34 guardiãs e 97 portais interligados por Alexia Melusine.</description>
+      <description>Enciclopédia digital independente sobre Pombagiras na Umbanda, Quimbanda e Jurema. 98% texto documental, antropologia, tradição oral, glossário regional, 34 guardiãs e 98 portais interligados por Alexia Melusine.</description>
       <media:content url="https://cdn.pombagiras.com/PODCAST/Enciclop%C3%A9dia%20das%20Pombagiras%20nos%20Arquivos.png" medium="image" />
     </item>
     <item>
