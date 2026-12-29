@@ -698,6 +698,103 @@
             line-height: 1.75;
         }
 
+        /* Mural da Encruzilhada */
+        .mural-section {
+            margin-bottom: 2.5rem;
+            scroll-margin-top: 1.5rem;
+        }
+
+        .mural-header {
+            margin-bottom: 1.35rem;
+        }
+
+        .mural-header h2 {
+            font-family: var(--ff-display);
+            font-size: clamp(1.5rem, 5vw, 2rem);
+            color: var(--gold-light);
+            line-height: 1.25;
+            margin-bottom: 0.6rem;
+        }
+
+        .mural-intro {
+            font-size: 0.98rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+        }
+
+        .mural-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .mural-card {
+            background: linear-gradient(155deg, rgba(28, 14, 20, 0.9) 0%, rgba(19, 11, 15, 0.92) 100%);
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            border-radius: 16px;
+            padding: 1.45rem 1.2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+        }
+
+        .mural-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .mural-tag {
+            font-family: var(--ff-mono);
+            font-size: 0.74rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--gold-light);
+            background: rgba(197, 160, 89, 0.12);
+            border: 1px solid rgba(197, 160, 89, 0.3);
+            padding: 0.28rem 0.7rem;
+            border-radius: 999px;
+        }
+
+        .mural-rose {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            color: var(--gold);
+            opacity: 0.85;
+        }
+
+        .mural-card h3 {
+            font-family: var(--ff-display);
+            font-size: clamp(1.3rem, 4.6vw, 1.65rem);
+            font-weight: 600;
+            color: var(--gold-light);
+            line-height: 1.3;
+            margin-bottom: 1.15rem;
+        }
+
+        .mural-card-body p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.78;
+            margin-bottom: 1rem;
+        }
+
+        .mural-card-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        .mural-card-sig {
+            margin-top: 1.35rem;
+            padding-top: 0.95rem;
+            border-top: 1px solid rgba(197, 160, 89, 0.18);
+            font-style: italic;
+            font-size: 0.96rem;
+            color: var(--gold-light);
+            line-height: 1.5;
+        }
+
         /* Community Block */
         .community-box {
             background: rgba(14, 8, 12, 0.85);
@@ -901,6 +998,10 @@
                 padding: 2rem 2rem;
             }
 
+            .mural-card {
+                padding: 2rem 2.1rem;
+            }
+
             .community-box {
                 padding: 1.8rem 2rem;
             }
@@ -1069,6 +1170,69 @@
             <!-- Tela de Sucesso -->
             <section id="form-success" class="success-box" role="status" aria-live="polite" tabindex="-1" hidden>
                 <p>Obrigada. Sua contribuição chegou e será lida com calma, uma vez por semana. Nem toda contribuição vira matéria ou mural, e nem toda mensagem recebe resposta — mas toda ela é lida com respeito. Axé, Mojubá, Lebarás.</p>
+            </section>
+
+            <!-- Mural da Encruzilhada (curado e estático — sem leitura pública da tabela contribuicoes) -->
+            <section id="mural" class="mural-section" aria-labelledby="titulo-mural">
+                <div class="mural-header">
+                    <h2 id="titulo-mural">Mural da Encruzilhada</h2>
+                    <p class="mural-intro">Vozes de quem passou por aqui e autorizou partilhar. Cada cartão foi lido com calma e aprovado antes de entrar — nada aparece sozinho, e nenhuma reclamação ou recado privado vem para o mural.</p>
+                </div>
+
+                <div class="mural-list">
+                    <article class="mural-card">
+                        <div class="mural-card-top">
+                            <span class="mural-tag">RELATO INAUGURAL</span>
+                            <svg class="mural-rose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <path d="M12 13v9"/>
+                                <path d="M12 17.5c-2.2-.2-3.8-1.4-4.2-3.2 2 .1 3.4 1.1 4.2 3.2Z"/>
+                                <path d="M12 15.8c2-.2 3.5-1.3 3.9-2.9-1.8.1-3.1 1-3.9 2.9Z"/>
+                                <path d="M12 3.2c2.5 0 4.6 1.8 4.6 4.4 0 3.1-2.2 5.4-4.6 5.4s-4.6-2.3-4.6-5.4c0-2.6 2.1-4.4 4.6-4.4Z"/>
+                                <path d="M9.6 6.2c.6 1.1 1.6 1.6 2.4 1.6 1 0 1.9-.6 2.4-1.6"/>
+                                <path d="M9.2 8.4c.8.9 1.8 1.3 2.8 1.3s2-.4 2.8-1.3"/>
+                            </svg>
+                        </div>
+                        <h3>A primeira rosa desta encruzilhada</h3>
+                        <div class="mural-card-body">
+                            <p>Hoje eu deixo aqui a primeira rosa.</p>
+                            <p>Não tenho palavras arrumadas para dizer o tamanho da minha gratidão às Pombagiras. O que eu sinto não cabe numa frase: é sentimento, é energia, é vibração. É estar viva na presença delas.</p>
+                            <p>Elas nunca me exigiram nada. Não me pediram dinheiro, não me prometeram atalhos, não me cobraram ser outra pessoa. O que recebi foi conhecimento, discernimento, alegria e força — e um amor que não se compra, porque nasce do coração.</p>
+                            <p>É por isso que este lugar existe. Para que o conhecimento correto chegue a quem procura, com respeito e sem medo. Para desmistificar, com verdade e com ternura: Pombagiras não são demônios, e nunca foram. São guardiãs de uma memória que merece ser preservada, estudada e honrada.</p>
+                            <p>Se um dia uma única pessoa chegar aqui procurando, e encontrar acolhimento em vez de preconceito, tudo já terá valido a pena.</p>
+                            <p>Que esta encruzilhada receba muitas vozes, muitas memórias e muitas rosas.</p>
+                            <p>Laroyê. Axé.</p>
+                        </div>
+                        <p class="mural-card-sig">Alexia Melusine · <time datetime="2026-12-29">29 de dezembro de 2026</time></p>
+                    </article>
+
+                    <!--
+                    REGRA DO MURAL:
+                    - Cartão novo entra sempre logo depois do cartão inaugural (que fica sempre primeiro).
+                    - Publicar só depois de marcar status = 'aprovada-mural' na tabela contribuicoes e com aprovação da Alexia.
+                    - Nunca publicar e-mail de contribuinte.
+                    - Usar "Contribuição anônima" se anonimo = true.
+
+                    MOLDE PARA PRÓXIMOS CARTÕES:
+                    <article class="mural-card">
+                        <div class="mural-card-top">
+                            <span class="mural-tag">ETIQUETA</span>
+                            <svg class="mural-rose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                                <path d="M12 13v9"/>
+                                <path d="M12 17.5c-2.2-.2-3.8-1.4-4.2-3.2 2 .1 3.4 1.1 4.2 3.2Z"/>
+                                <path d="M12 15.8c2-.2 3.5-1.3 3.9-2.9-1.8.1-3.1 1-3.9 2.9Z"/>
+                                <path d="M12 3.2c2.5 0 4.6 1.8 4.6 4.4 0 3.1-2.2 5.4-4.6 5.4s-4.6-2.3-4.6-5.4c0-2.6 2.1-4.4 4.6-4.4Z"/>
+                                <path d="M9.6 6.2c.6 1.1 1.6 1.6 2.4 1.6 1 0 1.9-.6 2.4-1.6"/>
+                                <path d="M9.2 8.4c.8.9 1.8 1.3 2.8 1.3s2-.4 2.8-1.3"/>
+                            </svg>
+                        </div>
+                        <h3>Título do cartão</h3>
+                        <div class="mural-card-body">
+                            <p>Parágrafo do relato aprovado.</p>
+                        </div>
+                        <p class="mural-card-sig">Nome ou Contribuição anônima · <time datetime="AAAA-MM-DD">DD de mês de AAAA</time></p>
+                    </article>
+                    -->
+                </div>
             </section>
 
             <!-- Bloco de Encontro -->
