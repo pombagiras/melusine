@@ -1781,3 +1781,66 @@ footer[role="contentinfo"] a:hover {
     gap: 8px;
   }
 }
+
+/* ================= CONVITE DISCRETO ENCRUZILHADA (APENAS NO RESULTADO) ================= */
+
+.result-contribute-box {
+  max-width: 720px;
+  width: 100%;
+  margin: 26px 0 6px;
+  padding: 20px 22px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(197, 160, 89, 0.24);
+  border-radius: 10px;
+  text-align: left;
+}
+
+.result-contribute-title {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--gold-light);
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.result-contribute-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 0 16px;
+}
+
+.result-contribute-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(197, 160, 89, 0.45);
+  background: transparent;
+  color: var(--gold-light);
+  font-size: 0.94rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.result-contribute-btn:hover,
+.result-contribute-btn:focus-visible {
+  background: rgba(197, 160, 89, 0.12);
+  border-color: var(--gold-light);
+  color: var(--creme);
+}
+
+@media (max-width: 640px) {
+  .result-contribute-box {
+    padding: 16px 18px;
+  }
+
+  .result-contribute-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
