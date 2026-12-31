@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
@@ -359,7 +359,7 @@
   <style>
     :root {
       --cream: #f7ead0;
-      --cream-dim: #cdbb9a;
+      --cream-dim: #d6c5a7;
       --brass: #cba56c;
       --brass-light: #f1d3a0;
       --slate: #2b2930;
@@ -367,8 +367,8 @@
       --oxblood: #5e101d;
       --wine: #9f1837;
       --violet: #4e235e;
-      --glass: rgba(34, 25, 30, .53);
-      --line: rgba(243, 210, 158, .23);
+      --glass: rgba(34, 25, 30, .62);
+      --line: rgba(243, 210, 158, .24);
       color-scheme: dark;
     }
 
@@ -389,72 +389,177 @@
     }
 
     button, a { font: inherit; }
-    button { -webkit-appearance: none; }
+    button { -webkit-appearance: none; appearance: none; }
+    button:focus-visible, a:focus-visible {
+      outline: 2px solid var(--brass-light);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
 
     .page {
       width: min(100%, 520px);
       min-height: 100dvh;
       margin: auto;
-      padding: max(20px, env(safe-area-inset-top)) 18px max(28px, env(safe-area-inset-bottom));
+      padding: max(20px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
       display: flex;
       flex-direction: column;
     }
 
-    .masthead { display: flex; align-items: center; justify-content: space-between; margin: 3px 5px 22px; }
-    .brand { display: flex; gap: 10px; align-items: center; color: var(--cream); text-decoration: none; }
+    .masthead { display: flex; align-items: center; justify-content: space-between; margin: 3px 4px 20px; }
+    .brand { display: flex; gap: 10px; align-items: center; color: var(--cream); text-decoration: none; border-radius: 10px; }
     .brand-logo { width: 30px; height: 30px; object-fit: contain; }
-    .brand-mark { width: 30px; height: 30px; position: relative; display: grid; place-items: center; color: var(--brass-light); }
-    .brand-mark::before { content: ''; position: absolute; inset: 1px; border: 1px solid var(--brass); transform: rotate(45deg); border-radius: 7px; }
-    .brand-mark span { font-family: Fraunces, serif; font-size: 17px; position: relative; }
     .brand-title { font-family: Fraunces, serif; font-weight: 600; letter-spacing: -.035em; font-size: 17px; }
     .brand-title small { display: block; font: 600 9px/1 Geist, sans-serif; color: var(--cream-dim); letter-spacing: .19em; margin-top: 3px; text-transform: uppercase; }
-    .reading-number { color: var(--cream-dim); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
 
-    .intro { margin: 0 5px 20px; }
+    .intro { margin: 0 4px 18px; }
     .eyebrow { color: var(--brass); font-size: 10px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
     h1 { font: 600 clamp(32px, 9vw, 47px)/.98 Fraunces, Georgia, serif; letter-spacing: -.055em; margin: 9px 0 9px; max-width: 9ch; }
-    .intro p { color: var(--cream-dim); font-size: 13px; line-height: 1.55; margin: 0; max-width: 33ch; }
+    .intro p { color: var(--cream-dim); font-size: 13.5px; line-height: 1.55; margin: 0; max-width: 34ch; }
+
+    .intentions { margin: 0 4px 16px; }
+    .intentions-label {
+      margin: 0 0 9px;
+      color: var(--cream-dim);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .intentions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 420px) {
+      .intentions-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .intention-btn {
+      min-height: 48px;
+      padding: 0 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(243, 210, 158, .22);
+      background: rgba(24, 15, 20, .72);
+      color: var(--cream);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      cursor: pointer;
+      transition: background .2s ease, border-color .2s ease, color .2s ease, transform .15s ease;
+    }
+    .intention-btn:hover {
+      border-color: rgba(241, 211, 160, .48);
+      background: rgba(42, 24, 32, .85);
+    }
+    .intention-btn:active { transform: scale(.98); }
+    .intention-btn[aria-pressed="true"] {
+      color: #1c120d;
+      border-color: var(--brass-light);
+      background: linear-gradient(135deg, #f0cf96, #c69253);
+      box-shadow: 0 6px 18px rgba(198, 146, 83, .22);
+    }
+
+    .daily-shortcut {
+      margin: 0 4px 12px;
+      display: flex;
+      justify-content: flex-start;
+    }
+    .daily-shortcut[hidden] { display: none; }
+    .daily-shortcut-btn {
+      min-height: 40px;
+      padding: 0 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(241, 211, 160, .38);
+      background: rgba(38, 22, 26, .68);
+      color: var(--brass-light);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color .2s ease, background .2s ease;
+    }
+    .daily-shortcut-btn:hover {
+      border-color: var(--brass-light);
+      background: rgba(60, 32, 36, .8);
+    }
 
     .oracle-scene {
       perspective: 1800px;
-      min-height: min(590px, 67dvh);
       position: relative;
     }
     .oracle-card {
       isolation: isolate;
-      position: absolute;
-      inset: 0;
+      display: grid;
       width: 100%;
-      height: 100%;
       transform-style: preserve-3d;
     }
     .card-face {
-      position: absolute;
-      inset: 0;
+      grid-area: 1 / 1;
+      position: relative;
       overflow: hidden;
       border: 1px solid var(--line);
-      border-radius: 28px;
+      border-radius: 26px;
       background: #1a1015;
       box-shadow: 0 24px 60px rgba(0, 0, 0, .54), inset 0 1px 0 rgba(255,255,255,.1);
-      transition: border-color .5s ease, box-shadow .5s ease, transform 1s cubic-bezier(.2,.78,.12,1), opacity .58s ease;
+      transition: border-color .45s ease, box-shadow .45s ease, transform .9s cubic-bezier(.2,.78,.12,1), opacity .52s ease;
       -webkit-backface-visibility: hidden;
       backface-visibility: hidden;
       transform-style: preserve-3d;
     }
-    .card-face::before { content: ''; position: absolute; inset: 0; z-index: 7; pointer-events: none; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255,255,255,.045), inset 0 -75px 90px rgba(0,0,0,.34); }
+    .card-face::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+      border-radius: inherit;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.045), inset 0 -64px 80px rgba(0,0,0,.32);
+    }
     /* As faces entram e saem em 3D sem expor o verso espelhado em navegadores móveis. */
-    .card-front { z-index: 2; transform-origin: 0 50%; }
-    .card-back { z-index: 1; opacity: 0; pointer-events: none; transform: rotateY(-88deg); transform-origin: 100% 50%; }
+    .card-front { z-index: 2; transform-origin: 0 50%; min-height: 600px; }
+    .card-back {
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 600px;
+      opacity: 0;
+      pointer-events: none;
+      transform: rotateY(-88deg);
+      transform-origin: 100% 50%;
+    }
     .oracle-card.is-revealed .card-front { opacity: 0; pointer-events: none; transform: rotateY(88deg); }
     .oracle-card.is-revealed .card-back { z-index: 3; opacity: 1; pointer-events: auto; transform: rotateY(0); }
-    .oracle-card.is-lit .card-back { border-color: rgba(242, 153, 62, .65); box-shadow: 0 18px 72px rgba(123, 15, 25, .36), 0 0 60px rgba(223, 61, 23, .12), inset 0 1px 0 rgba(255,255,255,.12); }
+
+    @keyframes emberBorderPulse {
+      0% {
+        border-color: rgba(242, 165, 74, .58);
+        box-shadow: 0 20px 62px rgba(132, 22, 24, .34), 0 0 26px rgba(235, 118, 34, .18), inset 0 0 18px rgba(242, 148, 52, .12);
+      }
+      100% {
+        border-color: rgba(255, 198, 108, .88);
+        box-shadow: 0 22px 72px rgba(158, 32, 22, .42), 0 0 42px rgba(255, 152, 48, .28), inset 0 0 26px rgba(255, 186, 88, .18);
+      }
+    }
+    .oracle-card.is-lit .card-back {
+      border-color: rgba(255, 190, 96, .78);
+      animation: emberBorderPulse 3.2s ease-in-out infinite alternate;
+    }
 
     .card-front {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
       justify-content: flex-end;
-      padding: 31px 28px;
+      padding: 28px 24px;
       color: var(--cream);
       text-align: left;
       cursor: pointer;
@@ -463,117 +568,430 @@
         radial-gradient(ellipse 50% 45% at 4% 100%, rgba(91, 41, 99, .33), transparent 74%),
         linear-gradient(135deg, #211117, #0d090c 72%);
     }
-    .card-front::after { content: ''; position: absolute; width: 140%; aspect-ratio: 1; top: -59%; right: -68%; border: 1px solid rgba(235,198,142,.24); border-radius: 50%; box-shadow: 0 0 0 23px rgba(235,198,142,.035), 0 0 0 64px rgba(235,198,142,.025); }
+    .card-front::after { content: ''; position: absolute; width: 140%; aspect-ratio: 1; top: -59%; right: -68%; border: 1px solid rgba(235,198,142,.24); border-radius: 50%; box-shadow: 0 0 0 23px rgba(235,198,142,.035), 0 0 0 64px rgba(235,198,142,.025); pointer-events: none; }
     .front-mark { position: relative; z-index: 1; display: grid; width: 51px; height: 51px; margin-bottom: auto; border: 1px solid rgba(241,211,160,.5); border-radius: 50%; place-items: center; color: var(--brass-light); font: 600 26px Fraunces, serif; box-shadow: inset 0 0 22px rgba(241,211,160,.08); }
     .front-mark-logo { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
     .front-copy { position: relative; z-index: 1; max-width: 31ch; }
     .front-kicker { margin: 0 0 13px; color: var(--brass); font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
-    .front-title { margin: 0; font: 600 clamp(35px, 9vw, 48px)/.98 Fraunces, Georgia, serif; letter-spacing: -.06em; }
+    .front-title { margin: 0; font: 600 clamp(34px, 9vw, 48px)/.98 Fraunces, Georgia, serif; letter-spacing: -.06em; }
     .front-text { margin: 15px 0 22px; color: var(--cream-dim); font-size: 14px; line-height: 1.52; }
-    .reveal-hint { display: inline-flex; align-items: center; gap: 9px; color: var(--cream); font-size: 10px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+    .reveal-hint { display: inline-flex; align-items: center; gap: 9px; color: var(--cream); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
     .reveal-hint span { display: grid; width: 24px; height: 24px; border: 1px solid rgba(241,211,160,.42); border-radius: 50%; place-items: center; color: var(--brass-light); font-size: 15px; animation: invite 2.3s ease-in-out infinite; }
     @keyframes invite { 50% { transform: translateY(4px); box-shadow: 0 4px 16px rgba(224,174,98,.17); } }
 
-    .portrait { position: absolute; z-index: 0; inset: 0; background-position: 68% center; background-size: cover; filter: saturate(.8) contrast(1.05); transform: scale(1.03); transition: transform 1.1s cubic-bezier(.2,.65,.15,1), filter .7s ease, opacity .7s ease; }
-    .portrait::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,8,11,.91) 0%, rgba(14,8,11,.55) 43%, rgba(14,8,11,.08) 100%), linear-gradient(0deg, rgba(9,6,8,.86), transparent 48%); }
-    .oracle-card.is-lit .portrait { transform: scale(1.1); filter: saturate(1.08) contrast(1.1) brightness(.92); }
-    .oracle-card.is-lit .portrait::after { background: linear-gradient(0deg, rgba(9,6,8,.25), transparent 55%); }
+    .portrait {
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      background-position: center 16%;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: saturate(.88) contrast(1.04);
+      transform: scale(1.02);
+      transition: transform 1s cubic-bezier(.2,.65,.15,1), filter .6s ease;
+    }
+    .portrait::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(13,8,11,.38) 0%, rgba(13,8,11,.04) 24%, rgba(13,8,11,.14) 44%, rgba(12,7,10,.82) 72%, rgba(9,5,8,.96) 100%);
+    }
+    .oracle-card.is-lit .portrait { transform: scale(1.05); filter: saturate(1.04) contrast(1.07); }
 
-    .ambient { position: absolute; inset: -25%; z-index: 1; pointer-events: none; opacity: .55; background: conic-gradient(from 210deg at 68% 45%, transparent, rgba(154, 30, 65, .12), transparent 25%, rgba(205, 165, 108, .08), transparent 52%); animation: aura 16s linear infinite; }
+    .ambient {
+      position: absolute;
+      inset: -25%;
+      z-index: 1;
+      pointer-events: none;
+      opacity: .4;
+      background: conic-gradient(from 210deg at 68% 45%, transparent, rgba(154, 30, 65, .12), transparent 25%, rgba(205, 165, 108, .08), transparent 52%);
+      animation: aura 18s linear infinite;
+    }
     @keyframes aura { to { transform: rotate(1turn); } }
 
-    .glass-panel {
-      position: absolute; z-index: 3; left: 12px; right: 12px; bottom: 12px;
-      padding: 18px 17px 16px; border: 1px solid rgba(255,255,255,.11); border-radius: 20px;
-      background: linear-gradient(135deg, rgba(65,53,59,.6), rgba(23,14,20,.5));
-      box-shadow: 0 12px 32px rgba(0,0,0,.24), inset 0 1px rgba(255,255,255,.09);
-      backdrop-filter: blur(17px) saturate(135%); -webkit-backdrop-filter: blur(17px) saturate(135%);
+    .fire-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 4;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .45s ease;
+      mix-blend-mode: screen;
     }
-    .glass-panel::before { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: linear-gradient(112deg, rgba(255,255,255,.1), transparent 30%); }
-    .identity { position: relative; padding-right: 30px; }
-    .entity-kind { margin: 0 0 5px; color: var(--brass-light); font-size: 9px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
-    .entity-name { margin: 0; font: 600 clamp(28px, 7.5vw, 37px)/1 Fraunces, Georgia, serif; letter-spacing: -.055em; text-wrap: balance; }
-    .entity-arch { color: #dbc9af; font-size: 11px; margin-top: 7px; }
-    .reading { position: relative; margin: 17px 0 14px; color: #f1e4ce; font-size: 13px; line-height: 1.5; max-width: 34ch; }
-    .quote { position: relative; margin: 0 0 16px; padding-left: 11px; color: var(--cream-dim); border-left: 1px solid var(--brass); font: italic 12px/1.4 Fraunces, Georgia, serif; }
+    .oracle-card.is-lit .fire-canvas { opacity: 1; }
 
-    .card-top { position: absolute; z-index: 3; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 17px 17px 0; pointer-events: none; }
-    .seal, .lit-status { padding: 7px 9px; border: 1px solid rgba(241,211,160,.19); border-radius: 999px; background: rgba(10,6,8,.28); backdrop-filter: blur(8px); color: var(--cream-dim); font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
-    .lit-status { display: none; color: #ffdd9d; border-color: rgba(255,171,69,.4); }
-    .oracle-card.is-lit .lit-status { display: block; animation: statusIn .5s ease both; }
-    @keyframes statusIn { from { opacity: 0; transform: translateY(-5px); } }
-    .oracle-card.is-lit .glass-panel, .oracle-card.is-lit .card-top { opacity: 0; transform: translateY(22px); pointer-events: none; transition: opacity .55s ease, transform .65s ease; }
-    .oracle-card.is-lit .card-top { transform: translateY(-12px); }
+    .card-top {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 15px 15px 0;
+      pointer-events: none;
+    }
+    .top-badges-right {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+    .seal, .intention-badge, .lit-status {
+      padding: 6px 10px;
+      border: 1px solid rgba(241,211,160,.24);
+      border-radius: 999px;
+      background: rgba(12,7,10,.52);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: var(--cream);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    .seal.is-daily {
+      color: #ffe3a8;
+      border-color: rgba(241, 211, 160, .58);
+      background: rgba(74, 34, 18, .68);
+    }
+    .intention-badge {
+      color: #f3d7a7;
+      border-color: rgba(203, 165, 108, .48);
+    }
+    .intention-badge[hidden] { display: none; }
+    .lit-status {
+      display: none;
+      color: #ffe09e;
+      border-color: rgba(255,176,74,.58);
+      background: rgba(98, 28, 16, .66);
+    }
+    .oracle-card.is-lit .lit-status { display: inline-flex; animation: statusIn .4s ease both; }
+    @keyframes statusIn { from { opacity: 0; transform: translateY(-4px); } }
 
-    .actions { position: relative; display: grid; grid-template-columns: 1fr 1.15fr; gap: 9px; }
+    .portrait-window {
+      flex: 1 0 auto;
+      min-height: 215px;
+      pointer-events: none;
+    }
+
+    .glass-panel {
+      position: relative;
+      z-index: 3;
+      margin: 0 10px 10px;
+      padding: 16px 14px 14px;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgba(44,30,36,.78), rgba(18,11,16,.84));
+      box-shadow: 0 12px 32px rgba(0,0,0,.32), inset 0 1px rgba(255,255,255,.09);
+      backdrop-filter: blur(16px) saturate(130%);
+      -webkit-backdrop-filter: blur(16px) saturate(130%);
+    }
+    .glass-panel::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background: linear-gradient(112deg, rgba(255,255,255,.08), transparent 32%);
+    }
+    .identity { position: relative; }
+    .entity-kind { margin: 0 0 4px; color: var(--brass-light); font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .entity-name { margin: 0; font: 600 clamp(27px, 7.2vw, 36px)/1.02 Fraunces, Georgia, serif; letter-spacing: -.048em; text-wrap: balance; }
+    .entity-arch { color: #e2cfb2; font-size: 12px; margin-top: 5px; }
+    .reading { position: relative; margin: 13px 0 11px; color: #f4e8d4; font-size: 13.5px; line-height: 1.5; }
+    .quote { position: relative; margin: 0 0 14px; padding-left: 11px; color: var(--cream-dim); border-left: 2px solid var(--brass); font: italic 13px/1.45 Fraunces, Georgia, serif; }
+
+    .actions {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
     .action {
-      min-height: 45px; display: inline-flex; justify-content: center; align-items: center; gap: 7px;
-      border-radius: 12px; padding: 0 11px; text-decoration: none; cursor: pointer;
-      font-size: 10px; font-weight: 700; letter-spacing: .075em; text-transform: uppercase;
-      transition: transform .2s ease, filter .2s ease, background .3s ease, border-color .3s ease;
+      min-height: 46px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      border-radius: 11px;
+      padding: 6px 8px;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      line-height: 1.2;
+      transition: transform .16s ease, filter .2s ease, background .25s ease, border-color .25s ease;
     }
     .action:active { transform: scale(.97); }
-    .site-link { color: #1a1111; background: linear-gradient(135deg, #e7c48a, #b9894e); box-shadow: 0 8px 20px rgba(183,127,54,.18); }
-    .candle-button { color: var(--cream); border: 1px solid rgba(246,223,187,.25); background: rgba(12,7,10,.32); }
-    .candle-button[aria-pressed="true"] { color: #ffe4b3; border-color: rgba(255,167,64,.68); background: rgba(134,32,18,.35); }
-    .candle-icon { width: 14px; height: 17px; position: relative; display: inline-block; border-radius: 3px 3px 5px 5px; background: linear-gradient(90deg, #907451, #f0cf96 48%, #9c7951); box-shadow: inset 1px 0 rgba(255,255,255,.3); }
-    .candle-icon::before { content: ''; position: absolute; width: 4px; height: 7px; left: 5px; top: -8px; border-radius: 70% 30% 65% 35%; background: #ffbd49; transform: rotate(45deg); opacity: .15; }
-    .candle-button[aria-pressed="true"] .candle-icon::before { opacity: 1; box-shadow: 0 -1px 8px 3px #ff542d, 0 -3px 16px 6px rgba(255,87,32,.48); animation: flameTiny .6s ease-in-out infinite alternate; }
-    @keyframes flameTiny { to { transform: rotate(34deg) translate(1px, -1px) scale(1.15,.88); } }
-
-    .fire { position: absolute; z-index: 2; inset: 0; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .65s ease; mix-blend-mode: screen; will-change: opacity; transform: translateZ(0); }
-    .oracle-card.is-lit .fire { opacity: 1; }
-    .fire-glow { position: absolute; inset: 8% -20% -5%; background: radial-gradient(ellipse at 50% 100%, rgba(255,79,23,.78), rgba(224,29,13,.3) 25%, rgba(109,17,27,.1) 46%, transparent 70%); filter: blur(8px); animation: glow 1.5s ease-in-out infinite alternate; will-change: transform, opacity; transform: translateZ(0); }
-    @keyframes glow { to { transform: scale(1.1, 1.05) translateZ(0); opacity: .74; } }
-    .flame {
-      position: absolute;
-      bottom: -12%;
-      width: 31%;
-      height: 58%;
-      border-radius: 50% 50% 38% 38%;
-      transform-origin: 50% 100%;
-      background: radial-gradient(ellipse at 50% 74%, #fff7bd 0 8%, #ffc141 18%, #ff6425 45%, rgba(192,21,14,.16) 68%, transparent 72%);
-      filter: blur(.2px);
-      animation: flame 1.1s ease-in-out infinite alternate;
-      will-change: transform, border-radius;
-      --rot: 0deg;
-      --scX: 1;
-      --scY: 1;
-      transform: rotate(var(--rot)) scale(var(--scX), var(--scY)) translateZ(0);
+    .action[hidden] { display: none; }
+    .guardian-link {
+      color: #1a1111;
+      background: linear-gradient(135deg, #e7c48a, #b9894e);
+      border: 1px solid rgba(241, 211, 160, .45);
+      box-shadow: 0 6px 18px rgba(183,127,54,.2);
     }
-    .flame::after { content: ''; position: absolute; width: 38%; height: 48%; left: 30%; top: 24%; border-radius: 50% 50% 45% 45%; background: #fff1a3; filter: blur(3px); }
-    .flame.one { left: -6%; animation-delay: -.3s; --rot: -7deg; --scX: .9; --scY: 1.2; }
-    .flame.two { left: 24%; height: 76%; animation-delay: -.75s; --rot: 4deg; --scX: 1; --scY: 1; }
-    .flame.three { left: 54%; height: 67%; animation-delay: -.2s; --rot: -4deg; --scX: 1.05; --scY: .92; }
-    .flame.four { left: 81%; height: 52%; animation-delay: -.54s; --rot: 8deg; --scX: 1; --scY: 1; }
-    @keyframes flame {
-      0% {
-        border-radius: 52% 48% 38% 42%;
-        transform: rotate(calc(var(--rot) - 4deg)) scale(calc(var(--scX) * 0.94), calc(var(--scY) * 1.06)) translateZ(0);
-      }
-      100% {
-        border-radius: 43% 57% 48% 34%;
-        transform: rotate(calc(var(--rot) + 6deg)) scale(calc(var(--scX) * 1.08), calc(var(--scY) * 0.91)) translateZ(0);
-      }
+    .guardian-link:hover { filter: brightness(1.06); }
+    .candle-button, .secondary-action {
+      color: var(--cream);
+      border: 1px solid rgba(246,223,187,.26);
+      background: rgba(16,9,13,.56);
     }
-    .embers { position: absolute; inset: 0; background-image: radial-gradient(circle, #ffd27b 0 1px, transparent 1.5px), radial-gradient(circle, #ff6c30 0 1.5px, transparent 2px), radial-gradient(circle, #fff0a3 0 1px, transparent 1.5px); background-size: 57px 84px, 91px 112px, 133px 101px; background-position: 13px 110%, 41px 115%, 80px 120%; opacity: .72; animation: embers 5.5s linear infinite; will-change: background-position; transform: translateZ(0); }
-    @keyframes embers { to { background-position: 13px -20%, 41px -35%, 80px -25%; } }
+    .candle-button:hover, .secondary-action:hover {
+      border-color: rgba(241, 211, 160, .5);
+      background: rgba(34, 18, 24, .76);
+    }
+    .candle-button[aria-pressed="true"] {
+      color: #ffe4b3;
+      border-color: rgba(255,176,74,.74);
+      background: rgba(134,32,18,.48);
+    }
+    .secondary-action[aria-pressed="true"] {
+      color: #ffe3a8;
+      border-color: rgba(241, 211, 160, .58);
+      background: rgba(70, 42, 22, .62);
+    }
+    .candle-icon { width: 13px; height: 16px; position: relative; display: inline-block; flex: 0 0 auto; border-radius: 3px 3px 5px 5px; background: linear-gradient(90deg, #907451, #f0cf96 48%, #9c7951); box-shadow: inset 1px 0 rgba(255,255,255,.3); }
+    .candle-icon::before { content: ''; position: absolute; width: 4px; height: 7px; left: 4.5px; top: -8px; border-radius: 70% 30% 65% 35%; background: #ffbd49; transform: rotate(45deg); opacity: .2; }
+    .candle-button[aria-pressed="true"] .candle-icon::before { opacity: 1; box-shadow: 0 -1px 8px 3px #ff6e2d, 0 -3px 14px 5px rgba(255,120,38,.45); animation: flameTiny .65s ease-in-out infinite alternate; }
+    @keyframes flameTiny { to { transform: rotate(34deg) translate(1px, -1px) scale(1.12,.9); } }
 
-    .new-reading { width: max-content; margin: 18px auto 0; padding: 10px 8px; border: 0; color: var(--cream-dim); background: transparent; cursor: pointer; font-size: 10px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
-    .new-reading::after { content: '↻'; display: inline-block; margin-left: 8px; color: var(--brass); font-size: 14px; vertical-align: -1px; transition: transform .4s ease; }
+    .action-feedback {
+      min-height: 18px;
+      margin: 9px 2px 0;
+      color: #f3d7a7;
+      font-size: 12px;
+      line-height: 1.35;
+      text-align: center;
+    }
+    .action-feedback:empty { margin-top: 0; min-height: 0; }
+
+    .new-reading {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      width: max-content;
+      max-width: 100%;
+      margin: 18px auto 0;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(243, 210, 158, .28);
+      color: var(--cream);
+      background: rgba(24, 15, 20, .62);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      transition: border-color .2s ease, background .2s ease;
+    }
+    .new-reading:hover {
+      border-color: var(--brass-light);
+      background: rgba(42, 24, 32, .8);
+    }
+    .new-reading::after {
+      content: '↻';
+      display: inline-block;
+      color: var(--brass-light);
+      font-size: 15px;
+      transition: transform .35s ease;
+    }
     .new-reading:hover::after { transform: rotate(180deg); }
-    .footnote { margin: auto 5px 0; padding-top: 28px; color: rgba(205,187,154,.62); font-size: 10px; line-height: 1.5; text-align: center; }
 
-    @media (min-width: 530px) { .page { padding-top: 34px; } .oracle-scene { min-height: 620px; } }
+    .oracle-contribute {
+      margin: 18px 4px 0;
+      padding: 14px;
+      border-radius: 16px;
+      border: 1px solid rgba(243, 210, 158, .16);
+      background: rgba(20, 12, 16, .52);
+      text-align: center;
+    }
+    .oracle-contribute[hidden] { display: none; }
+    .oracle-contribute-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      max-width: 100%;
+      padding: 9px 15px;
+      border-radius: 10px;
+      border: 1px solid rgba(243, 210, 158, .28);
+      background: rgba(30, 18, 24, .68);
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      transition: border-color .2s ease, background .2s ease;
+    }
+    .oracle-contribute-btn:hover {
+      border-color: var(--brass-light);
+      background: rgba(46, 26, 34, .82);
+    }
+    .oracle-contribute-note {
+      margin: 8px 0 0;
+      color: var(--cream-dim);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .saved-section {
+      margin: 28px 4px 0;
+      padding: 16px 14px;
+      border: 1px solid rgba(243, 210, 158, .18);
+      border-radius: 18px;
+      background: rgba(20, 12, 16, .66);
+    }
+    .saved-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .saved-heading {
+      margin: 0;
+      font: 600 17px/1.2 Fraunces, Georgia, serif;
+      color: var(--cream);
+      letter-spacing: -.02em;
+    }
+    .saved-count {
+      color: var(--brass-light);
+      font-family: Geist, system-ui, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .saved-clear-btn {
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(243, 210, 158, .22);
+      background: transparent;
+      color: var(--cream-dim);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .saved-clear-btn:hover { color: var(--cream); border-color: rgba(243, 210, 158, .48); }
+    .saved-clear-btn[hidden] { display: none; }
+    .saved-note {
+      margin: 5px 0 12px;
+      color: var(--cream-dim);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    .saved-empty {
+      margin: 0;
+      color: var(--cream-dim);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .saved-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .saved-item {
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(243, 210, 158, .15);
+      background: rgba(13, 9, 12, .65);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .saved-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--cream-dim);
+    }
+    .saved-tag {
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid rgba(203, 165, 108, .38);
+      color: var(--brass-light);
+      font-size: 10px;
+      font-weight: 600;
+    }
+    .saved-tag--daily {
+      border-color: rgba(241, 211, 160, .6);
+      background: rgba(74, 34, 18, .55);
+      color: #ffe3a8;
+    }
+    .saved-item-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .saved-name {
+      margin: 0;
+      font: 600 15px/1.2 Fraunces, Georgia, serif;
+      color: var(--cream);
+    }
+    .saved-quote {
+      margin: 4px 0 0;
+      color: #e6d6bc;
+      font: italic 12.5px/1.45 Fraunces, Georgia, serif;
+    }
+    .saved-delete {
+      flex: 0 0 auto;
+      min-height: 40px;
+      padding: 0 11px;
+      border-radius: 9px;
+      border: 1px solid rgba(243, 210, 158, .22);
+      background: rgba(34, 16, 22, .55);
+      color: var(--cream-dim);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .saved-delete:hover {
+      color: #ffd6c9;
+      border-color: rgba(235, 110, 88, .58);
+      background: rgba(94, 24, 28, .55);
+    }
+
+    .footnote {
+      margin: auto 4px 0;
+      padding-top: 26px;
+      color: #d6c5a7;
+      font-size: 13px;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    @media (min-width: 530px) {
+      .page { padding-top: 32px; }
+      .card-front, .card-back { min-height: 640px; }
+      .portrait-window { min-height: 255px; }
+      .glass-panel { margin: 0 12px 12px; padding: 18px 17px 16px; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-      .flame, .fire-glow, .embers, .candle-button[aria-pressed="true"] .candle-icon::before {
-        animation-duration: inherit !important;
-        animation-iteration-count: infinite !important;
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
       }
-      .fire-glow { animation-duration: 1.5s !important; }
-      .embers { animation-duration: 5.5s !important; }
-      .candle-button[aria-pressed="true"] .candle-icon::before { animation-duration: .6s !important; }
+      .fire-canvas { display: none !important; }
+      .oracle-card.is-lit .card-back {
+        border-color: rgba(242, 165, 74, .75);
+        box-shadow: 0 18px 60px rgba(135, 24, 24, .34), 0 0 34px rgba(242, 140, 48, .22), inset 0 0 0 1px rgba(255, 206, 126, .24);
+      }
     }
   </style>
 </head>
@@ -584,7 +1002,6 @@
         <img class="brand-logo" src="https://cdn.pombagiras.com/fotos/FINAL-FAVICON-VIP%20.png" alt="Logo Oráculo" width="30" height="30">
         <span class="brand-title">Oráculo<small>Ferro &amp; Fogo</small></span>
       </a>
-      <span class="reading-number" id="readingNumber">sua leitura 01</span>
     </header>
 
     <section class="intro" aria-labelledby="oracle-title">
@@ -593,8 +1010,22 @@
       <p class="speakable-description">Respire. Escolha uma intenção e receba o recado que encontrou você.</p>
     </section>
 
-    <div class="oracle-scene">
-      <article class="oracle-card" id="oracleCard" aria-live="polite">
+    <section class="intentions" aria-labelledby="intentionsLabel">
+      <p class="intentions-label" id="intentionsLabel">Escolha uma intenção (opcional)</p>
+      <div class="intentions-grid" role="group" aria-labelledby="intentionsLabel">
+        <button class="intention-btn" type="button" data-intention="Proteção" aria-pressed="false">Proteção</button>
+        <button class="intention-btn" type="button" data-intention="Caminhos" aria-pressed="false">Caminhos</button>
+        <button class="intention-btn" type="button" data-intention="Amor" aria-pressed="false">Amor</button>
+        <button class="intention-btn" type="button" data-intention="Coragem" aria-pressed="false">Coragem</button>
+      </div>
+    </section>
+
+    <div class="daily-shortcut" id="dailyShortcut" hidden>
+      <button class="daily-shortcut-btn" id="reopenDailyBtn" type="button">Ver sua mensagem de hoje</button>
+    </div>
+
+    <div class="oracle-scene" id="oracleScene">
+      <article class="oracle-card" id="oracleCard">
         <button class="card-face card-front" id="revealCard" type="button" aria-label="Revelar a mensagem do oráculo">
           <span class="front-mark" aria-hidden="true"><img class="front-mark-logo" src="https://cdn.pombagiras.com/fotos/FINAL-FAVICON-VIP%20.png" alt="" width="51" height="51"></span>
           <span class="front-copy">
@@ -604,111 +1035,688 @@
             <span class="reveal-hint">Tocar para receber <span aria-hidden="true">↓</span></span>
           </span>
         </button>
+
         <section class="card-face card-back" id="cardBack" aria-label="Mensagem revelada">
           <div class="portrait" id="portrait"></div>
-          <div class="ambient"></div>
-          <div class="fire" aria-hidden="true">
-            <div class="fire-glow"></div><div class="embers"></div>
-            <div class="flame one"></div><div class="flame two"></div><div class="flame three"></div><div class="flame four"></div>
+          <div class="ambient" aria-hidden="true"></div>
+          <canvas class="fire-canvas" id="fireCanvas" aria-hidden="true"></canvas>
+
+          <div class="card-top">
+            <span class="seal" id="cardStatusBadge">Oráculo aberto</span>
+            <div class="top-badges-right">
+              <span class="intention-badge" id="intentionBadge" hidden></span>
+              <span class="lit-status" id="litBadge">Vela acesa</span>
+            </div>
           </div>
-          <div class="card-top"><span class="seal">Oráculo aberto</span><span class="lit-status">Vela acesa</span></div>
+
+          <div class="portrait-window" aria-hidden="true"></div>
+
           <div class="glass-panel">
             <div class="identity">
-              <p class="entity-kind" id="entityKind"></p>
+              <p class="entity-kind" id="entityKind">Mensagem da noite</p>
               <h2 class="entity-name" id="entityName"></h2>
               <p class="entity-arch" id="entityArch"></p>
             </div>
             <p class="reading" id="entityReading"></p>
             <blockquote class="quote" id="entityQuote"></blockquote>
             <div class="actions">
-              <a class="action site-link" href="https://pombagiras.com/" target="_blank" rel="noopener noreferrer">Pombagiras.com <span aria-hidden="true">↗</span></a>
-              <button class="action candle-button" id="candleButton" type="button" aria-pressed="false"><span class="candle-icon" aria-hidden="true"></span><span id="candleLabel">Acender vela</span></button>
+              <button class="action candle-button" id="candleButton" type="button" aria-pressed="false">
+                <span class="candle-icon" aria-hidden="true"></span>
+                <span id="candleLabel">Acender vela</span>
+              </button>
+              <a class="action guardian-link" id="guardianLink" target="_blank" rel="noopener noreferrer">
+                <span>Conhecer esta guardiã</span><span aria-hidden="true">↗</span>
+              </a>
+              <button class="action secondary-action" id="shareButton" type="button">Partilhar</button>
+              <button class="action secondary-action" id="saveButton" type="button" aria-pressed="false">Guardar leitura</button>
             </div>
+            <p class="action-feedback" id="actionFeedback" role="status" aria-live="polite"></p>
           </div>
         </section>
       </article>
     </div>
 
+    <div class="sr-only" id="oracleLive" aria-live="polite" aria-atomic="true"></div>
+
     <button class="new-reading" id="newReading" type="button">Receber outra leitura</button>
+
+    <aside class="oracle-contribute" id="oracleContribute" aria-label="Encruzilhada de Contribuições" hidden>
+      <a class="oracle-contribute-btn" href="/contribuir/">Deixar uma memória ou pedir uma matéria</a>
+      <p class="oracle-contribute-note">Não é pedido de dinheiro: é memória, conhecimento e ideias</p>
+    </aside>
+
+    <section class="saved-section" id="savedSection" aria-labelledby="savedHeading">
+      <div class="saved-header">
+        <h2 class="saved-heading" id="savedHeading">Leituras guardadas <span class="saved-count" id="savedCount">(0)</span></h2>
+        <button class="saved-clear-btn" id="clearSavedBtn" type="button" hidden>Apagar todas</button>
+      </div>
+      <p class="saved-note">Guardadas apenas neste aparelho, sem conta nem envio de dados.</p>
+      <p class="saved-empty" id="savedEmpty">Nenhuma leitura guardada ainda.</p>
+      <ul class="saved-list" id="savedList"></ul>
+    </section>
+
     <p class="footnote">Cada encontro é um convite à presença. Guarde apenas o que fizer sentido para você.</p>
   </main>
 
   <script>
+    const SAVED_KEY = 'oraculo_leituras_guardadas';
+    const DAILY_KEY = 'oraculo_mensagem_do_dia';
+    const MAX_SAVED = 30;
+
     const entities = [
-      { name: 'Maria Padilha', archetype: 'Realeza & autonomia', message: 'Você não precisa diminuir a própria luz para caber em lugar nenhum. Escolha o que honra a sua coroa e caminhe com firmeza.', quote: 'Quem conhece o próprio valor não negocia a própria paz.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_padilha.png' },
-      { name: 'Maria Mulambo', archetype: 'Cura & transformação', message: 'Há beleza no que sobreviveu. O que foi deixado para trás pode se tornar matéria da sua nova força.', quote: 'Onde a vida vê fim, eu encontro recomeço.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_mulambo.png' },
-      { name: 'Maria Quitéria', archetype: 'Coragem & limites', message: 'Proteja o seu território sem se explicar demais. A sua paz também é uma fronteira sagrada.', quote: 'Firmeza não é dureza: é saber onde você não se perde.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_quiteria.png' },
-      { name: 'Rosa Caveira', archetype: 'Verdade & renovação', message: 'Encerrar um ciclo pode ser o gesto mais amoroso que você faz por si. Deixe cair o que já cumpriu o seu papel.', quote: 'A clareza começa quando a ilusão se desfaz.', image: 'https://cdn.pombagiras.com/fotos/pombagira_rosa_caveira.png' },
-      { name: 'Dama da Noite', archetype: 'Mistério & intuição', message: 'Nem toda resposta precisa nascer em voz alta. Escute o que o silêncio vem repetindo com delicadeza.', quote: 'A noite não esconde: ela ensina a enxergar.', image: 'https://cdn.pombagiras.com/fotos/pombagira_dama_da_noite.png' },
-      { name: 'Sete Saias', archetype: 'Movimento & alegria', message: 'O caminho pede leveza. Mude o ritmo, abra espaço para a dança e permita que a vida volte a circular.', quote: 'Todo giro consciente abre uma nova passagem.', image: 'https://cdn.pombagiras.com/fotos/pombagira_sete_saias.png' },
-      { name: 'Pombagira Cigana', archetype: 'Liberdade & prosperidade', message: 'A abundância acompanha quem se move com verdade. Confie na sua escolha e deixe o medo de escassez para trás.', quote: 'A liberdade é o ouro que ninguém pode tirar.', image: 'https://cdn.pombagiras.com/fotos/pombagira_cigana.png' },
-      { name: 'Maria Navalha', archetype: 'Astúcia & proteção', message: 'Use a inteligência antes da pressa. Você não precisa entrar em toda disputa para provar que sabe se defender.', quote: 'Olhos atentos também são uma forma de força.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_navalha.png' },
-      { name: 'Pombagira da Praia', archetype: 'Fluxo & limpeza', message: 'Solte o que pesa. Como o mar, você pode acolher o movimento sem se prender ao que a onda já levou.', quote: 'O fluxo devolve ao coração o que é essencial.', image: 'https://cdn.pombagiras.com/fotos/pombagira_da_praia.png' },
-      { name: 'Maria Farrapo', archetype: 'Verdade & lucidez', message: 'No centro do ruído, escolha uma verdade simples e siga por ela. A sua inteireza não precisa ser perfeita.', quote: 'A alma aparece quando os disfarces cedem.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_farrapo.png' },
-      { name: 'Pombagira Menina', archetype: 'Leveza & recomeço', message: 'Você pode recomeçar sem pedir permissão. Dê um pequeno passo curioso em direção ao que desperta alegria.', quote: 'Leveza também é coragem em movimento.', image: 'https://cdn.pombagiras.com/fotos/pombagira_menina.png' },
-      { name: 'Pombagira da Figueira', archetype: 'Raiz & ancestralidade', message: 'Volte à sua base antes de escolher o próximo rumo. Há uma força antiga em você que sabe sustentar o novo.', quote: 'Raízes profundas não temem o vento.', image: 'https://cdn.pombagiras.com/fotos/pombagira_da_figueira.png' }
+      { name: 'Maria Padilha', archetype: 'Realeza & autonomia', intentions: ['Amor', 'Caminhos'], url: 'https://pombagiras.com/maria-padilha/', message: 'Você não precisa diminuir a própria luz para caber em lugar nenhum. Escolha o que honra a sua coroa e caminhe com firmeza.', quote: 'Quem conhece o próprio valor não negocia a própria paz.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_padilha.png' },
+      { name: 'Maria Mulambo', archetype: 'Cura & transformação', intentions: ['Coragem', 'Proteção'], url: 'https://pombagiras.com/maria-mulambo/', message: 'Há beleza no que sobreviveu. O que foi deixado para trás pode se tornar matéria da sua nova força.', quote: 'Onde a vida vê fim, eu encontro recomeço.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_mulambo.png' },
+      { name: 'Maria Quitéria', archetype: 'Coragem & limites', intentions: ['Coragem', 'Proteção'], url: 'https://pombagiras.com/maria-quiteria/', message: 'Proteja o seu território sem se explicar demais. A sua paz também é uma fronteira sagrada.', quote: 'Firmeza não é dureza: é saber onde você não se perde.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_quiteria.png' },
+      { name: 'Rosa Caveira', archetype: 'Verdade & renovação', intentions: ['Amor', 'Coragem'], url: 'https://pombagiras.com/rosa-caveira/', message: 'Encerrar um ciclo pode ser o gesto mais amoroso que você faz por si. Deixe cair o que já cumpriu o seu papel.', quote: 'A clareza começa quando a ilusão se desfaz.', image: 'https://cdn.pombagiras.com/fotos/pombagira_rosa_caveira.png' },
+      { name: 'Dama da Noite', archetype: 'Mistério & intuição', intentions: ['Proteção', 'Amor'], url: 'https://pombagiras.com/dama-da-noite/', message: 'Nem toda resposta precisa nascer em voz alta. Escute o que o silêncio vem repetindo com delicadeza.', quote: 'A noite não esconde: ela ensina a enxergar.', image: 'https://cdn.pombagiras.com/fotos/pombagira_dama_da_noite.png' },
+      { name: 'Sete Saias', archetype: 'Movimento & alegria', intentions: ['Caminhos', 'Amor'], url: 'https://pombagiras.com/sete-saias/', message: 'O caminho pede leveza. Mude o ritmo, abra espaço para a dança e permita que a vida volte a circular.', quote: 'Todo giro consciente abre uma nova passagem.', image: 'https://cdn.pombagiras.com/fotos/pombagira_sete_saias.png' },
+      { name: 'Pombagira Cigana', archetype: 'Liberdade & prosperidade', intentions: ['Caminhos', 'Amor'], url: 'https://pombagiras.com/cigana/', message: 'A abundância acompanha quem se move com verdade. Confie na sua escolha e deixe o medo de escassez para trás.', quote: 'A liberdade é o ouro que ninguém pode tirar.', image: 'https://cdn.pombagiras.com/fotos/pombagira_cigana.png' },
+      { name: 'Maria Navalha', archetype: 'Astúcia & proteção', intentions: ['Proteção', 'Coragem'], url: 'https://pombagiras.com/maria-navalha/', message: 'Use a inteligência antes da pressa. Você não precisa entrar em toda disputa para provar que sabe se defender.', quote: 'Olhos atentos também são uma forma de força.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_navalha.png' },
+      { name: 'Pombagira da Praia', archetype: 'Fluxo & limpeza', intentions: ['Caminhos', 'Proteção'], url: 'https://pombagiras.com/praia/', message: 'Solte o que pesa. Como o mar, você pode acolher o movimento sem se prender ao que a onda já levou.', quote: 'O fluxo devolve ao coração o que é essencial.', image: 'https://cdn.pombagiras.com/fotos/pombagira_da_praia.png' },
+      { name: 'Maria Farrapo', archetype: 'Verdade & lucidez', intentions: ['Coragem', 'Caminhos'], url: 'https://pombagiras.com/maria-farrapo/', message: 'No centro do ruído, escolha uma verdade simples e siga por ela. A sua inteireza não precisa ser perfeita.', quote: 'A alma aparece quando os disfarces cedem.', image: 'https://cdn.pombagiras.com/fotos/pombagira_maria_farrapo.png' },
+      { name: 'Pombagira Menina', archetype: 'Leveza & recomeço', intentions: ['Amor', 'Caminhos'], url: 'https://pombagiras.com/menina/', message: 'Você pode recomeçar sem pedir permissão. Dê um pequeno passo curioso em direção ao que desperta alegria.', quote: 'Leveza também é coragem em movimento.', image: 'https://cdn.pombagiras.com/fotos/pombagira_menina.png' },
+      { name: 'Pombagira da Figueira', archetype: 'Raiz & ancestralidade', intentions: ['Proteção', 'Coragem'], url: 'https://pombagiras.com/figueira/', message: 'Volte à sua base antes de escolher o próximo rumo. Há uma força antiga em você que sabe sustentar o novo.', quote: 'Raízes profundas não temem o vento.', image: 'https://cdn.pombagiras.com/fotos/pombagira_da_figueira.png' }
     ];
 
+    const scene = document.getElementById('oracleScene');
     const card = document.getElementById('oracleCard');
     const revealCard = document.getElementById('revealCard');
     const cardBack = document.getElementById('cardBack');
     const portrait = document.getElementById('portrait');
+    const cardStatusBadge = document.getElementById('cardStatusBadge');
+    const intentionBadge = document.getElementById('intentionBadge');
     const candleButton = document.getElementById('candleButton');
     const candleLabel = document.getElementById('candleLabel');
-    let currentEntity;
-    let flameActive = false;
-    let readingCount = Number(localStorage.getItem('oraculo_reading_count') || 0);
+    const guardianLink = document.getElementById('guardianLink');
+    const shareButton = document.getElementById('shareButton');
+    const saveButton = document.getElementById('saveButton');
+    const actionFeedback = document.getElementById('actionFeedback');
+    const oracleLive = document.getElementById('oracleLive');
+    const dailyShortcut = document.getElementById('dailyShortcut');
+    const reopenDailyBtn = document.getElementById('reopenDailyBtn');
+    const savedCount = document.getElementById('savedCount');
+    const savedEmpty = document.getElementById('savedEmpty');
+    const savedList = document.getElementById('savedList');
+    const clearSavedBtn = document.getElementById('clearSavedBtn');
+    const oracleContribute = document.getElementById('oracleContribute');
+    const intentionButtons = Array.from(document.querySelectorAll('.intention-btn'));
+    const fireCanvas = document.getElementById('fireCanvas');
 
-    function storageKey(entity) { return `oraculo_vela_${entity.name.toLowerCase().replaceAll(' ', '_')}`; }
-    function candleWasLit(entity) { return localStorage.getItem(storageKey(entity)) === 'true'; }
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let currentEntity = null;
+    let currentReadingId = null;
+    let currentReadingIntention = '';
+    let currentIsDaily = false;
+    let selectedIntention = '';
+    let flameActive = false;
+    let cardInView = true;
+    let feedbackTimer = null;
+
+    function getLocalDateKey(date = new Date()) {
+      const y = date.getFullYear();
+      const m = String(date.getMonth() + 1).padStart(2, '0');
+      const d = String(date.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function formatDateBR(dateISO) {
+      if (!dateISO || !/^\d{4}-\d{2}-\d{2}$/.test(dateISO)) return dateISO || '';
+      const [y, m, d] = dateISO.split('-');
+      return `${d}/${m}/${y}`;
+    }
+
+    function safeReadJSON(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function safeWriteJSON(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch {
+        // Silencioso se armazenamento estiver cheio ou bloqueado.
+      }
+    }
+
+    function getSavedReadings() {
+      const list = safeReadJSON(SAVED_KEY, []);
+      return Array.isArray(list) ? list.slice(0, MAX_SAVED) : [];
+    }
+
+    function setSavedReadings(list) {
+      safeWriteJSON(SAVED_KEY, list.slice(0, MAX_SAVED));
+    }
+
+    function getDailyMessage() {
+      const data = safeReadJSON(DAILY_KEY, null);
+      if (!data || data.dateISO !== getLocalDateKey()) return null;
+      const entity = entities.find((e) => e.name === data.name);
+      if (!entity) return null;
+      return { ...data, entity };
+    }
+
+    function storageKey(entity) {
+      return `oraculo_vela_${entity.name.toLowerCase().replaceAll(' ', '_')}`;
+    }
+
+    function announce(text) {
+      oracleLive.textContent = '';
+      requestAnimationFrame(() => { oracleLive.textContent = text; });
+    }
+
+    function showFeedback(text) {
+      actionFeedback.textContent = text;
+      announce(text);
+      if (feedbackTimer) clearTimeout(feedbackTimer);
+      feedbackTimer = setTimeout(() => { actionFeedback.textContent = ''; }, 3600);
+    }
+
+    function isReadingSaved(id) {
+      if (!id) return false;
+      return getSavedReadings().some((item) => item.id === id);
+    }
+
+    function updateSaveButtonUI() {
+      const saved = isReadingSaved(currentReadingId);
+      saveButton.setAttribute('aria-pressed', String(saved));
+      saveButton.textContent = saved ? 'Guardada ✓' : 'Guardar leitura';
+    }
+
+    function updateDailyShortcutUI() {
+      const daily = getDailyMessage();
+      dailyShortcut.hidden = !daily;
+    }
+
+    function renderSavedReadings() {
+      const list = getSavedReadings();
+      savedCount.textContent = `(${list.length})`;
+      savedEmpty.hidden = list.length > 0;
+      clearSavedBtn.hidden = list.length <= 1;
+      savedList.innerHTML = '';
+
+      for (const item of list) {
+        const li = document.createElement('li');
+        li.className = 'saved-item';
+
+        const meta = document.createElement('div');
+        meta.className = 'saved-meta';
+        const dateSpan = document.createElement('span');
+        dateSpan.textContent = item.dateLabel || formatDateBR(item.dateISO);
+        meta.appendChild(dateSpan);
+
+        if (item.intention) {
+          const intSpan = document.createElement('span');
+          intSpan.className = 'saved-tag';
+          intSpan.textContent = item.intention;
+          meta.appendChild(intSpan);
+        }
+        if (item.isDaily) {
+          const dailySpan = document.createElement('span');
+          dailySpan.className = 'saved-tag saved-tag--daily';
+          dailySpan.textContent = 'Sua mensagem de hoje';
+          meta.appendChild(dailySpan);
+        }
+
+        const row = document.createElement('div');
+        row.className = 'saved-item-row';
+
+        const textWrap = document.createElement('div');
+        const nameEl = document.createElement('p');
+        nameEl.className = 'saved-name';
+        nameEl.textContent = item.name;
+        const quoteEl = document.createElement('p');
+        quoteEl.className = 'saved-quote';
+        quoteEl.textContent = `\u201C${item.quote}\u201D`;
+        textWrap.appendChild(nameEl);
+        textWrap.appendChild(quoteEl);
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'saved-delete';
+        delBtn.textContent = 'Apagar';
+        delBtn.setAttribute('aria-label', `Apagar leitura de ${item.name} (${dateSpan.textContent})`);
+        delBtn.addEventListener('click', () => {
+          const updated = getSavedReadings().filter((entry) => entry.id !== item.id);
+          setSavedReadings(updated);
+          renderSavedReadings();
+          updateSaveButtonUI();
+          announce(`Leitura de ${item.name} apagada.`);
+        });
+
+        row.appendChild(textWrap);
+        row.appendChild(delBtn);
+
+        li.appendChild(meta);
+        li.appendChild(row);
+        savedList.appendChild(li);
+      }
+    }
+
+    function pickEntity(intention) {
+      let pool = entities;
+      if (intention) {
+        const matched = entities.filter((e) => Array.isArray(e.intentions) && e.intentions.includes(intention));
+        if (matched.length > 0) pool = matched;
+      }
+      if (pool.length <= 1) return pool[0];
+      let next;
+      let guard = 0;
+      do {
+        next = pool[Math.floor(Math.random() * pool.length)];
+        guard += 1;
+      } while (next === currentEntity && guard < 12);
+      return next;
+    }
+
+    function makeReadingEntry(entity, intention, isDaily) {
+      const dateISO = getLocalDateKey();
+      return {
+        id: `${dateISO}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        dateISO,
+        dateLabel: formatDateBR(dateISO),
+        intention: intention || '',
+        name: entity.name,
+        archetype: entity.archetype,
+        quote: entity.quote,
+        message: entity.message,
+        url: entity.url || '',
+        isDaily: Boolean(isDaily)
+      };
+    }
+
+    function saveEntryToStorage(entry) {
+      const list = getSavedReadings().filter((item) => item.id !== entry.id);
+      list.unshift(entry);
+      setSavedReadings(list);
+      renderSavedReadings();
+      updateSaveButtonUI();
+    }
+
+    function applyEntityToCard(entity, intention, isDaily, readingId) {
+      currentEntity = entity;
+      currentReadingIntention = intention || '';
+      currentIsDaily = Boolean(isDaily);
+      currentReadingId = readingId;
+
+      document.getElementById('entityName').textContent = entity.name;
+      document.getElementById('entityArch').textContent = entity.archetype;
+      document.getElementById('entityReading').textContent = entity.message;
+      document.getElementById('entityQuote').textContent = `\u201C${entity.quote}\u201D`;
+      portrait.style.backgroundImage = `url("${entity.image}")`;
+
+      cardStatusBadge.textContent = currentIsDaily ? 'Sua mensagem de hoje' : 'Oráculo aberto';
+      cardStatusBadge.classList.toggle('is-daily', currentIsDaily);
+
+      if (currentReadingIntention) {
+        intentionBadge.textContent = `Intenção: ${currentReadingIntention}`;
+        intentionBadge.hidden = false;
+      } else {
+        intentionBadge.textContent = '';
+        intentionBadge.hidden = true;
+      }
+
+      if (entity.url) {
+        guardianLink.href = entity.url;
+        guardianLink.hidden = false;
+        guardianLink.setAttribute('aria-label', `Conhecer ${entity.name} no Pombagiras.com`);
+      } else {
+        guardianLink.removeAttribute('href');
+        guardianLink.hidden = true;
+      }
+
+      actionFeedback.textContent = '';
+      updateSaveButtonUI();
+      updateCandleUI();
+    }
+
+    function prepareReading(resetFront = true) {
+      flameActive = false;
+      fireSparks.sync();
+      const chosen = pickEntity(selectedIntention);
+      applyEntityToCard(chosen, selectedIntention, false, null);
+      if (resetFront) {
+        card.classList.remove('is-revealed');
+        oracleContribute.hidden = true;
+      }
+      updateCandleUI();
+    }
+
+    function revealCurrentReading() {
+      const existingDaily = getDailyMessage();
+      let isDailyNow = false;
+      let readingId = `${getLocalDateKey()}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+
+      if (!existingDaily) {
+        isDailyNow = true;
+        const entry = makeReadingEntry(currentEntity, selectedIntention, true);
+        readingId = entry.id;
+        safeWriteJSON(DAILY_KEY, entry);
+        saveEntryToStorage(entry);
+      }
+
+      applyEntityToCard(currentEntity, selectedIntention, isDailyNow, readingId);
+      card.classList.add('is-revealed');
+      oracleContribute.hidden = false;
+      updateDailyShortcutUI();
+      fireSparks.sync();
+
+      const intentNote = selectedIntention ? ` Intenção: ${selectedIntention}.` : '';
+      const dailyNote = isDailyNow ? ' Sua mensagem de hoje.' : '';
+      announce(`${currentEntity.name}.${dailyNote}${intentNote} ${currentEntity.message} "${currentEntity.quote}"`);
+    }
+
+    function reopenDailyReading() {
+      const daily = getDailyMessage();
+      if (!daily) return;
+      flameActive = false;
+      applyEntityToCard(daily.entity, daily.intention || '', true, daily.id);
+      card.classList.add('is-revealed');
+      oracleContribute.hidden = false;
+      fireSparks.sync();
+      const intentNote = daily.intention ? ` Intenção: ${daily.intention}.` : '';
+      announce(`Sua mensagem de hoje: ${daily.name}.${intentNote} "${daily.quote}"`);
+    }
 
     function updateCandleUI() {
       card.classList.toggle('is-lit', flameActive);
       candleButton.setAttribute('aria-pressed', String(flameActive));
-      candleLabel.textContent = flameActive ? 'Apagar vela' : (candleWasLit(currentEntity) ? 'Acender novamente' : 'Acender vela');
-      candleButton.setAttribute('aria-label', flameActive ? `Apagar vela de ${currentEntity.name}` : `Acender vela para ${currentEntity.name}`);
-      cardBack.setAttribute('aria-label', flameActive ? `Vela acesa para ${currentEntity.name}. Toque na imagem para apagar a vela.` : `Mensagem revelada de ${currentEntity.name}`);
+      candleLabel.textContent = flameActive ? 'Apagar vela' : 'Acender vela';
+      if (currentEntity) {
+        candleButton.setAttribute('aria-label', flameActive ? `Apagar vela de ${currentEntity.name}` : `Acender vela para ${currentEntity.name}`);
+        cardBack.setAttribute('aria-label', flameActive ? `Vela acesa para ${currentEntity.name}` : `Mensagem revelada de ${currentEntity.name}`);
+      }
+      fireSparks.sync();
     }
 
-    function chooseEntity() {
-      let next;
-      do { next = entities[Math.floor(Math.random() * entities.length)]; } while (entities.length > 1 && next === currentEntity);
-      currentEntity = next;
-      // Uma nova leitura sempre começa serena: a chama só entra depois do toque consciente.
-      flameActive = false;
-      card.classList.remove('is-revealed');
-      readingCount += 1;
-      localStorage.setItem('oraculo_reading_count', String(readingCount));
-      document.getElementById('readingNumber').textContent = `sua leitura ${String(readingCount).padStart(2, '0')}`;
-      document.getElementById('entityKind').textContent = 'Mensagem da noite';
-      document.getElementById('entityName').textContent = next.name;
-      document.getElementById('entityArch').textContent = next.archetype;
-      document.getElementById('entityReading').textContent = next.message;
-      document.getElementById('entityQuote').textContent = `\u201C${next.quote}\u201D`;
-      portrait.style.backgroundImage = `url("${next.image}")`;
-      updateCandleUI();
+    function copyFallback(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
     }
+
+    async function shareCurrentReading() {
+      if (!currentEntity) return;
+      const shareText = `${currentEntity.name} — ${currentEntity.archetype}. "${currentEntity.quote}" pombagiras.com/oraculo/`;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: 'Oráculo Ferro & Fogo', text: shareText });
+          showFeedback('Mensagem partilhada.');
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(shareText);
+          showFeedback('Mensagem copiada!');
+          return;
+        }
+      } catch {
+        // Fallback abaixo.
+      }
+      if (copyFallback(shareText)) {
+        showFeedback('Mensagem copiada!');
+      } else {
+        showFeedback('Não foi possível copiar automaticamente.');
+      }
+    }
+
+    // ===== Motor de faíscas (Canvas 2D leve, até 58 partículas, protege o rosto) =====
+    const fireSparks = (() => {
+      const ctx = fireCanvas.getContext('2d');
+      let rafId = null;
+      let width = 0;
+      let height = 0;
+      let lastTime = 0;
+      let particles = [];
+
+      function maxParticles() {
+        return window.innerWidth < 430 ? 48 : 58;
+      }
+
+      function resize() {
+        if (!ctx) return;
+        const rect = cardBack.getBoundingClientRect();
+        width = Math.max(1, Math.round(rect.width));
+        height = Math.max(1, Math.round(rect.height));
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        fireCanvas.width = Math.round(width * dpr);
+        fireCanvas.height = Math.round(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function spawn(initialScatter = false) {
+        // Distribui da base com leve concentração nos flancos para emoldurar sem tapar o rosto.
+        let x;
+        const sideRoll = Math.random();
+        if (sideRoll < 0.32) {
+          x = Math.random() * width * 0.24;
+        } else if (sideRoll > 0.68) {
+          x = width - Math.random() * width * 0.24;
+        } else {
+          x = width * 0.16 + Math.random() * width * 0.68;
+        }
+        const isFlank = x < width * 0.22 || x > width * 0.78;
+        const life = initialScatter ? Math.random() * 0.85 : 0;
+        const maxRise = isFlank ? height * (0.48 + Math.random() * 0.34) : height * (0.28 + Math.random() * 0.18);
+        return {
+          x,
+          y: height - Math.random() * 14 - (initialScatter ? maxRise * life : 0),
+          vx: (Math.random() - 0.5) * 14,
+          vy: 38 + Math.random() * 52,
+          radius: 1.1 + Math.random() * 1.9,
+          life,
+          duration: 1.7 + Math.random() * 2.1,
+          phase: Math.random() * Math.PI * 2,
+          wobble: 8 + Math.random() * 18,
+          isFlank
+        };
+      }
+
+      function colorForLife(t) {
+        if (t < 0.22) return [255, 250, 214];
+        if (t < 0.55) return [255, 198, 76];
+        if (t < 0.82) return [255, 114, 32];
+        return [206, 36, 26];
+      }
+
+      function clear() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, width || fireCanvas.width, height || fireCanvas.height);
+        fireCanvas.dataset.particles = '0';
+      }
+
+      function shouldRun() {
+        return Boolean(
+          ctx &&
+          flameActive &&
+          card.classList.contains('is-revealed') &&
+          cardInView &&
+          !document.hidden &&
+          !reducedMotionQuery.matches
+        );
+      }
+
+      function frame(now) {
+        if (!shouldRun()) {
+          stop(!flameActive || reducedMotionQuery.matches || !card.classList.contains('is-revealed'));
+          return;
+        }
+        if (!lastTime) lastTime = now;
+        const dt = Math.min(0.05, Math.max(0.001, (now - lastTime) / 1000));
+        lastTime = now;
+
+        const target = maxParticles();
+        while (particles.length < target) particles.push(spawn(false));
+        if (particles.length > target) particles.length = target;
+
+        ctx.clearRect(0, 0, width, height);
+
+        const faceFloor = height * 0.48;
+        const flankCeiling = height * 0.16;
+
+        for (let i = 0; i < particles.length; i += 1) {
+          const p = particles[i];
+          p.life += dt / p.duration;
+          p.y -= p.vy * dt;
+          p.x += (p.vx + Math.sin(now * 0.003 + p.phase) * p.wobble) * dt;
+
+          const inCenterZone = p.x > width * 0.22 && p.x < width * 0.78;
+          const outOfBounds = p.x < -8 || p.x > width + 8 || p.y < flankCeiling;
+          if (p.life >= 1 || outOfBounds || (inCenterZone && p.y < faceFloor - 18)) {
+            particles[i] = spawn(false);
+            continue;
+          }
+
+          let alpha = Math.sin(Math.min(1, p.life) * Math.PI);
+          // Dissipação suave antes da zona do rosto.
+          if (inCenterZone && p.y < faceFloor + 26) {
+            alpha *= Math.max(0, (p.y - (faceFloor - 18)) / 44);
+          }
+          alpha *= 0.85;
+          if (alpha <= 0.02) continue;
+
+          const [r, g, b] = colorForLife(p.life);
+          const flicker = 0.78 + 0.22 * Math.sin(now * 0.015 + p.phase * 2);
+          const rad = p.radius * (1 - p.life * 0.28);
+
+          // Halo sutil quente
+          ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${(alpha * 0.34 * flicker).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, rad * 2.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Núcleo brilhante
+          ctx.fillStyle = `rgba(${r}, ${g}, ${b}, ${(alpha * flicker).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, rad, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        fireCanvas.dataset.particles = String(particles.length);
+        rafId = requestAnimationFrame(frame);
+      }
+
+      function stop(clearCanvas = true) {
+        if (rafId !== null) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+        lastTime = 0;
+        if (clearCanvas) {
+          particles = [];
+          clear();
+        }
+      }
+
+      function sync() {
+        if (shouldRun()) {
+          if (width === 0 || height === 0) resize();
+          if (particles.length === 0) {
+            const count = maxParticles();
+            for (let i = 0; i < count; i += 1) particles.push(spawn(true));
+          }
+          if (rafId === null) {
+            lastTime = 0;
+            rafId = requestAnimationFrame(frame);
+          }
+        } else {
+          stop(!flameActive || reducedMotionQuery.matches || !card.classList.contains('is-revealed'));
+        }
+      }
+
+      window.addEventListener('resize', () => {
+        if (card.classList.contains('is-revealed')) resize();
+      }, { passive: true });
+
+      document.addEventListener('visibilitychange', sync);
+      if (reducedMotionQuery.addEventListener) {
+        reducedMotionQuery.addEventListener('change', sync);
+      }
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          cardInView = entries.some((entry) => entry.isIntersecting);
+          sync();
+        }, { threshold: 0.05 });
+        observer.observe(scene);
+      }
+
+      return { sync, resize, stop };
+    })();
+
+    // ===== Eventos =====
+    intentionButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const value = btn.dataset.intention || '';
+        selectedIntention = selectedIntention === value ? '' : value;
+        intentionButtons.forEach((other) => {
+          other.setAttribute('aria-pressed', String(other.dataset.intention === selectedIntention));
+        });
+        if (!card.classList.contains('is-revealed')) {
+          prepareReading(true);
+        }
+        announce(selectedIntention ? `Intenção selecionada: ${selectedIntention}.` : 'Intenção removida. Sorteio livre.');
+      });
+    });
+
+    revealCard.addEventListener('click', revealCurrentReading);
+    reopenDailyBtn.addEventListener('click', reopenDailyReading);
 
     candleButton.addEventListener('click', (event) => {
       event.stopPropagation();
       flameActive = !flameActive;
-      // O registro fica no aparelho como memória de que esta vela já foi acesa.
-      if (flameActive) localStorage.setItem(storageKey(currentEntity), 'true');
+      if (flameActive && currentEntity) {
+        try { localStorage.setItem(storageKey(currentEntity), 'true'); } catch {}
+      }
       updateCandleUI();
+      announce(flameActive ? `Vela acesa para ${currentEntity.name}.` : `Vela apagada para ${currentEntity.name}.`);
     });
 
-    revealCard.addEventListener('click', () => {
-      card.classList.add('is-revealed');
+    shareButton.addEventListener('click', shareCurrentReading);
+
+    saveButton.addEventListener('click', () => {
+      if (!currentEntity) return;
+      if (isReadingSaved(currentReadingId)) {
+        showFeedback('Esta leitura já está guardada neste aparelho.');
+        return;
+      }
+      const entry = makeReadingEntry(currentEntity, currentReadingIntention, currentIsDaily);
+      currentReadingId = entry.id;
+      saveEntryToStorage(entry);
+      showFeedback('Leitura guardada neste aparelho.');
     });
 
-    cardBack.addEventListener('click', (event) => {
-      if (!card.classList.contains('is-lit') || event.target.closest('a, button')) return;
-      flameActive = false;
-      updateCandleUI();
+    clearSavedBtn.addEventListener('click', () => {
+      setSavedReadings([]);
+      renderSavedReadings();
+      updateSaveButtonUI();
+      announce('Todas as leituras guardadas foram apagadas.');
     });
 
-    document.getElementById('newReading').addEventListener('click', chooseEntity);
-    chooseEntity();
+    document.getElementById('newReading').addEventListener('click', () => {
+      prepareReading(true);
+      revealCard.focus({ preventScroll: false });
+      announce('Nova leitura preparada. Toque no cartão para revelar.');
+    });
+
+    // Inicialização
+    renderSavedReadings();
+    updateDailyShortcutUI();
+    prepareReading(true);
   </script>
 </body>
 </html>
