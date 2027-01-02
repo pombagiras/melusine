@@ -49,17 +49,46 @@
 
   <!-- ===== SCHEMA.ORG: WebPage ===== -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "Adivinha a Pombagira — Três pistas, uma guardiã",
       "description": "Todos os dias, uma guardiã para adivinhar em três pistas. Consegues descobrir quem é hoje? Um jogo diário do pombagiras.com.",
       "url": "https://pombagiras.com/adivinha-pombagira/",
       "inLanguage": "pt-BR",
       "datePublished": "2026-12-09",
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-09",
+      "@id": "https://pombagiras.com/adivinha-pombagira/#webpage",
+      "isPartOf": {
+        "@id": "https://pombagiras.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/adivinha-pombagira/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/adivinha-pombagira/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Adivinha a Pombagira",
+          "item": "https://pombagiras.com/adivinha-pombagira/"
+        }
+      ]
     }
-  </script>
+  ]
+}
+    </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Ir para o conteúdo principal</a>

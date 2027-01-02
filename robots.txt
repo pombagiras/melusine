@@ -167,6 +167,7 @@ Disallow: /*?*
 # Standard Public Access
 User-agent: *
 Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Disallow: /*?*
 Disallow: /search/
 Disallow: /login/

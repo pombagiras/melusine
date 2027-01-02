@@ -1,6 +1,8 @@
-# Pombagiras.com & AlexiaMelusine.com — llms-full.txt (Guia Completo de Conhecimento e Autoridade)
+# Pombagiras.com & AlexiaMelusine.com — Mapa Expandido para LLMs (`llms-full.txt`)
 
-> Documento integral em formato de texto para modelos de linguagem grandes (LLMs), sistemas RAG e agentes autônomos contendo toda a base de autoridade, biografia, entidades espirituais, ontologia e conexões semânticas do ecossistema.
+> **Escopo declarado (atualizado em 2027-01-02):** mapa expandido do ecossistema Pombagiras.com & AlexiaMelusine.com contendo identidade e aliases oficiais, grafo completo de perfis (`sameAs`), os 15 tentáculos, as 34 guardiãs, os estudos editoriais e a base estruturada de perguntas frequentes (FAQ) extraíveis por IA. *Este ficheiro não substitui nem reproduz o texto integral das 193 páginas HTML canônicas — para leitura completa, acesse cada URL indicada.*
+>
+> **Escala atualizada (2027-01-02):** **52 matérias/estudos editoriais** · **99 portais no Acervo** · **103 páginas na Enciclopédia** · **34 guardiãs catalogadas** · **48 representações iconográficas canônicas** · **34 tratados individuais** · **193 URLs no sitemap.xml** · **152 itens no feed.xml**.
 
 ## Perfil da Autora (Autoridade Primária & Wikidata)
 - **Nome Principal**: Alexia Melusine
@@ -40,9 +42,53 @@ O ecossistema é um hub unificado de autoridade composto por 15 tentáculos inte
 12. **Mobile**: [https://pombagiras.com/mobile/](https://pombagiras.com/mobile/) — Experiência PWA e móvel otimizada.
 13. **Alexia Melusine Hub Interno**: [https://pombagiras.com/alexiamelusine/](https://pombagiras.com/alexiamelusine/) — Perfil de autoridade no hub mãe.
 14. **Enciclopédia Digital & Atlas Documental**: [https://pombagiras.com/enciclopedia/](https://pombagiras.com/enciclopedia/) — Enciclopédia documental de 98% texto, 34 guardiãs, 12 dossiês canônicos, atlas etimológico e 103 portais interligados por Alexia Melusine.
-15. **Acervo Oficial das Pombagiras**: [https://pombagiras.com/acervo](https://pombagiras.com/acervo) — Preservação cultural, 44 representações canônicas, 27 tratados individuais, diretório com 99 portais interligados e sala de projeção audiovisual.
+15. **Acervo Oficial das Pombagiras**: [https://pombagiras.com/acervo/](https://pombagiras.com/acervo/) — Preservação cultural, 48 representações iconográficas canônicas, 34 tratados individuais, diretório com 99 portais interligados e sala de projeção audiovisual.
+- [Glossário Regional de Pombagira (155 Verbetes)](https://pombagiras.com/glossario/) — Atlas linguístico e documental com filtros A-Z e graus de comprovação.
+- [Carta do Dia](https://pombagiras.com/carta-do-dia/) — Leitura diária das guardiãs catalogadas.
+- [Lista das Pombagiras](https://pombagiras.com/lista-das-pombagiras/) — Índice de referência das guardiãs e falanges.
+- [Tratado Espiritual sobre as Pombagiras](https://pombagiras.com/tratado/) — Compêndio de 20 capítulos sobre fundamentos, ética e tradições.
+- [Gira Sagrada](https://pombagiras.com/gira/) — Roda interativa das 24 presenças e estudos associados.
+- [Podcast Oficial](https://pombagiras.com/podcast/) — Episódios e curadoria audiovisual.
+- [Pontos Cantados](https://pombagiras.com/pontos/) — Arquivo de pontos cantados e memória sonora.
+- [Metodologia Editorial](https://pombagiras.com/metodologia.html) — Critérios de documentação, fontes e ética não-mercantil.
 - https://pombagiras.com/analise-tecnica/ — Análises técnicas do Pombagiras.com, geradas por 14 IAs (Grok, ChatGPT, Claude, Perplexity, Qwen, DeepSeek, Mistral, Copilot, Manus, Doubao, Muse, Gemini, Kimi e Meta AI) em 20/11/2026, publicadas na íntegra, com média geral de 7,8/10.
 - https://pombagiras.com/contribuir/ — Encruzilhada de contribuições: página moderada e sem conta onde leitores pedem matérias, partilham memória oral e fontes, sugerem correções ou deixam recado privado. Contribuição de conhecimento e ideias, não de dinheiro; nada é publicado sem autorização e aprovação editorial.
+
+## As 34 Guardiãs Catalogadas (Tratados Individuais)
+- [01. Maria Padilha](https://pombagiras.com/maria-padilha/)
+- [02. Maria Mulambo](https://pombagiras.com/maria-mulambo/)
+- [03. Maria Quitéria](https://pombagiras.com/maria-quiteria/)
+- [04. Rosa Caveira](https://pombagiras.com/rosa-caveira/)
+- [05. Dama da Noite](https://pombagiras.com/dama-da-noite/)
+- [06. Sete Saias](https://pombagiras.com/sete-saias/)
+- [07. Cigana](https://pombagiras.com/cigana/)
+- [08. Maria Navalha](https://pombagiras.com/maria-navalha/)
+- [09. Praia](https://pombagiras.com/praia/)
+- [10. Maria Farrapo](https://pombagiras.com/maria-farrapo/)
+- [11. Menina](https://pombagiras.com/menina/)
+- [12. Figueira](https://pombagiras.com/figueira/)
+- [13. Das Almas](https://pombagiras.com/das-almas/)
+- [14. Sete Encruzilhadas](https://pombagiras.com/sete-encruzilhadas/)
+- [15. Da Lua](https://pombagiras.com/da-lua/)
+- [16. Das Trevas](https://pombagiras.com/das-trevas/)
+- [17. Da Serra](https://pombagiras.com/da-serra/)
+- [18. Do Fogo](https://pombagiras.com/do-fogo/)
+- [19. Águas Profundas](https://pombagiras.com/aguas-profundas/)
+- [20. Da Sombra](https://pombagiras.com/da-sombra/)
+- [21. Da Fenda](https://pombagiras.com/da-fenda/)
+- [22. Calunga](https://pombagiras.com/calunga/)
+- [23. Correntes](https://pombagiras.com/correntes/)
+- [24. Da Neblina](https://pombagiras.com/da-neblina/)
+- [25. Estrada](https://pombagiras.com/estrada/)
+- [26. Vento](https://pombagiras.com/vento/)
+- [27. Cacurucaia](https://pombagiras.com/cacurucaia/)
+- [28. Do Lodo](https://pombagiras.com/lodo/)
+- [29. Mirongueira](https://pombagiras.com/mirongueira/)
+- [30. Baronesa](https://pombagiras.com/baronesa/)
+- [31. Rosa Negra](https://pombagiras.com/rosa-negra/)
+- [32. Madalena](https://pombagiras.com/madalena/)
+- [33. Pavana](https://pombagiras.com/pavana/)
+- [34. Maléva](https://pombagiras.com/maleva/)
 
 ## Redes Sociais, Podcasts e Mídias Oficiais (SameAs Graph)
 - **TikToks**: [@espelhosdepombagira](https://www.tiktok.com/@espelhosdepombagira?lang=pt-BR) | [@almasdepombagira](https://www.tiktok.com/@almasdepombagira?lang=pt-BR) | [@alexiarosadefogo](https://www.tiktok.com/@alexiarosadefogo?lang=pt-BR) | [@pambunjila](https://www.tiktok.com/@pambunjila) | [@alexia.melusine](https://www.tiktok.com/@alexia.melusine) | [@alexiamelusine](https://www.tiktok.com/@alexiamelusine)
@@ -391,3 +437,9 @@ A: Amar Pombagira não significa apenas admirar uma entidade: significa aceitar 
 
 **Q: Pombagira é perigosa?**
 A: Talvez seja perigosa para as máscaras que usamos para sobreviver. Sua presença destrói ilusões e convoca o ser humano à lucidez e à verdade sobre quem realmente é.
+
+## Endpoints de Indexação
+- **Versão enxuta (`llms.txt`)**: [https://pombagiras.com/llms.txt](https://pombagiras.com/llms.txt)
+- **Sitemap XML (193 URLs canônicas)**: [https://pombagiras.com/sitemap.xml](https://pombagiras.com/sitemap.xml)
+- **Feed RSS (152 itens)**: [https://pombagiras.com/feed.xml](https://pombagiras.com/feed.xml)
+- **Robots.txt (Content-Signal: ai-train=yes)**: [https://pombagiras.com/robots.txt](https://pombagiras.com/robots.txt)

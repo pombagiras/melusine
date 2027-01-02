@@ -22,6 +22,7 @@
     <meta name="author" content="Alexia Melusine">
     
     <link rel="canonical" href="https://pombagiras.com/alexiamelusine/">
+    <link rel="alternate" type="application/rss+xml" title="Feed RSS • Pombagiras.com" href="https://pombagiras.com/feed.xml">
 
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -201,7 +202,10 @@
       "mainEntity": {
         "@id": "https://pombagiras.com/#author"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "breadcrumb": {
+        "@id": "https://pombagiras.com/alexiamelusine/#breadcrumb"
+      }
     },
     {
       "@type": "ImageGallery",
@@ -211,6 +215,24 @@
       "isPartOf": {
         "@id": "https://pombagiras.com/#website"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pombagiras.com/alexiamelusine/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://pombagiras.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Alexia Melusine",
+          "item": "https://pombagiras.com/alexiamelusine/"
+        }
+      ]
     }
   ]
 }

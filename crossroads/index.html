@@ -239,6 +239,52 @@
           "item": "https://pombagiras.com/crossroads/"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pombagiras.com/crossroads/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Pombagira a demon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Umbanda and Quimbanda, Pombagira is an evolved spiritual entity that works for good and karmic balance, acting in matters of justice and love."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I light a candle on my own?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not recommended without prior knowledge. It involves vibrational specifics that require a priest's guidance for your spiritual safety."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why roses, champagne, and mirrors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They symbolize love and beauty (Roses), the effervescence of life (Champagne), and truth/self-knowledge (Mirrors)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do they punish people?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They do not act on a whim. They work with the law of return and spiritual justice. \"Punishment\" is merely the natural rebalancing against those who practiced injustice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Relationship with the LGBTQIA+ community?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Historically, Afro-Brazilian religions were safe havens. By breaking gender and sexuality taboos, Pombagiras have become symbols of resistance and spiritual validation."
+          }
+        }
+      ]
     }
   ]
 }
@@ -2246,5 +2292,17 @@
     window.applyTranslations = applyTranslations;
   </script>
 
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('details').forEach(function(d) {
+    var s = d.querySelector('summary');
+    if (!s) return;
+    s.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    d.addEventListener('toggle', function() {
+      s.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    });
+  });
+});
+</script>
 </body>
 </html>

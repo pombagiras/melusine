@@ -12,6 +12,7 @@
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <link rel="canonical" href="https://pombagiras.com/acervo/" />
+  <link rel="alternate" type="application/rss+xml" title="Feed RSS • Pombagiras.com" href="https://pombagiras.com/feed.xml">
   <link rel="sitemap" type="application/xml" title="Sitemap" href="https://pombagiras.com/sitemap.xml" />
 
   <!-- Favicon & Touch Icons Transparentes Canônicos -->
@@ -2525,7 +2526,7 @@
         </header>
 
         <div class="faq-container">
-          <details class="faq-item" open>
+          <details class="faq-item">
             <summary class="faq-summary">O que é o Acervo Oficial de Pombagiras.com?</summary>
             <div class="faq-content">
               O Acervo Oficial de Pombagiras.com é uma base de conhecimento e preservação cultural digital independente dedicada à documentação histórica, etnográfica e iconográfica de 48 representações canônicas de Pombagiras, 34 tratados monográficos e 99 portais temáticos interligados.
@@ -2799,5 +2800,17 @@
       }
     })();
   </script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('details.faq-item').forEach(function(d) {
+    var s = d.querySelector('summary');
+    if (!s) return;
+    s.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    d.addEventListener('toggle', function() {
+      s.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    });
+  });
+});
+</script>
 </body>
 </html>
