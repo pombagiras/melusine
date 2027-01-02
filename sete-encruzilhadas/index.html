@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_sete_encruzilhadas.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -102,7 +103,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -149,7 +150,7 @@
         "@id": "https://pombagiras.com/#website"
       },
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "breadcrumb": {
         "@id": "https://pombagiras.com/sete-encruzilhadas/#breadcrumb"
@@ -187,7 +188,7 @@
       "image": "https://cdn.pombagiras.com/fotos/pombagira_sete_encruzilhadas.png",
       "url": "https://pombagiras.com/sete-encruzilhadas/",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -196,7 +197,10 @@
       "dateModified": "2026-09-26T13:20:00-03:00",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs das Pombagiras",
-      "keywords": "Pombagira Sete Encruzilhadas, Sete Encruzilhadas, Dona Sete, Rainha das Sete Encruzilhadas, Pombagira, Umbanda, Quimbanda, Sete Caminhos, Encruzilhada Estelar, Abertura de Caminhos, Alexia Melusine"
+      "keywords": "Pombagira Sete Encruzilhadas, Sete Encruzilhadas, Dona Sete, Rainha das Sete Encruzilhadas, Pombagira, Umbanda, Quimbanda, Sete Caminhos, Encruzilhada Estelar, Abertura de Caminhos, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/sete-encruzilhadas/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -315,31 +319,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/sete-encruzilhadas/#artigo",
-      "headline": "Pombagira Sete Encruzilhadas: Caminhos | Pombagiras.com",
-      "description": "Estudo aprofundado e decodificação litúrgica da Pombagira Sete Encruzilhadas por Alexia Melusine: a governança das escolhas cruciais, o mistério do número sete, a abertura de caminhos e o trânsito entre mundos na Umbanda e Quimbanda.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_sete_encruzilhadas.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/sete-encruzilhadas/",
-      "about": {
-        "@id": "https://pombagiras.com/sete-encruzilhadas/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -356,6 +335,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

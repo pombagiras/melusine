@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_maria_quiteria.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -102,7 +103,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -149,7 +150,7 @@
         "@id": "https://pombagiras.com/#website"
       },
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "breadcrumb": {
         "@id": "https://pombagiras.com/maria-quiteria/#breadcrumb"
@@ -187,7 +188,7 @@
       "image": "https://cdn.pombagiras.com/fotos/pombagira_maria_quiteria.png",
       "url": "https://pombagiras.com/maria-quiteria/",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -196,7 +197,10 @@
       "dateModified": "2026-09-26T09:50:00-03:00",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs das Pombagiras",
-      "keywords": "Maria Quitéria, Pombagira, Umbanda, Quimbanda, Guerra e Proteção, Justiça Espiritual, Tradição Oral, Simbologia da Espada, Alexia Melusine"
+      "keywords": "Maria Quitéria, Pombagira, Umbanda, Quimbanda, Guerra e Proteção, Justiça Espiritual, Tradição Oral, Simbologia da Espada, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/maria-quiteria/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -315,31 +319,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/maria-quiteria/#artigo",
-      "headline": "Maria Quitéria: Guerra, Justiça e Proteção | Pombagiras.com",
-      "description": "Estudo aprofundado e decodificação litúrgica de Maria Quitéria por Alexia Melusine: história da combatente, formação do arquétipo espiritual, distinções entre Umbanda e Quimbanda, simbologia da espada e do ferro, e proteção incondicional às mulheres.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_maria_quiteria.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/maria-quiteria/",
-      "about": {
-        "@id": "https://pombagiras.com/maria-quiteria/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -356,6 +335,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

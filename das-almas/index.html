@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_das_almas.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -103,7 +104,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -191,7 +192,7 @@
       "datePublished": "2024-10-15T00:00:00-03:00",
       "dateModified": "2026-09-26T17:25:00-03:00",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -199,7 +200,10 @@
       "mainEntityOfPage": "https://pombagiras.com/das-almas/",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs de Pombagira",
-      "keywords": "Pombagira das Almas, Dona das Almas, Pombagira, Umbanda, Quimbanda, Cruzeiro das Almas, Resgate Espiritual, Desencarne, Obaluaiê, Alexia Melusine"
+      "keywords": "Pombagira das Almas, Dona das Almas, Pombagira, Umbanda, Quimbanda, Cruzeiro das Almas, Resgate Espiritual, Desencarne, Obaluaiê, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/das-almas/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -318,31 +322,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/das-almas/#artigo",
-      "headline": "Pombagira das Almas: Ponte entre Mundos | Pombagiras.com",
-      "description": "Estudo aprofundado e decodificação litúrgica da Pombagira das Almas por Alexia Melusine: a mística do Cruzeiro das Almas, o resgate de espíritos sofredores, a transmutação do luto e a pacificação espiritual na Umbanda e Quimbanda.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_das_almas.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/das-almas/",
-      "about": {
-        "@id": "https://pombagiras.com/das-almas/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -359,6 +338,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_mirongueira.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -102,7 +103,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -149,7 +150,7 @@
         "@id": "https://pombagiras.com/#website"
       },
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "breadcrumb": {
         "@id": "https://pombagiras.com/mirongueira/#breadcrumb"
@@ -187,7 +188,7 @@
       "image": "https://cdn.pombagiras.com/fotos/pombagira_mirongueira.png",
       "url": "https://pombagiras.com/mirongueira/",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -196,7 +197,10 @@
       "dateModified": "2026-11-12T00:00:00-03:00",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs das Pombagiras",
-      "keywords": "Pombagira Mirongueira, Mirongueira, Pombagira, Umbanda, Quimbanda, Guardiã da Mironga, Mironga, Desmanche de Demandas, Magia Protetora, Feitiço Desfeito, Ervas de Proteção, Alexia Melusine"
+      "keywords": "Pombagira Mirongueira, Mirongueira, Pombagira, Umbanda, Quimbanda, Guardiã da Mironga, Mironga, Desmanche de Demandas, Magia Protetora, Feitiço Desfeito, Ervas de Proteção, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/mirongueira/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -307,31 +311,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/mirongueira/#artigo",
-      "headline": "Pombagira Mirongueira: Guardiã da Mironga | Pombagiras.com",
-      "description": "A decodificação litúrgica, história e mistério da guardiã da mironga, da magia que desmancha demandas e dos caminhos que se abrem antes da prece terminar por Alexia Melusine.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_mirongueira.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/mirongueira/",
-      "about": {
-        "@id": "https://pombagiras.com/mirongueira/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -348,6 +327,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

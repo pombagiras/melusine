@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_cacurucaia.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -102,7 +103,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -149,7 +150,7 @@
         "@id": "https://pombagiras.com/#website"
       },
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "breadcrumb": {
         "@id": "https://pombagiras.com/cacurucaia/#breadcrumb"
@@ -187,7 +188,7 @@
       "image": "https://cdn.pombagiras.com/fotos/pombagira_cacurucaia.png",
       "url": "https://pombagiras.com/cacurucaia/",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -196,7 +197,10 @@
       "dateModified": "2026-09-26T18:30:00-03:00",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs das Pombagiras",
-      "keywords": "Pombagira Cacurucaia, Cacurucaia, Senhora do Cruzeiro, Guardiã Ancestral, Umbanda, Quimbanda, Cruzeiro das Almas, Trânsito dos Mortos, Sabedoria da Anciã, Calunga, Obaluaiê, Nanã, Alexia Melusine"
+      "keywords": "Pombagira Cacurucaia, Cacurucaia, Senhora do Cruzeiro, Guardiã Ancestral, Umbanda, Quimbanda, Cruzeiro das Almas, Trânsito dos Mortos, Sabedoria da Anciã, Calunga, Obaluaiê, Nanã, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/cacurucaia/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -315,31 +319,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/cacurucaia/#artigo",
-      "headline": "Pombagira Cacurucaia: Anciã do Cruzeiro | Pombagiras.com",
-      "description": "Estudo aprofundado e decodificação litúrgica da Pombagira Cacurucaia por Alexia Melusine: o mistério do cruzeiro do cemitério, o apaziguamento de almas inquietas, a quebra de pactos ancestrais, a transmutação cármica e a autoridade da venerável anciã na Umbanda e Quimbanda.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_cacurucaia.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/cacurucaia/",
-      "about": {
-        "@id": "https://pombagiras.com/cacurucaia/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -356,6 +335,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

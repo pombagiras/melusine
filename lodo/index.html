@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_do_lodo.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -102,7 +103,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -149,7 +150,7 @@
         "@id": "https://pombagiras.com/#website"
       },
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "breadcrumb": {
         "@id": "https://pombagiras.com/lodo/#breadcrumb"
@@ -187,7 +188,7 @@
       "image": "https://cdn.pombagiras.com/fotos/pombagira_do_lodo.png",
       "url": "https://pombagiras.com/lodo/",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -196,7 +197,10 @@
       "dateModified": "2026-11-12T00:00:00-03:00",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs das Pombagiras",
-      "keywords": "Pombagira do Lodo, Dona do Lodo, Senhora das Águas Escuras, Pombagira, Umbanda, Quimbanda, Guardiã da Transmutação, Decantação, Territórios Liminares, Povo do Lodo, Exu do Lodo, Nanã, Omulu, Alexia Melusine"
+      "keywords": "Pombagira do Lodo, Dona do Lodo, Senhora das Águas Escuras, Pombagira, Umbanda, Quimbanda, Guardiã da Transmutação, Decantação, Territórios Liminares, Povo do Lodo, Exu do Lodo, Nanã, Omulu, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/lodo/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -307,31 +311,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/lodo/#artigo",
-      "headline": "Pombagira do Lodo: Transmutação e Cura | Pombagiras.com",
-      "description": "A decodificação litúrgica, história e mistério da guardiã do lodo, da transmutação das águas escuras e dos territórios liminares por Alexia Melusine.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_do_lodo.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/lodo/",
-      "about": {
-        "@id": "https://pombagiras.com/lodo/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -348,6 +327,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

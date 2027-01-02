@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_das_correntes.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -102,7 +103,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -149,7 +150,7 @@
         "@id": "https://pombagiras.com/#website"
       },
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "breadcrumb": {
         "@id": "https://pombagiras.com/correntes/#breadcrumb"
@@ -187,7 +188,7 @@
       "image": "https://cdn.pombagiras.com/fotos/pombagira_das_correntes.png",
       "url": "https://pombagiras.com/correntes/",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -196,7 +197,10 @@
       "dateModified": "2026-09-26T17:30:00-03:00",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs das Pombagiras",
-      "keywords": "Pombagira das Correntes, Dona das Correntes, Senhora das Correntes, Pombagira, Umbanda, Quimbanda, Desamarração, Quebra de Amarras, Libertação Espiritual, Vínculos Tóxicos, Alexia Melusine"
+      "keywords": "Pombagira das Correntes, Dona das Correntes, Senhora das Correntes, Pombagira, Umbanda, Quimbanda, Desamarração, Quebra de Amarras, Libertação Espiritual, Vínculos Tóxicos, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/correntes/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -315,31 +319,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/correntes/#artigo",
-      "headline": "Pombagira das Correntes: Libertação | Pombagiras.com",
-      "description": "Estudo aprofundado e decodificação litúrgica da Pombagira das Correntes por Alexia Melusine: a quebra de amarras obsessivas, a libertação de vínculos tóxicos, a superação de vícios e a soberania espiritual na Umbanda e Quimbanda.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_das_correntes.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/correntes/",
-      "about": {
-        "@id": "https://pombagiras.com/correntes/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -356,6 +335,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {

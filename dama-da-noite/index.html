@@ -46,12 +46,13 @@
     <link rel="preload" as="image" href="https://cdn.pombagiras.com/fotos/pombagira_dama_da_noite.png" fetchpriority="high">
 
     <!-- Schema JSON-LD (Knowledge Graph Integrado) -->
-    <script type="application/ld+json">{
+    <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://pombagiras.com/#author",
+      "@id": "https://alexiamelusine.com/#person",
       "name": "Alexia Melusine",
       "url": "https://alexiamelusine.com",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alexia_Melusine_Portrait_2026.png",
@@ -103,7 +104,7 @@
       },
       "email": "contato@pombagiras.com",
       "founder": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "sameAs": [
         "https://www.wikidata.org/wiki/Q142798194",
@@ -191,7 +192,7 @@
       "datePublished": "2024-10-15T00:00:00-03:00",
       "dateModified": "2026-11-06T12:00:00-03:00",
       "author": {
-        "@id": "https://pombagiras.com/#author"
+        "@id": "https://alexiamelusine.com/#person"
       },
       "publisher": {
         "@id": "https://pombagiras.com/#organization"
@@ -199,7 +200,10 @@
       "mainEntityOfPage": "https://pombagiras.com/dama-da-noite/",
       "inLanguage": "pt-BR",
       "articleSection": "Guardiãs de Pombagira",
-      "keywords": "Pombagira Dama da Noite, Dona da Noite, Pombagira, Umbanda, Quimbanda, Meia-Noite, Sonhos, Oculto, Magia Noturna, Alexia Melusine"
+      "keywords": "Pombagira Dama da Noite, Dona da Noite, Pombagira, Umbanda, Quimbanda, Meia-Noite, Sonhos, Oculto, Magia Noturna, Alexia Melusine",
+      "about": {
+        "@id": "https://pombagiras.com/dama-da-noite/#guardia"
+      }
     },
     {
       "@type": "FAQPage",
@@ -318,31 +322,6 @@
           }
         }
       ]
-    }
-  ]
-}</script>
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://pombagiras.com/dama-da-noite/#artigo",
-      "headline": "Pombagira Dama da Noite: Falanges das Almas, Cruzeiro, Encruzilhada e Fundamentos | Pombagiras.com",
-      "description": "Pombagira Dama da Noite na Umbanda e Quimbanda: falanges das Almas, do Cruzeiro e da Encruzilhada, mistérios da meia-noite, sonhos e proteção espiritual por Alexia Melusine.",
-      "image": "https://cdn.pombagiras.com/fotos/pombagira_dama_da_noite.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@id": "https://pombagiras.com/#author"
-      },
-      "publisher": {
-        "@id": "https://pombagiras.com/#organization"
-      },
-      "mainEntityOfPage": "https://pombagiras.com/dama-da-noite/",
-      "about": {
-        "@id": "https://pombagiras.com/dama-da-noite/#guardia"
-      }
     },
     {
       "@type": "Thing",
@@ -359,6 +338,7 @@
 }
     </script>
 
+    
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
