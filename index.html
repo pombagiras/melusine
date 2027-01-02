@@ -2029,6 +2029,216 @@ a.card:focus-visible,
     }
 }
 </style>
+<style id="home-discovery-touches">
+/* 1. Sugestões ao focar a busca inteligente (overlay, não empurra o layout) */
+.hero-search-bar:focus-within {
+    opacity: 1 !important;
+    animation: none !important;
+}
+#heroSearchResults.is-open {
+    background: #0e040b !important;
+    background-image: none !important;
+}
+.hero-search-suggestions {
+    padding: 12px 14px 14px;
+    text-align: left;
+}
+.hero-search-sug-label {
+    font-family: 'Geist', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: rgba(197, 160, 89, 0.85);
+    margin: 0 0 10px;
+}
+.hero-search-sug-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.hero-search-sug-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 34px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(197, 160, 89, 0.1);
+    border: 1px solid rgba(197, 160, 89, 0.32);
+    color: #FAF6EE;
+    font-family: 'Geist', sans-serif;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.hero-search-sug-item:hover,
+.hero-search-sug-item:focus-visible {
+    background: rgba(197, 160, 89, 0.22);
+    border-color: #C5A059;
+    color: #FFFFFF;
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+}
+.hero-search-sug-item.is-direct .sug-arrow {
+    color: rgba(197, 160, 89, 0.85);
+    font-size: 0.78em;
+}
+
+/* 2. Chips de temas sob a busca */
+.hero-topic-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    max-width: 620px;
+    margin: -12px auto 22px;
+    position: relative;
+    z-index: 1;
+}
+.hero-topic-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(10, 4, 8, 0.68);
+    border: 1px solid rgba(197, 160, 89, 0.26);
+    color: rgba(250, 246, 238, 0.86);
+    font-family: 'Geist', sans-serif;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+.hero-topic-chip:hover,
+.hero-topic-chip:focus-visible {
+    border-color: #C5A059;
+    color: #C5A059;
+    background: rgba(197, 160, 89, 0.14);
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+}
+
+/* 3. Bloco discreto: Últimas matérias */
+.latest-studies {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 26px 20px 10px;
+}
+.latest-studies-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: 14px;
+}
+.latest-studies-head h2 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+    font-weight: 600;
+    color: #C5A059;
+    margin: 0;
+    line-height: 1.25;
+}
+.latest-studies-all {
+    font-family: 'Geist', sans-serif;
+    font-size: 0.84rem;
+    color: #C5A059;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.latest-studies-all:hover,
+.latest-studies-all:focus-visible {
+    text-decoration: underline;
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+}
+.latest-studies-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+.latest-study-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    height: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: rgba(14, 6, 10, 0.72);
+    border: 1px solid rgba(197, 160, 89, 0.2);
+    color: #FAF6EE;
+    text-decoration: none;
+    min-width: 0;
+    overflow-wrap: break-word;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.latest-study-link:hover,
+.latest-study-link:focus-visible {
+    border-color: rgba(197, 160, 89, 0.55);
+    background: rgba(24, 10, 16, 0.88);
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+}
+.latest-study-title {
+    font-family: 'Fraunces', serif;
+    font-size: 0.92rem;
+    font-weight: 500;
+    line-height: 1.38;
+    color: #FAF6EE;
+}
+.latest-study-cta {
+    font-family: 'Geist', sans-serif;
+    font-size: 0.78rem;
+    color: rgba(197, 160, 89, 0.9);
+}
+
+@media (max-width: 768px) {
+    .hero {
+        max-height: none !important;
+    }
+    .hero-topic-chips {
+        order: 4 !important;
+        margin: 0 auto 10px !important;
+        gap: 6px !important;
+        max-width: 100% !important;
+    }
+    .hero-topic-chip {
+        font-size: 0.74rem !important;
+        padding: 5px 10px !important;
+        min-height: 32px !important;
+    }
+    .hero .cta-group {
+        order: 5 !important;
+    }
+    .hero-search-suggestions {
+        padding: 10px 10px 12px;
+    }
+    .hero-search-sug-item {
+        font-size: 0.75rem;
+        padding: 5px 10px;
+        min-height: 32px;
+    }
+    .latest-studies {
+        padding: 18px 14px 8px;
+    }
+    .latest-studies-list {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -2639,9 +2849,20 @@ a.card:focus-visible,
                        placeholder="Buscar entidade, artigo ou termo…"
                        autocomplete="off"
                        aria-label="Campo de busca no portal"
+                       aria-controls="heroSearchResults"
+                       aria-expanded="false"
                        spellcheck="false">
                 <div class="hero-search-results" id="heroSearchResults" role="listbox" aria-label="Resultados da busca"></div>
             </div>
+
+            <nav class="hero-topic-chips" aria-label="Temas em destaque">
+                <a href="/guardias/" class="hero-topic-chip">Guardiãs</a>
+                <a href="/portal/pombagiras-na-historia.html" class="hero-topic-chip">História</a>
+                <a href="/quiz/" class="hero-topic-chip">Quiz</a>
+                <a href="/oraculo/" class="hero-topic-chip">Oráculo</a>
+                <a href="/glossario/" class="hero-topic-chip">Glossário</a>
+                <a href="/contribuir/" class="hero-topic-chip">Encruzilhada</a>
+            </nav>
 
             <div class="cta-group">
                 <a href="#educativo" class="btn btn-primary">Iniciar Jornada</a>
@@ -2735,7 +2956,7 @@ initLangSwitcher();
     if (!heroImg) return;
     function toggleHeroColor(e) {
         if (window.innerWidth > 768) return;
-        if (e && e.target && e.target.closest('a, button, input, .lang-dropdown, .hero-search-results')) return;
+        if (e && e.target && e.target.closest('a, button, input, .lang-dropdown, .hero-search-results, .hero-topic-chips')) return;
         heroImg.classList.toggle('is-colored');
     }
     heroImg.onclick = function(e) {
@@ -2770,6 +2991,34 @@ initLangSwitcher();
                 <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
             </button>
         </div>
+    </section>
+
+    <!-- MANUTENÇÃO: atualizar as 3 matérias mais recentes a cada nova publicação (ritual das 3 páginas, só home) -->
+    <section class="latest-studies" id="ultimas-materias" aria-labelledby="latest-studies-heading">
+        <div class="latest-studies-head">
+            <h2 id="latest-studies-heading">Últimas matérias</h2>
+            <a href="/acervo/" class="latest-studies-all">Ver todas no Acervo →</a>
+        </div>
+        <ul class="latest-studies-list">
+            <li>
+                <a href="/historia-oral-das-pombagiras/" class="latest-study-link">
+                    <span class="latest-study-title">A história oral das Pombagiras: memórias, narrativas, transmissão e aquilo que ainda não foi contado</span>
+                    <span class="latest-study-cta">Ler estudo →</span>
+                </a>
+            </li>
+            <li>
+                <a href="/pombagira-entidade-ancestralidade-construcao-historica/" class="latest-study-link">
+                    <span class="latest-study-title">Pombagira: entidade, ancestralidade e construção histórica</span>
+                    <span class="latest-study-cta">Ler estudo →</span>
+                </a>
+            </li>
+            <li>
+                <a href="/exu-nas-tradicoes-bantu-e-iorubas/" class="latest-study-link">
+                    <span class="latest-study-title">Exu nas tradições bantu e iorubás</span>
+                    <span class="latest-study-cta">Ler estudo →</span>
+                </a>
+            </li>
+        </ul>
     </section>
 
     <section class="edu-section" id="educativo">
@@ -6590,6 +6839,18 @@ initLangSwitcher();
         return results.slice(0, 7).map(function(r) { return r.item; });
     }
 
+    /* --- SUGESTÕES AO FOCAR A BUSCA DA HERO --- */
+    var HERO_SUGGESTIONS = [
+        { label: 'Maria Padilha', query: 'Maria Padilha' },
+        { label: 'Origem da palavra Pombagira', query: 'Origem da palavra Pombagira' },
+        { label: 'História oral', query: 'História oral' },
+        { label: 'Exu', query: 'Exu' },
+        { label: 'Quiz', url: '/quiz/' },
+        { label: 'Oráculo', url: '/oraculo/' },
+        { label: 'Carta do Dia', url: '/carta-do-dia/' },
+        { label: 'Glossário', url: '/glossario/' }
+    ];
+
     /* --- RENDERIZADOR COM BADGES DE CATEGORIA --- */
     function buildResultsHTML(results, resultsEl, prefix) {
         if (!resultsEl) return;
@@ -6617,12 +6878,20 @@ initLangSwitcher();
             resultsEl.innerHTML = html;
         }
         resultsEl.classList.add('is-open');
+        if (resultsEl.id === 'heroSearchResults') {
+            var hi = document.getElementById('heroSearchInput');
+            if (hi) hi.setAttribute('aria-expanded', 'true');
+        }
     }
 
     function closeResults(resultsEl) {
         if (resultsEl) {
             resultsEl.classList.remove('is-open');
             resultsEl.innerHTML = '';
+            if (resultsEl.id === 'heroSearchResults') {
+                var hi = document.getElementById('heroSearchInput');
+                if (hi) hi.setAttribute('aria-expanded', 'false');
+            }
         }
     }
 
@@ -6643,6 +6912,22 @@ initLangSwitcher();
         var heroIcon    = document.querySelector('#heroSearchBar .hero-search-icon');
 
         if (heroInput && heroResults) {
+            function showHeroSuggestions() {
+                var html = '<div class="hero-search-suggestions"><p class="hero-search-sug-label">Sugestões de busca</p><div class="hero-search-sug-grid">';
+                for (var i = 0; i < HERO_SUGGESTIONS.length; i++) {
+                    var s = HERO_SUGGESTIONS[i];
+                    if (s.url) {
+                        html += '<a href="' + s.url + '" class="hero-search-sug-item is-direct" role="option">' + s.label + ' <span class="sug-arrow" aria-hidden="true">↗</span></a>';
+                    } else {
+                        html += '<button type="button" class="hero-search-sug-item" role="option" data-query="' + s.query + '">' + s.label + '</button>';
+                    }
+                }
+                html += '</div></div>';
+                heroResults.innerHTML = html;
+                heroResults.classList.add('is-open');
+                heroInput.setAttribute('aria-expanded', 'true');
+            }
+
             /* Sincroniza placeholder para mobile sem alterar o do desktop */
             var syncHeroPlaceholder = function() {
                 if (window.innerWidth <= 768) {
@@ -6654,21 +6939,67 @@ initLangSwitcher();
             syncHeroPlaceholder();
             window.addEventListener('resize', syncHeroPlaceholder, { passive: true });
 
+            /* Focar/clicar com campo vazio ou curto: mostra sugestões */
+            heroInput.addEventListener('focus', function() {
+                if (this.value.trim().length < 2) showHeroSuggestions();
+            });
+            heroInput.addEventListener('click', function() {
+                if (this.value.trim().length < 2) showHeroSuggestions();
+            });
+
             /* Digitar: mostra resultados em tempo real */
             heroInput.addEventListener('input', function() {
                 var q = this.value.trim();
-                if (q.length < 2) { closeResults(heroResults); return; }
+                if (q.length < 2) {
+                    if (document.activeElement === heroInput) showHeroSuggestions();
+                    else closeResults(heroResults);
+                    return;
+                }
                 buildResultsHTML(runSearch(q), heroResults, 'hero-search-');
             });
 
-            /* Enter: navega para o primeiro resultado */
+            /* Clique em sugestão de busca */
+            heroResults.addEventListener('click', function(e) {
+                var btn = e.target.closest('.hero-search-sug-item[data-query]');
+                if (!btn) return;
+                e.preventDefault();
+                e.stopPropagation();
+                var q = btn.getAttribute('data-query') || '';
+                heroInput.value = q;
+                buildResultsHTML(runSearch(q), heroResults, 'hero-search-');
+                heroInput.focus();
+            });
+
+            /* Enter / Escape / Setas */
             heroInput.addEventListener('keydown', function(e) {
                 if (e.key === 'Enter') {
                     e.preventDefault();
                     var q = this.value.trim();
                     if (q.length >= 2) goToFirstResult(q);
+                } else if (e.key === 'Escape') {
+                    closeResults(heroResults);
+                    this.blur();
+                } else if (e.key === 'ArrowDown' && heroResults.classList.contains('is-open')) {
+                    var firstOpt = heroResults.querySelector('[role="option"]');
+                    if (firstOpt) { e.preventDefault(); firstOpt.focus(); }
                 }
-                if (e.key === 'Escape') { closeResults(heroResults); this.blur(); }
+            });
+
+            heroResults.addEventListener('keydown', function(e) {
+                var opts = Array.prototype.slice.call(heroResults.querySelectorAll('[role="option"]'));
+                var idx = opts.indexOf(document.activeElement);
+                if (e.key === 'Escape') {
+                    e.preventDefault();
+                    closeResults(heroResults);
+                    heroInput.focus();
+                } else if (e.key === 'ArrowDown' && opts.length) {
+                    e.preventDefault();
+                    opts[(idx + 1) % opts.length].focus();
+                } else if (e.key === 'ArrowUp' && opts.length) {
+                    e.preventDefault();
+                    if (idx <= 0) heroInput.focus();
+                    else opts[idx - 1].focus();
+                }
             });
 
             /* Clique na lupa: dispara busca / navega */
@@ -6683,6 +7014,7 @@ initLangSwitcher();
                         else goToFirstResult(q);
                     } else {
                         heroInput.focus();
+                        showHeroSuggestions();
                     }
                 });
             }
